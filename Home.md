@@ -2,3 +2,5 @@
 ## Course Journal 
 
 [[SYS-140-02]]
+
+***
