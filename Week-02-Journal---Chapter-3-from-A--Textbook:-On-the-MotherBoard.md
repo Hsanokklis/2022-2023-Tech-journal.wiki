@@ -16,8 +16,7 @@ The processor is also known as the CPU or central processing unit(or sometimes t
 
 ![image](https://user-images.githubusercontent.com/113212665/189501840-0de16d71-d157-43c1-bc44-612de4fdd340.png)
 
-
-The picture on the left is a picture of an intel processor. And the picture on the left is a diagram of where you can find the processor on the motherboard. (https://pcguide101.com/cpu/where-is-the-cpu-located-in-a-computer/#:~:text=On%20a%20desktop%20a%20CPU,O%20panel%20of%20the%20motherboard.) 
+_The picture on the left is a picture of an intel processor. And the picture on the left is a diagram of where you can find the processor on the motherboard._
 
 **Processor Basics:**
 
@@ -47,7 +46,9 @@ Is in charge of managing the data within the processor(entering/leaving).
 **Registers:**
 High speed storage area for 1s and 0s before they are processed. 
 
-Here is a diagram of how all those pieces fit together.
+![image](https://user-images.githubusercontent.com/113212665/189501873-21e27d59-1545-4344-8f71-f06810766918.png)
+
+_Here is a diagram of how all those pieces fit together._
 
 **Pipelines:**
 Internal busses in the CPU that operate at the same time. There are ways to maximize the pipelines in the CPU. 
@@ -85,7 +86,9 @@ In order from fastest to slowest:
 3. Hard Drive
    - If the processor cannot find something in the RAM it looks to the hard drive, which makes it the slowest and least accessible because it's third down in the chain of access. 
 
-This is a chart of the data access hierarchy, the CPU access whatever is close to it first. 
+![image](https://user-images.githubusercontent.com/113212665/189501889-a69b9807-e6b6-4647-a588-f923187115c8.png)
+
+_This is a chart of the data access hierarchy, the CPU access whatever is close to it first._
  
 When looking at the performance of a system, when there is more cache the system can process data faster, but there are other factors that can deter that speed. The speed of the system also can depend on: 
 1. A chip that manages the cache memory called the cache controller 
@@ -102,16 +105,19 @@ Clock speed:
 
 Measures the number of cycles the CPU runs per second. The motherboard makes a clock signal that controls the transfer of 1s and 0s to and from the CPU. Clock cycles can be measured in sine waves. 
 
-The clock cycle is represented by a sine wave, which can send data 4 times during a clock cycle. 
+![image](https://user-images.githubusercontent.com/113212665/189501897-6b0a4f5f-03a7-4f2f-81b1-e5e87c62c81e.png)
+
+_The clock cycle is represented by a sine wave, which can send data 4 times during a clock cycle._
  
 
 ***
 
 **Graphics Processing Unit (GPU):**
 A processor that processes the video/graphics of a computer. This is separate from the CPU and can process graphical data quickly so that the CPU doesn’t have to worry about that. 
- 
 
-You can see in this diagram the difference it makes when adding a GPU to your system. Your CPU can process things in your system much quicker. 
+![image](https://user-images.githubusercontent.com/113212665/189501914-a1152d06-b197-4ce5-a20a-c4868f84555b.png)
+
+_You can see in this diagram the difference it makes when adding a GPU to your system. Your CPU can process things in your system much quicker._
  
  
 ***
@@ -129,8 +135,9 @@ These systems are not enough to keep the CPU cooled down other measures include:
 4. Thermal paste 
    - Applied to the processor before the heat sink is attached. 
  
+![image](https://user-images.githubusercontent.com/113212665/189501926-bc0c76ca-c791-44a4-8f64-be075ed7de2f.png)
 
-Example of what heat sinks look like
+_Example of what heat sinks look like_
 
  
 ***
@@ -139,7 +146,9 @@ Example of what heat sinks look like
 
 Chips on the motherboard that work with the CPU. They allow for certain features on the computer such as RAM, motherboard memory, capacity for 2 or more CPUs and whether the motherboard supports the newest version of PCIe(a high speed expansion bus). 
 
-The chipsets in this picture are covered by the heatsink but they are normally located fairly close to the CPU. 
+![image](https://user-images.githubusercontent.com/113212665/189501952-cd7f6e54-48f6-4493-977e-ab8b907471d2.png)
+
+_The chipsets in this picture are covered by the heatsink but they are normally located fairly close to the CPU._
 
 
 ***
