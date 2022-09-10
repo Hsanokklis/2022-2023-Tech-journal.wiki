@@ -28,11 +28,11 @@ The picture on the left is a picture of an intel processor. And the picture on t
 
 The number of bits a processor can process at one time. Modern processors have register sizes of 64 or 128 bits compared to the older processors which only had register sizes of 16 bites.
 
-**Buses:  **
+**Buses:**
 
 Electronic lines inside and outside the processor that allow 1s and 0s(binary code) to travel to and from the CPU. Buses inside the CPU are known as the internal data bus. The internal data bus inside the CPU has the same amount of lines as the CPU’s register size. (ie 64 bits = 64 lines). The external data bus includes lines that carry 1s and 0s to other parts of the computer. The size of the bus means better performance on the computer because more data can be processed at one time.
 
-**ALUs(Arithmetic Logic Unit): **
+**ALUs(Arithmetic Logic Unit):**
 Part of the processor that does the calculations and comparison logic for the computer. 
 
 **Control Unit:** 
@@ -41,12 +41,12 @@ Makes sure all the activities inside the processor are organized and coordinated
 **I/O unit:** 
 Is in charge of managing the data within the processor(entering/leaving). 
 
-**Registers: **
+**Registers:**
 High speed storage area for 1s and 0s before they are processed. 
 
 Here is a diagram of how all those pieces fit together.
 
-**Pipelines: **
+**Pipelines:**
 Internal busses in the CPU that operate at the same time. There are ways to maximize the pipelines in the CPU. 
 Increase the CPU clock speed, which would make the CPU process data faster 
 Breaking the tasks into smaller tasks, which would be changing the structure of the pipeline, instead of performing 5 big tasks, the CPU would break up these tasks into smaller steps which would make it more efficient. 
@@ -58,16 +58,16 @@ A photo can be in another pipeline
 
 Processors can have 29 pipelines. Split up where 12 pipelines are for integers and 17 pipelines are for floating point numbers. 
 
-_*floating point number is a number that can include a decimal point _
+_*floating point number is a number that can include a decimal point_
 
-**Speed: **
+**Speed:**
 Every processor has a model number and you can see the speed of the processor by looking at the model number. Processors do not always run at their maximum speed because: 
 1. Coding in an application 
 2. User switching between applications 
 3. Not enough bus width 
 4. Not enough RAM installed
 
-_*Sometimes it's hard to see the model number on a CPU because they have devices attached to them for cooling. _
+_*Sometimes it's hard to see the model number on a CPU because they have devices attached to them for cooling._
 
  
 ***
@@ -141,11 +141,11 @@ The chipsets in this picture are covered by the heatsink but they are normally l
 
 ***
 
-**Guiding Questions: **
+**Guiding Questions:**
  
 The chapter portrays pipelines as an unquestioned benefit, but can you think of any downsides to pipelining, or any scenarios where pipelining may not be effective?
 
-_I think that if you have a lot of pipelines there is a potential for them to want to do the same thing at the same time. Such as trying to access the same data or component at the same time, which would inherently slow down the process you are trying to get done. I also think there is the potential for instructions to get lost along the way, which would cause a delay. _
+_I think that if you have a lot of pipelines there is a potential for them to want to do the same thing at the same time. Such as trying to access the same data or component at the same time, which would inherently slow down the process you are trying to get done. I also think there is the potential for instructions to get lost along the way, which would cause a delay._
 
 
 Consider the tasks you typically use your personal computer for. Would you benefit more from increasing the amount of cache/RAM (faster access, but more expensive) or disk storage (slower, but cheaper)?
