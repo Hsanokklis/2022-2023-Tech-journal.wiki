@@ -1,7 +1,7 @@
 
 
 ## Lab Description: Connecting to Cyber.Local Remotely 
-	Practicing the ability to set up and connect to local workstations on campus through RemoteDesktop, an application accessed through VMware Horizon.
+Practicing the ability to set up and connect to local workstations on campus through RemoteDesktop, an application accessed through VMware Horizon.
 
 
 ## Part 1: A successful Ping 
