@@ -1,11 +1,13 @@
 
 
-Lab Description: Connecting to Cyber.Local Remotely 
+# Lab Description: Connecting to Cyber.Local Remotely 
 	Practicing the ability to set up and connect to local workstations on campus through RemoteDesktop, an application accessed through VMware Horizon.
 
 
-Part 1: A successful Ping 
+# Part 1: A successful Ping 
+
 ![image](https://user-images.githubusercontent.com/113212665/189488982-672243e9-8f37-4f54-9d1c-61b3fb1319ee.png)
+
 In the command prompt I was able to successfully ping the workstation SKIFF100-14.CYBER.LOCAL. This was done to verify that the pinged workstation was on the same network and could indeed be reached. 
 
 Part 2: Connection to a Workstation 
