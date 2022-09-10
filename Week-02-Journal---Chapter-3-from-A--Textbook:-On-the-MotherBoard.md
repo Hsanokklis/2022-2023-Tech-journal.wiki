@@ -4,7 +4,7 @@ Summary: _Learning how to recognize and understand the function of different par
 
 **Motherboard:** the component of a computer that hold mostly all the electronics(such as CPU,GPU,RAM etc) 
 
-**Processor Overview: **
+** Processor Overview: **
 	
 The processor is the main component on the motherboard of a computer that determines the power of the computer. It works alongside other electronic components to carry out the functions of the computer. 
 
