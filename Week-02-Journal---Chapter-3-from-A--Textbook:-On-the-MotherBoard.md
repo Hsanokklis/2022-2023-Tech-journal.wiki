@@ -14,6 +14,9 @@ Performing calculations
 Coordinating input/output operations 
 The processor is also known as the CPU or central processing unit(or sometimes the microprocessor). Intel and AMD are the major manufacturers of desktop/laptop processors and other manufacturers such as Motorola, VIA, Samsung, NVIDIA, Apple Inc, and Qualcomm focus more on the production of smartphone processors. 
 
+![image](https://user-images.githubusercontent.com/113212665/189501840-0de16d71-d157-43c1-bc44-612de4fdd340.png)
+
+
 The picture on the left is a picture of an intel processor. And the picture on the left is a diagram of where you can find the processor on the motherboard. (https://pcguide101.com/cpu/where-is-the-cpu-located-in-a-computer/#:~:text=On%20a%20desktop%20a%20CPU,O%20panel%20of%20the%20motherboard.) 
 
 **Processor Basics:**
