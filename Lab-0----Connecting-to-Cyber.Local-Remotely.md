@@ -14,11 +14,9 @@ In the command prompt I was able to successfully ping the workstation SKIFF100-1
 
 Once connected to another computer, a banner came across my desktop saying which workstation I was connected to. In this case I was connected to a classmate's computer with the address JOYCE310-12.CYBER.LOCAL. 
 
-
 ![image](https://user-images.githubusercontent.com/113212665/189489201-54994c62-07f1-4387-bcc8-9b81f8651593.png)
 
 This is a fullscreen view of the desktop that I was connected to. It looks the same as my own desktop with the exception of the banner at the top. 
-
 
 ![image](https://user-images.githubusercontent.com/113212665/189489219-68b796e1-5528-4a10-8ba0-2e70a749994d.png)
 
