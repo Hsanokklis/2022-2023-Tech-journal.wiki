@@ -9,8 +9,8 @@ Practicing the ability to set up and connect to local workstations on campus thr
 
 In the command prompt I was able to successfully ping the workstation SKIFF100-14.CYBER.LOCAL. This was done to verify that the pinged workstation was on the same network and could indeed be reached. 
 
-Part 2: Connection to a Workstation 
-
+## Part 2: Connection to a Workstation 
+![image](https://user-images.githubusercontent.com/113212665/189489156-ed138cb1-09aa-478c-a0c3-9719ff0a6ae4.png)
 
 Once connected to another computer, a banner came across my desktop saying which workstation I was connected to. In this case I was connected to a classmate's computer with the address JOYCE310-12.CYBER.LOCAL. 
 
