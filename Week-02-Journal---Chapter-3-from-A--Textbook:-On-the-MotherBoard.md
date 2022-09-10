@@ -1,10 +1,13 @@
 Chapter 3: [On the MotherBoard](https://learning.oreilly.com/library/view/complete-comptia-a/9780134393193/ch03.html#ch03)
+
 Summary: Learning how to recognize and understand the function of different parts in a computer.
 
 Motherboard: the component of a computer that hold mostly all the electronics(such as CPU,GPU,RAM etc) 
 
 Processor Overview: 
-	The processor is the main component on the motherboard of a computer that determines the power of the computer. It works alongside other electronic components to carry out the functions of the computer. 
+	
+The processor is the main component on the motherboard of a computer that determines the power of the computer. It works alongside other electronic components to carry out the functions of the computer. 
+
 Its functions include: 
 Executing instructions 
 Performing calculations 
