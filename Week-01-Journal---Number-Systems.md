@@ -21,11 +21,12 @@ Hexadecimal:
 
 ***
 
-**Source #2 - Hexadecimal Notation**
+**Source #2 - [Hexadecimal Notation](https://medium.com/coderscorner/hexadecimal-notation-c696eb32328a)**
 
 Hexadecimal is represented by digits 0-F. 
 
 ![image](https://user-images.githubusercontent.com/113212665/189548226-bc061b0f-60b8-495e-82f1-b1401def60d1.png)
+
 _https://medium.com/coderscorner/hexadecimal-notation-c696eb32328a_
 
 Each singular hexadecimal can be written as 4 binary digits as shown in the table above. Hex starts out in the same way as decimal but then once it gets to the letters, you just have to remember that the letters have a numerical value, such as A = 10, B = 11, C = 12, D = 13, E = 14, and F = 15. Programming languages such as Java and C use 0x to show that a hexadecimal value is being written. 
