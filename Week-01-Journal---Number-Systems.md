@@ -63,8 +63,6 @@ Source #3 - [Signed and Unsigned Numbers: How computers represent numbers](https
 The number system that computers use to function is binary. Essentially all the data we see on our screens is made up of a bunch of 1’s and 0’s. 
 
 
-
-                             128    64    32     16     8      4       2     1
 ![image](https://user-images.githubusercontent.com/113212665/189548271-8f3bb81a-97ed-479f-b478-dddf76fd21b1.png)
 _https://medium.com/@LindaVivah/learn-how-to-read-binary-in-5-minutes-dac1feb991e_
 
