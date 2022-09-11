@@ -67,7 +67,7 @@ The number system that computers use to function is binary. Essentially all the 
 _https://medium.com/@LindaVivah/learn-how-to-read-binary-in-5-minutes-dac1feb991e_
 
 
-I have a little bit of experience with number systems from previous courses. The example above is the easiest way that I have found to figure out binary numbers in my head. It's just a matter of adding up the top numbers until you get the number you need, and then you put a 1 for each number that you actually used. For example if I wanted the number 31, I know that 16+8+4+2+1 is 31 so I can write the binary as 00011111.
+I have a little bit of experience with number systems from previous courses. The example above is the easiest way that I have found to figure out binary numbers in my head. It's just a matter of adding up the numbers until you get the number you need, and then you put a 1 for each number that you actually used. For example if I wanted the number 31, I know that 16+8+4+2+1 is 31 so I can write the binary as 00011111.
 
 Computer word: a unit of data with a specific bit size that the CPU(central processing unit) can process at one time. Computers used to use 32 bit word sizes but now they use 64 bit word sizes because 64 bits allows for a lot more numbers to be made.  
 
