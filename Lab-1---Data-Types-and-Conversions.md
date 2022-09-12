@@ -40,7 +40,7 @@ I went into the device manager and looked around for a bit and couldn't find any
 **12. What is your major?**
 Networking and CyberSecurity
 
-**13. Find an example of how data conversion or its representation apply to your career field. Provide the reference to where you found the information. **
+**13. Find an example of how data conversion or its representation apply to your career field. Provide the reference to where you found the information.**
 
 
  Data conversion is prevalent in a lot of aspects of both networking and cybersecurity. Cybersecurity is essentially the protection of data. Encrypting data is an important part of keeping data safe. When you encrypt data you are changing it into a “secret form” that outsiders cannot decipher. This can be done in many different ways. One of the more commonly used methods of encryption is called asymmetric encryption. This type of encryption uses a pair of keys and each key has a public key and a private key. The private key is only known to you and it's very hard for an attacker to get a private key. Cyber professionals use this type of encryption to keep data private. 
@@ -48,11 +48,11 @@ When companies need to convert their data it takes time and efficient system man
 
 
 
-What Is Data Migration? A Complete Guide In 6 Points. 28 Feb. 2021, https://www.jigsawacademy.com/blogs/cyber-security/data-migration.
+_What Is Data Migration? A Complete Guide In 6 Points. 28 Feb. 2021, https://www.jigsawacademy.com/blogs/cyber-security/data-migration._
 
-Editorial, BOSS. “How Cybersecurity Can Impact Your Conversion Rate.” BOSS Magazine, 22 Dec. 2021, https://thebossmagazine.com/cybersecurity-conversion-rate/.
+_Editorial, BOSS. “How Cybersecurity Can Impact Your Conversion Rate.” BOSS Magazine, 22 Dec. 2021, https://thebossmagazine.com/cybersecurity-conversion-rate/._
 
-“Data Conversion.” The IT Law Wiki, https://itlaw.fandom.com/wiki/Data_conversion. Accessed 11 Sept. 2022.
+_“Data Conversion.” The IT Law Wiki, https://itlaw.fandom.com/wiki/Data_conversion. Accessed 11 Sept. 2022._
 
 
 
