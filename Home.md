@@ -1,5 +1,5 @@
 # Hannelore's Tech Journal 
-## Courses 
+## Courses Fall 2022 
 
 * [[SYS-140-02]]
 * [[SEC-110-02]]
