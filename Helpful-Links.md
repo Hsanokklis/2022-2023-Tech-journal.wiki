@@ -12,6 +12,8 @@
 
 **[PC Components](https://www.newegg.com/)**
 
+**[PC Part Picker](https://pcpartpicker.com/)**
+
 **[CAD/CAM(Fusion 360)](https://www.autodesk.com/products/fusion-360/overview?mktvar002=5022374%7CSEM%7C1618310827%7C64140214467%7Ckwd-330308867034&mkwid=s6G86eZ0j%7Cpcrid%7C605535395752%7Cpkw%7Cfusion%20360%7Cpmt%7Ce%7Cpdv%7Cc%7Cslid%7C%7Cpgrid%7C64140214467%7Cptaid%7Ckwd-330308867034%7Cpid%7C&utm_medium=cpc&utm_source=google&utm_campaign=GGL_DM_Fusion-360_AMER_US_eComm_SEM_BR_NEW_EX_ADSK_3529781_&utm_term=fusion%20360&utm_content=s6G86eZ0j%7Cpcrid%7C605535395752%7Cpkw%7Cfusion%20360%7Cpmt%7Ce%7Cpdv%7Cc%7Cslid%7C%7Cpgrid%7C64140214467%7Cptaid%7Ckwd-330308867034%7C&gclid=CjwKCAjw7eSZBhB8EiwA60kCW-3n7chV0rQ0AhlMuRYieyKl-6jzegxAT6fQyw9VaS-GZUkocAdycRoCNakQAvD_BwE&ef_id=YvLoCQAAAIHLgwN-:20221003042302:s&term=1-YEAR&tab=subscription&plc=F360)**
 
 **[Custom PC builder](https://www.newegg.com/tools/custom-pc-builder)**
