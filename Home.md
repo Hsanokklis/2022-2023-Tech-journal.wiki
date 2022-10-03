@@ -6,5 +6,4 @@
 * [[Helpful Links]]
 
 ***
-# Topics
 
