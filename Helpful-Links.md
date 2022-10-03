@@ -19,3 +19,7 @@
 **[PC Component Comparison ](https://www.cpuagent.com/compare-pc-builds)**
 
 ## Cybersecurity: 
+
+## General: 
+
+**[Crash Course Computer Science Website](https://thecrashcourse.com/topic/computerscience/)**
