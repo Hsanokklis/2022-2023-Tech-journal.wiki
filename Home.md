@@ -1,5 +1,5 @@
 # Hannelore's Tech Journal 
-## Course Journal 
+## Courses 
 
 * [[SYS-140-02]]
 * [[SEC-110-02]]
