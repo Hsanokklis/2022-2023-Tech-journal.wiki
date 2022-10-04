@@ -26,6 +26,8 @@
 
 **[Crash Course Computer Science Website](https://thecrashcourse.com/topic/computerscience/)**
 
+**[OSINT Framework](https://osintframework.com/)**
+
 ## Fun: 
 
 **[How Secure is my Password?](https://www.security.org/how-secure-is-my-password/)**
