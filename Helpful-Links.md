@@ -25,3 +25,10 @@
 ## General: 
 
 **[Crash Course Computer Science Website](https://thecrashcourse.com/topic/computerscience/)**
+
+## Fun: 
+
+**[How Secure is my Password?](https://www.security.org/how-secure-is-my-password/)**
+
+**[Have I been Pwned?](https://haveibeenpwned.com/)**
+
