@@ -1,4 +1,4 @@
-## Cyber Command: Answer these questions about DNS. Make sure you enter the record type and not the description of the record type. 
+_## Cyber Command: Answer these questions about DNS. Make sure you enter the record type and not the description of the record type. _
 
 ## Answer these questions about DNS: 
 
