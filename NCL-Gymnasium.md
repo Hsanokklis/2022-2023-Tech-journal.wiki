@@ -1,1 +1,1 @@
-# Meta - easy (120 points) 
+## [[Meta - easy (120 points)]]
