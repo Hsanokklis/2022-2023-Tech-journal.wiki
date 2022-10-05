@@ -4,7 +4,7 @@
 ## Courses
 
 * [[SYS-140-02 (System Fundamentals)]]
-* [[SEC-110-02]]
+* [[SEC-110-02 (Cybersecurity Fundamentals)]]
 * [[Helpful Links]]
 
 ## Clubs
