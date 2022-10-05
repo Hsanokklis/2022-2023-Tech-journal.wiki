@@ -7,7 +7,7 @@
 * [[SEC-110-02]]
 * [[Helpful Links]]
 
-## Clubs Fall 2022
+## Clubs
 
 * [[National Cyber League]]
 * [[Women in Cyber Security(WiCyS)]]
