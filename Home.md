@@ -8,5 +8,5 @@
 ***
 ## Clubs 
 
-*[[National Cyber League]]
+* [[National Cyber League]]
 
