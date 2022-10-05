@@ -13,6 +13,6 @@ A: NS Record
 
 Links:
  
-[Types of DNS records, DNS servers, and DNS Query Types] (https://ns1.com/resources/dns-types-records-servers-and-queries#:~:text=Name%20Server%20records%20(NS%20Record,address%20of%20the%20name%20server.)
+[Types of DNS records, DNS servers, and DNS Query Types](https://ns1.com/resources/dns-types-records-servers-and-queries#:~:text=Name%20Server%20records%20(NS%20Record,address%20of%20the%20name%20server.)
 
 [How DNSSEC Works](https://www.cloudflare.com/dns/dnssec/how-dnssec-works/#:~:text=To%20facilitate%20signature%20validation%2C%20DNSSEC,Contains%20a%20public%20signing%20key)
