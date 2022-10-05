@@ -1,4 +1,4 @@
-##Cyber command: 
+## Cyber command: 
 Test your abilities to extract metadata 
 
 ## Step 1: Download the sheep image file pictured below: 
