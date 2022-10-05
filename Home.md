@@ -3,7 +3,7 @@
 
 ## Courses
 
-* [[SYS-140-02]]
+* [[SYS-140-02 (System Fundamentals)]]
 * [[SEC-110-02]]
 * [[Helpful Links]]
 
