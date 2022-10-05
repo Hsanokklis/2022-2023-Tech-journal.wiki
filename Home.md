@@ -6,7 +6,7 @@
 * [[Helpful Links]]
 
 ***
-## Clubs 
+## Clubs Fall 2022
 
 * [[National Cyber League]]
 * [[Women in Cyber Security(WiCyS)]]
