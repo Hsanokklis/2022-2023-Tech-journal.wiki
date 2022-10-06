@@ -6,7 +6,7 @@
 
 **[Emoji Cheat Sheet](https://www.webfx.com/tools/emoji-cheat-sheet/)**
 
-## Networking: 
+## Networking and Systems: 
 
 **[How to Build a Gaming PC ](https://www.youtube.com/watch?v=OZaFqY8UF6I&t=1s&ab_channel=TechSource)**
 
