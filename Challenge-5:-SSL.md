@@ -9,7 +9,10 @@ A: 2048
 Q: How many certificates are in the certificate chain? 
 A: 4
 
-Methodology: 
+
+***
+
+## Methodology: 
 ### Step 1: I clicked on the lock to the left of the URL as seen below: 
 
 ![image](https://user-images.githubusercontent.com/113212665/194188720-8d488bb7-ae83-4b26-9a20-a67ce4bdcdba.png)
