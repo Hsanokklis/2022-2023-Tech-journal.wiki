@@ -33,9 +33,13 @@ Methodology:
 
 ![image](https://user-images.githubusercontent.com/113212665/194189093-6fb6eb45-abe2-4931-8c2c-b5aeba58178b.png)
 
-### Step 6: To see how many certificates were in the certificate chain, I counted how many certificates were under "
+### Step 6: To see how many certificates were in the certificate chain, I counted how many certificates were under "Certificate Hierarchy" 
 
 ![image](https://user-images.githubusercontent.com/113212665/194189496-97c65bf3-a74a-4446-b1d1-70b5d56196f6.png)
+
+Links: 
+
+[What is a SSL certificate? ](https://www.kaspersky.com/resource-center/definitions/what-is-a-ssl-certificate)
 
 
 
