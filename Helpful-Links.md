@@ -28,6 +28,8 @@
 
 **[OSINT Framework](https://osintframework.com/)**
 
+**[Geeks for geeks (Tech reference website) ](https://www.geeksforgeeks.org/)**
+
 ## Fun: 
 
 **[How Secure is my Password?](https://www.security.org/how-secure-is-my-password/)**
