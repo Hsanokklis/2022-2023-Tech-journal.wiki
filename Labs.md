@@ -1,6 +1,6 @@
 ### [[Lab 0 -  Connecting to Cyber.Local Remotely]]
 ### [[Lab 1 - Data Types and Conversions]]
-### [[Lab 2]]
-### [[Lab 3]]
+### [[Lab 2 - Windows 10 Creation]]
+### [[Lab 3 - Accessing Data in Memory]]
 ### [[Lab 4 - Hard Drives]]
 ### [[Lab 5 - PC Purchase]] 
