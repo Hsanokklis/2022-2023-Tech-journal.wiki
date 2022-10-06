@@ -6,8 +6,8 @@ A: Sectigo Limited
 Q: How many bits long is the SSL's key? 
 A: 2048
 
-Q: 
-A: 
+Q: How many certificates are in the certificate chain? 
+A: 4
 
 Methodology: 
 ### Step 1: I clicked on the lock to the left of the URL as seen below: 
@@ -33,6 +33,9 @@ Methodology:
 
 ![image](https://user-images.githubusercontent.com/113212665/194189093-6fb6eb45-abe2-4931-8c2c-b5aeba58178b.png)
 
+### Step 6: To see how many certificates were in the certificate chain, I counted how many certificates were under "
+
+![image](https://user-images.githubusercontent.com/113212665/194189496-97c65bf3-a74a-4446-b1d1-70b5d56196f6.png)
 
 
 
