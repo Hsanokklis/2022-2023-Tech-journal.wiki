@@ -6,8 +6,8 @@ A: CVE-2014-3566
 Q: What version of VSFTPD contained the smiley face backdoor? 
 A: 2.3.4
 
-Q: What was the first 1.0.1 version of OpenSSL that was not vulnerable to heartbleed? 
-A: 
+Q: What was the first 1.0.1 version of OpenSSL that was NOT vulnerable to heartbleed? 
+A: 1.0.1g
 
 Q: What was the original RFC number that described Telnet? 
 A: 15
@@ -29,6 +29,8 @@ Links:
 [vsftpd](https://en.wikipedia.org/wiki/Vsftpd#:~:text=In%20July%202011%2C%20it%20was,command%20shell%20on%20port%206200.)
 
 [POODLE](https://en.wikipedia.org/wiki/POODLE#:~:text=The%20CVE%2DID%20associated%20with,is%20CVE%2D2014%2D3566.)
+
+[Heartbleed](https://en.wikipedia.org/wiki/Heartbleed)
 
 
 
