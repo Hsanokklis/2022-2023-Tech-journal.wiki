@@ -3,4 +3,5 @@
 ## [[Challenge 3: Threat intel (telnet, POODLE, Heartbleed, vsftpd, SQL Slammer)]] 
 ## [[Challenge 4: HTTP headers]]
 ## [[Challenge 5: SSL]] 
+## [[Challenge 6: Barcode]]
 
