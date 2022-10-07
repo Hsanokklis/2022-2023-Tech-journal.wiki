@@ -10,5 +10,6 @@
 ## **Module 2: Cryptography**
 
 ### [[Challenge 1: Crypto 1]] 
+### [[Challenge 2: Crypto 2]]
 
 
