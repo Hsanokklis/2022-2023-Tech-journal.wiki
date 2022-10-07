@@ -44,5 +44,5 @@
 
 **[Have I been Pwned?](https://haveibeenpwned.com/)**
 
-[10,000 most common passwords ](https://en.wikipedia.org/wiki/Wikipedia:10,000_most_common_passwords)
+**[10,000 most common passwords ](https://en.wikipedia.org/wiki/Wikipedia:10,000_most_common_passwords)**
 
