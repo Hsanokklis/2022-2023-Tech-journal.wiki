@@ -1,4 +1,4 @@
-**## Module 1: Open Source Intelligence**
+## **Module 1: Open Source Intelligence**
 
 ### [[Challenge 1: Finding the Meta data of an Image]]
 ### [[Challenge 2: Looking up information about DNS]]
@@ -7,7 +7,7 @@
 ### [[Challenge 5: SSL Certificates]] 
 ### [[Challenge 6: Barcode]]
 
-**## Module 2: Cryptography**
+## **Module 2: Cryptography**
 
 ### [[Challenge 1: Crypto 1]] 
 
