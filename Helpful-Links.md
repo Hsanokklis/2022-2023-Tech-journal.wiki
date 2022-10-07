@@ -24,6 +24,10 @@
 
 ## Cybersecurity: 
 
+**[Crack Station(Cracks hashes) ](https://crackstation.net/)**
+
+**[Hash Calculator](https://md5calc.com/hash)**
+
 ## General: 
 
 **[Crash Course Computer Science Website](https://thecrashcourse.com/topic/computerscience/)**
@@ -39,4 +43,6 @@
 **[How Secure is my Password?](https://www.security.org/how-secure-is-my-password/)**
 
 **[Have I been Pwned?](https://haveibeenpwned.com/)**
+
+[10,000 most common passwords ](https://en.wikipedia.org/wiki/Wikipedia:10,000_most_common_passwords)
 
