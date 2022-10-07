@@ -6,25 +6,33 @@
 
 **Answer**: scorpion
 
+***
+
 **User**: Kristy
 
 **Password ciphertext**: c2NyaWJibGU= (base64) 
 
 **Answer**: scribble
 
-**User**: Kristy
+***
+
+**User**: Stevie
 
 **Password ciphertext**: =
 01110011 01100101 01100011 01110101 01110010 01100101 01101100 01111001 (binary)
 
 **Answer**: securely
 
-**User**: Kristy
+***
+
+**User**: Cassie
 
 **Password ciphertext**: =
 01100010 01000111 00111001 01110011 01100010 01000111 01101100 01110111 01100010 00110011 01000001 00111101 (binary into base64) 
 
 **Answer**: lollipop
+
+***
 
 
 Links: 
