@@ -11,5 +11,6 @@
 
 ### [[Challenge 1: Crypto 1]] 
 ### [[Challenge 2: Crypto 2]]
+### [[Challenge 3: Crypto 3]]
 
 
