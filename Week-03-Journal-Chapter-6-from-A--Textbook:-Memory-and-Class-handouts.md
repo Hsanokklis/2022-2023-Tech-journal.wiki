@@ -13,7 +13,7 @@ _Summary: Memory is an important part of a computer system and needs to be prope
 * A computer system technique that uses hardware and software to make up for  physical memory shortages by temporarily transferring data from RAM to disk storage. 
 https://www.techtarget.com/searchstorage/definition/virtual-memory#:~:text=Virtual%20memory%20is%20a%20common,(RAM)%20to%20disk%20storage.
 
-**Paging: **
+**Paging:**
 * Physical memory is divided into equal size page frames
 * Program is divided into equal sized pages 
 * The size of a page frame and a page is the same
@@ -40,6 +40,8 @@ https://www.techtarget.com/searchstorage/definition/virtual-memory#:~:text=Virtu
 **Segmentation:**
 * Memory management technique in which each job is divided into several segments of different sizes. 
 
+
+***
 
 ## Source #2 - Process Management Handout
 _Summary: Processes are system activities run by the CPU that use resources such as time, memory, files, and I/O devices to complete tasks._
@@ -109,8 +111,6 @@ Process is in memory, and will execute given CPU time
 A task that is composed of several independent sub-processes that work on common data. 
 
 
-
-
 **Why use threads?**
 Threads make it so that the scheduler knows exactly what each program is going to do in advance so it doesn't have to organize everything when the program is actually being executed. A process that uses threads does not get more CPU time than a normal process. 
 
@@ -135,6 +135,8 @@ Amount of work accomplished in a given time interval
 * Should not collapse under heavy system load 
 
 
+***
+
 
 ## Source #3 - Chapter 6: Memory
 
@@ -142,7 +144,10 @@ _Memory Overview: _
 _Software that lets a computer operate is contained within its memory. There are 2 types of memory, Random Access Memory (RAM) and Read-only memory (ROM). _
 
 
-**The differences between RAM and ROM are shown below:**
+_The differences between RAM and ROM are shown below:_
+
+
+![image](https://user-images.githubusercontent.com/113212665/194719494-f68a0865-138e-4ef5-a388-5a1013097241.png)
 
 
 **RAM:**
@@ -176,6 +181,7 @@ Divided into 2 types: Dynamic RAM(DRAM) and Static RAM(SRAM)
 
 **Planning the Memory Installation: Memory Module Types**
 
+![image](https://user-images.githubusercontent.com/113212665/194719525-a9be9588-3c93-4788-8c2c-1d980b703946.png)
 
 _Above is a list of Memory Module types_
 
@@ -199,6 +205,9 @@ Uses 288 pins
 **Planning the Memory Installation: Memory Features:**
 You have to determine which features are supported by the motherboard. 
 
+![image](https://user-images.githubusercontent.com/113212665/194719545-1db7cc2e-722d-4605-a73a-e3c6741c311c.png)
+
+![image](https://user-images.githubusercontent.com/113212665/194719559-6431ebec-fe42-41f8-bc48-5a15d7fec607.png)
 
 
 _Above are some memory features_
@@ -226,6 +235,7 @@ _*memory modules might use more than one of the categories listed in the above t
 * OS allocates as much available RAM to an application 
 * The OS swaps or pages the application to and from the temporary swap file as needed 
 
+![image](https://user-images.githubusercontent.com/113212665/194719589-4d18a521-ba6a-417e-b7f6-6507f768c48e.png)
 
 _Windows virtual memory usage_
 
@@ -236,18 +246,18 @@ _Windows virtual memory usage_
 
 It should look something like this:
 
+![image](https://user-images.githubusercontent.com/113212665/194719610-feb7d769-d853-4593-bcf8-5558ac56e233.png)
+
+![image](https://user-images.githubusercontent.com/113212665/194719620-eda82766-f21b-4a7d-9bdc-47bc47267a3b.png)
+
+_Here is a description of what we see in the performance tab_
 
 
+![image](https://user-images.githubusercontent.com/113212665/194719645-f1ed0038-231f-438d-81a0-30589c10bf46.png)
 
+![image](https://user-images.githubusercontent.com/113212665/194719654-165c12f1-175a-4c8d-891a-e64588fd2c27.png)
 
-Here is a description of what we see in the performance tab 
-
-
-
-
-
-
-Here is a description of what we see in the memory tab 
+_Here is a description of what we see in the memory tab_
 
 **Flash Memory;**
 Non-volatile, solid-state memory that holds data even when the computer is off. It does not have to be refreshed like DRAM and does not need constant power like SRAM 
@@ -267,6 +277,7 @@ Non-volatile, solid-state memory that holds data even when the computer is off. 
 * Flash drive failure can be caused by improper removal, so you must eject the flash drive when you want to remove it. 
 
 
+***
 
 
 ## Guiding Questions: 
