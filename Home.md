@@ -1,6 +1,8 @@
 # Hannelore's Tech Journal 
 # Fall 2022 
 
+## [[Glossary]] 
+
 ## Courses
 
 * [[SYS-140-02 (System Fundamentals)]]
