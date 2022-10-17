@@ -38,7 +38,7 @@
 
 **[Tech Target](https://www.techtarget.com/searchstorage/)**
 
-[CyberTech](https://www.cybervt.com/home)
+**[CyberTech](https://www.cybervt.com/home)**
 
 ## Fun: 
 
