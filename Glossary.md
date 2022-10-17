@@ -1,5 +1,5 @@
 ### [[Networking]]
-### Computer Hardware 
-### Computer Software 
+### [[Computer Hardware]] 
+### [[Computer Software]] 
 ### [[Cybersecurity]]
-### * Malware/Viruses
+### [[Malware/Viruses]]
