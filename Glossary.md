@@ -5,6 +5,7 @@ A Wi-fi pineapple is a device created by Hak5. It is a wireless auditing platfor
 * Hackers are able to use a raspberry pie with the pineapple. 
 * firmware is based on OpenWrt(Linux OS). 
 * storage is volatile. 
+
 When the pineapple is connected to a network it can create a fake "network" that people can connect to. A person connected to the pineapple won
 t know unless they check the device settings. There is really no way to tell is a pineapple is eavesdropping on a network, so make sure you are connecting to secure networks. You can avoid getting hacked by a pineapple by: 
 * staying clear of public networks when possible 
