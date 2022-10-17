@@ -14,7 +14,7 @@ t know unless they check the device settings. There is really no way to tell is 
 * Use secure websites (HTTPS) 
 * When not using wi-fi turn it off. 
 
-![image](https://user-images.githubusercontent.com/113212665/196189938-bcc9ff18-6e7c-428d-bb22-9971fd0e1e31.png =250x250)
+![image](https://user-images.githubusercontent.com/113212665/196189938-bcc9ff18-6e7c-428d-bb22-9971fd0e1e31.png=250x250)
 _This is a what a wi-fi pineapple looks like_
 
 
