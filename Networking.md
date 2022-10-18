@@ -58,3 +58,19 @@ Arpanet:
 BIOS:
 
 Compressed File:
+
+RAID: 
+
+NAS: 
+
+RAM: 
+
+KVM switch: 
+
+Chipset: 
+
+Scalpers: 
+
+
+
+
