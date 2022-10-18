@@ -32,3 +32,5 @@ DDoS:
 
 Advanced persistent threats:
 
+Honeypot:
+
