@@ -35,3 +35,26 @@ A Yubikey is a battery-free device that provides 2FA when logging into your devi
 
 <img src="https://user-images.githubusercontent.com/113212665/196196804-df37a8d8-7103-486f-930a-bcd051803950.png" width="450" height="250">
 
+Disc Image:
+
+Cores:
+
+I/O:
+
+Monitor mode:
+
+Linux:
+
+NAT Network:
+
+Open Source: 
+
+OVA file:
+
+Ports:
+
+Arpanet:
+
+BIOS:
+
+Compressed File:
