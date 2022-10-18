@@ -1,3 +1,4 @@
 ### [[Networking]]
 ### [[Cybersecurity]]
+### [[Fun]]
 
