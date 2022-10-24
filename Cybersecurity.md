@@ -3,7 +3,7 @@ This is when someone is able to position themselves in a conversation between a 
 
 <img src ="https://user-images.githubusercontent.com/113212665/197645278-cb58fce1-9b82-4db3-a9f3-7b8eb203e7b3.png" height=300px width=600px>
 
-
+***
 
 Virtual Machine: 
 
@@ -38,4 +38,10 @@ DDoS:
 Advanced persistent threats:
 
 Honeypot:
+
+IP spoofing: 
+
+DNS Spoofing: 
+
+ARP Spoofing: 
 
