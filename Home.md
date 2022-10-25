@@ -1,7 +1,9 @@
 # Hannelore's Tech Journal 
-# Fall 2022 
-
 ## [[Glossary]] 
+## [[Application Guides]]
+
+***
+# Fall 2022
 
 ## Courses
 
