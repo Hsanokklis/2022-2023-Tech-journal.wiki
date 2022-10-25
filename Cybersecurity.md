@@ -63,6 +63,10 @@ HTTP:
 
 SYN-ACK: 
 
+FTP: 
+
+SFTP: 
+
 
 ***
 
