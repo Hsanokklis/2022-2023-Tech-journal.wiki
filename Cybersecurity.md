@@ -18,7 +18,7 @@ Google Dorking:
 
 ***
 
-**Luddite:**
+[Luddite:](https://en.wikipedia.org/wiki/Luddite)
 A person who dislikes new technology 
 
 ***
