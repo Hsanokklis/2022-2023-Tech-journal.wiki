@@ -15,7 +15,13 @@ Firewall:
 
 Google Dorking:
 
-Luddite:
+
+***
+
+**Luddite:**
+A person who dislikes new technology 
+
+***
 
 Ransomware:
 
