@@ -5,7 +5,7 @@ This is when someone is able to position themselves in a conversation between a 
 
 ***
 
-Virtual Machine: 
+[Virtual Machine:](https://www.vmware.com/topics/glossary/content/virtual-machine.html)
 
 ***
 
