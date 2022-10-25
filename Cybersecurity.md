@@ -13,7 +13,9 @@ Virtual Machine:
 
 ***
 
-Compressed File:
+[Compressed File:](https://www.winzip.com/en/learn/tutorials/file-compression/#:~:text=Essentially%2C%20a%20compressed%20file%20is,higher%20speeds%20over%20the%20Internet.)
+
+***
 
 Firewall:
 
@@ -85,3 +87,5 @@ SFTP:
 ***
 
 Ports: 
+
+Bandwidth:
