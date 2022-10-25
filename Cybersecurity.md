@@ -7,7 +7,11 @@ This is when someone is able to position themselves in a conversation between a 
 
 Virtual Machine: 
 
+***
+
 [The Cloud:](https://www.cloudflare.com/learning/cloud/what-is-the-cloud/) 
+
+***
 
 Compressed File:
 
