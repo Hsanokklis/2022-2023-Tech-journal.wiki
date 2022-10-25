@@ -53,3 +53,20 @@ DNS Spoofing:
 
 ARP Spoofing: 
 
+Wireshark: 
+
+TCP: 
+
+DNS: 
+
+HTTP: 
+
+SYN-ACK: 
+
+
+***
+
+[FTP Server:](https://titanftp.com/2022/07/05/what-is-an-ftp-server/)
+
+***
+
