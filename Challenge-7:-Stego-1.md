@@ -9,3 +9,14 @@
 
 
 **Answer: SKY-TVJI-2063**
+
+***
+
+## Methods used: 
+
+I first started by looking at the [meta data](https://www.metadata2go.com/) in the image to see if anything stood out that I could decode as a flag. Nothing stood out to me so I used a website that gave me tips for finding flags in images. I ended up using my Kali Linux VM to run commands in the terminal because it was just easier to install things and some of the commands didn't work in the windows command line. 
+
+![image](https://user-images.githubusercontent.com/113212665/198702556-0ab61b89-bb9e-4e05-b2f3-961402885de0.png)
+
+
+
