@@ -34,6 +34,7 @@ _xxd_
 
 <img src="https://user-images.githubusercontent.com/113212665/198861635-0fd40493-eb18-4450-9b4a-a7da1328a59d.png" height="600" width="500">
 
+
 _strings_ 
 
 * this command prints out strings of 4 characters contained in the file. This seemed like the most promising method. I actually was not able to find the flag and had to click on the solution. They used this strings method. They typed in **strings hello.jpg | grep SKY**. I am not sure what the **| grep SKY** means, but when I typed it in, the out was the only string that contained SKY, so I assume the command outputs the specific thing you want it to. I didn't know what the flag was suppose to be and I wasn't sure how I was suppose to know that SKY was going to be in the flag. I was overall a little confused by this challenge, but I am glad I found a good website that has commands for flags in images. 
