@@ -37,7 +37,7 @@ _use the hidden directory that you found on the website to hack the bank!_
 To do this I just added the directory the to URL 
 ![image](https://user-images.githubusercontent.com/113212665/198862926-ab807ae0-b8de-4dc3-95b6-a3cd02ed3af0.png)
 
-_Transfer 000 from the bank account 2276, to your account (account number 8881)._
+_Transfer 2000 from the bank account 2276, to your account (account number 8881)._
 
 ![image](https://user-images.githubusercontent.com/113212665/198862962-1242efc3-2176-47fb-8744-8c59fc0e117b.png)
 
