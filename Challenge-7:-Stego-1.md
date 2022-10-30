@@ -20,3 +20,7 @@ I first started by looking at the [meta data](https://www.metadata2go.com/) in t
 
 
 
+***
+## Links used: 
+
+[Beginners CTF Guide](https://infosecwriteups.com/beginners-ctf-guide-finding-hidden-data-in-images-e3be9e34ae0d)
