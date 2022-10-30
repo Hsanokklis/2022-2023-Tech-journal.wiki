@@ -16,4 +16,5 @@
 ### [[Challenge 5: Crypto 5]]
 ### [[Challenge 6: Crypto 6]] 
 ### [[Challenge 7: Stego 1]]
+### [[Challenge 8: Stego 2]]
 
