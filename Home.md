@@ -11,9 +11,10 @@
 * [[SEC-110-02 (Cybersecurity Fundamentals)]]
 * [[Helpful Links]]
 
-## Clubs
+## Practice!
 
 * [[National Cyber League]]
-* [[Women in Cyber Security(WiCyS)]]
+* [[TryHackMe]]
+* [[HackTheBox]]
 * [[Cybersecurity Club]]
 ***
