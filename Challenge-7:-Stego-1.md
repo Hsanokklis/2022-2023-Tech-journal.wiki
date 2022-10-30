@@ -24,7 +24,7 @@ _file hello.jpg_
 
 _exiftool hello.jpg_ 
 
-<img src="https://user-images.githubusercontent.com/113212665/198861611-1b0b13f4-22c0-4343-b472-d517bf57bd4d.png" height="400" width="300">
+<img src="https://user-images.githubusercontent.com/113212665/198861611-1b0b13f4-22c0-4343-b472-d517bf57bd4d.png" height="500" width="400">
 
 * I needed to install this in my Kali with the command **sudo apt install libimage-exitool-perl -y** I tried this a few times and it just coming up with an error message when I tried to execute the command so I gave up on this one. The command was suppose to display a lot of the metadata of the image, and within this meta data there would be a **comment** section that would most likely have contained the flag. 
 
@@ -32,7 +32,7 @@ _xxd_
 
 * I ran this, but really didn't understand what I was looking at when I ran it. The xxd command allows you to take a file and dump it in a hexadecimal format. Sometimes there will be comprehensible words when this is done, but a lot of times challenges are not as straight forward. 
 
-<img src="https://user-images.githubusercontent.com/113212665/198861635-0fd40493-eb18-4450-9b4a-a7da1328a59d.png" height="400" width="300">
+<img src="https://user-images.githubusercontent.com/113212665/198861635-0fd40493-eb18-4450-9b4a-a7da1328a59d.png" height="600" width="500">
 
 _strings_ 
 
