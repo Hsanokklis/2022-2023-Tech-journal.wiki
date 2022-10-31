@@ -92,6 +92,8 @@ Hub:
 
 Switch: 
 
+NIC(network interface card):
+
 
 
 
