@@ -2,6 +2,9 @@
 The job of a Dynamic Host Control Protocol (DHCP), Server is to automictically provide and assign IP addresses to devices that are added to a network. A device that is added to a network will make a DHCP request to the DHCP server. Once received, the DHCP server will send back an IP address with a dedicated IP address for the device.
 
 ***
+DHCP Leases
+
+***
 
 **[Rouge DHCP Server](https://sites.google.com/d/1EAVyC9h2pJD7Meoh5YzUj0cUPBAtdE8z/p/1J8MOzMbYU3_Rx13MpOzsGH025LibwwPn/edit)**
 A Rogue DHCP server is a server that does not have the authorization to give out IP addresses on your network.  It can often go undetected until it starts to cause problems on the network.  The most common issues are: performance issues, inability to reach needed resources, and connectivity problems. If the RogueDHCP is malicious, then it could cause more destructive problems. Information on the network could be compromised and given to attackers. More often then not, a Rogue DHCP is the result of a misconfiguration, and is not always malicious, but it is still not something you want to have on your network. 
