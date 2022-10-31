@@ -86,6 +86,10 @@ Scalpers:
 
 LAN: 
 
+PAN(personal area network): 
+
+WAN: 
+
 Network Topologies: 
 
 Hub: 
