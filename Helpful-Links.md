@@ -28,6 +28,12 @@
 
 **[Hash Calculator](https://md5calc.com/hash)**
 
+**[Burp Suite](https://portswigger.net/burp)**
+
+**[TryHackMe](https://tryhackme.com/paths)**
+
+**[Hack The Box](https://www.hackthebox.com/)**
+
 ## General: 
 
 **[Crash Course Computer Science Website](https://thecrashcourse.com/topic/computerscience/)**
