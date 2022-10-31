@@ -88,6 +88,12 @@ LAN:
 
 Network Topologies: 
 
+Hub: 
+
+Switch: 
+
+
+
 
 
 
