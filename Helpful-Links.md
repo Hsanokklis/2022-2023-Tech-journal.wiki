@@ -54,3 +54,5 @@
 
 **[10,000 most common passwords ](https://en.wikipedia.org/wiki/Wikipedia:10,000_most_common_passwords)**
 
+**[[encryption!](https://www.boxentriq.com/)]]**
+
