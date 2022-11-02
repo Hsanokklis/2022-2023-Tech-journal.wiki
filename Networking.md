@@ -66,6 +66,8 @@ NIC(network interface card):
 
 Bandwidth: 
 
+SSH: 
+
 
 
 
