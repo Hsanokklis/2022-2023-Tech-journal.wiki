@@ -56,3 +56,5 @@
 
 **[Encryption!](https://www.boxentriq.com/)**
 
+**[Crowdstrike Adversaries](https://adversary.crowdstrike.com/en-US/)**
+
