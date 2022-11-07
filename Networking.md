@@ -2,8 +2,8 @@
 The job of a Dynamic Host Control Protocol (DHCP), Server is to automictically provide and assign IP addresses to devices that are added to a network. A device that is added to a network will make a DHCP request to the DHCP server. Once received, the DHCP server will send back an IP address with a dedicated IP address for the device.
 
 ***
-DHCP Leases
-
+[DHCP Leases](https://www.efficientip.com/glossary/dhcp-lease/#:~:text=A%20DHCP%20lease%20is%20a,a%20limited%20period%20of%20time.)
+A DHCP lease is the temporary assignment of an IP address to a device on a network. Once the lease period is up the client can no longer communicate on the network with that IP address. The lease period is expressed in seconds. 
 ***
 
 **[Rouge DHCP Server](https://sites.google.com/d/1EAVyC9h2pJD7Meoh5YzUj0cUPBAtdE8z/p/1J8MOzMbYU3_Rx13MpOzsGH025LibwwPn/edit)**
