@@ -2,3 +2,6 @@
 
 ### **cd**
 * displays current directory 
+
+### dir
+* displays all files/folders within a directory 
