@@ -1,4 +1,4 @@
 ## Helpful Command Line Commands 
 
-# **cd**
+### **cd**
 * displays current directory 
