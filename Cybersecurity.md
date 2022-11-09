@@ -10,7 +10,7 @@ A virtual machine is software that emulates a system. It is is not a physical co
 
 ***
 
-**[The Cloud:](https://www.cloudflare.com/learning/cloud/what-is-the-cloud/) **
+**[The Cloud:](https://www.cloudflare.com/learning/cloud/what-is-the-cloud/)**
 
 ***
 
