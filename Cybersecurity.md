@@ -113,7 +113,7 @@ DNS:
 
 HTTP: 
 
-SYN-ACK: 
+TCP Handshake: 
 
 FTP: 
 
@@ -131,3 +131,4 @@ Ports:
 Bandwidth:
 
 Burp suite: 
+
