@@ -68,6 +68,12 @@ Bandwidth:
 
 SSH: 
 
+Ethernet: 
+
+Raspberry pi: 
+
+FAT32/FAT16 drives: 
+
 
 
 
