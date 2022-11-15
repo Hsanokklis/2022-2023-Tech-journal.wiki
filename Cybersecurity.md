@@ -135,3 +135,7 @@ Burp suite:
 **[Cite Certificate: ](https://www.cisa.gov/uscert/ncas/tips/ST05-010)**
 
 **[Encryption](https://www.virtru.com/blog/encryption-101-works-gets-data)**
+
+Trapdoor Function: 
+
+Public Key Encryption: 
