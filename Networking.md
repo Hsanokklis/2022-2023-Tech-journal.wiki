@@ -76,6 +76,8 @@ FAT32/FAT16 drives:
 
 NTFS drives: 
 
+Hardening: 
+
 
 
 
