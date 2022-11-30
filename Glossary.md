@@ -1,4 +1,5 @@
 ### [[Networking]]
 ### [[Cybersecurity]]
 ### [[Fun!]]
-
+### [[Linux Commands]]
+### [[Windows Commands]]
