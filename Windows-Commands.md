@@ -3,7 +3,7 @@
 ### **cd**
 * displays current directory 
 
-### **cd\**
+### cd\
 * takes you to the root directory
 
 ### **cd file**
