@@ -1,7 +1,6 @@
 # Hannelore's Tech Journal 
 ## [[Glossary]] 
 ## [[Application Guides]]
-## [[Command Line]]
 
 ***
 # Fall 2022
