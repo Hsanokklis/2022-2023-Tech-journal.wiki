@@ -70,7 +70,7 @@
 
 **[[Burp suite]]**
 
-**[Cite Certificate]]**
+**[[Cite Certificate]]**
 
 **[Encryption](https://www.virtru.com/blog/encryption-101-works-gets-data)**
 
