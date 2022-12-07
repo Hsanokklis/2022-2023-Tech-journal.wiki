@@ -6,4 +6,4 @@ This is when someone is able to position themselves in a conversation between a 
 
 ***
 
-Link used:[https://www.imperva.com/learn/application-security/man-in-the-middle-attack-mitm/](https://www.imperva.com/learn/application-security/man-in-the-middle-attack-mitm/)
+Link used: [https://www.imperva.com/learn/application-security/man-in-the-middle-attack-mitm/](https://www.imperva.com/learn/application-security/man-in-the-middle-attack-mitm/)
