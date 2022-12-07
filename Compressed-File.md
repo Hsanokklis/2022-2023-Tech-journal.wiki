@@ -3,4 +3,4 @@ A compressed file, is essentially a file that has been reduced in size or compre
 
 ***
 
-Link used: [ttps://www.winzip.com/en/learn/tutorials/file-compression/#:~:text=Essentially%2C%20a%20compressed%20file%20is,higher%20speeds%20over%20the%20Internet.](ttps://www.winzip.com/en/learn/tutorials/file-compression/#:~:text=Essentially%2C%20a%20compressed%20file%20is,higher%20speeds%20over%20the%20Internet.)
+Link used: [https://www.winzip.com/en/learn/tutorials/file-compression/#:~:text=Essentially%2C%20a%20compressed%20file%20is,higher%20speeds%20over%20the%20Internet.](https://www.winzip.com/en/learn/tutorials/file-compression/#:~:text=Essentially%2C%20a%20compressed%20file%20is,higher%20speeds%20over%20the%20Internet.)
