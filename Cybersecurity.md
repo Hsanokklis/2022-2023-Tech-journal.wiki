@@ -4,7 +4,7 @@
 
 **[[Virtual Machine]]**
 
-**[The Cloud:](https://www.cloudflare.com/learning/cloud/what-is-the-cloud/)**
+**[[The Cloud]]**
 
 **[[Compressed File]]**
 
