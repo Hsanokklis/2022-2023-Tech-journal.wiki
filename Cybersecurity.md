@@ -11,16 +11,7 @@
 **[[YubiKey]]**
 
 
-**[USB Rubber Ducky: ](https://www.geeksforgeeks.org/usb-rubber-ducky-penetrationtesting/)**
-USB Rubber Ducky is a HID(Human Interface Device) that looks like a thumb drive and can be used to inject malicious software or malware into a system. It can be used to: 
-* inject keystroke into a system 
-* hack a system 
-* steal sensitive information 
-* inject payload(a piece of code that executes when hackers exploit a vulnerability) 
-Rubber ducky acts as a keyboard and has keystrokes installed in it and when connected to a PC keystrokes automatically runs. 
-<img src="https://user-images.githubusercontent.com/113212665/196195866-8c171ea6-b369-40b6-b989-96f67e425f8c.png" width="250" height="250">
-
-***
+**[[USB Rubber Ducky]]**
 
 **[Wi-Fi Pineapple:](https://www.techtarget.com/searchsecurity/definition/Wi-Fi-Pineapple#:~:text=A%20Wi%2DFi%20Pineapple%20is,company's%20system%2C%20network%20or%20infrastructure.)**
 A Wi-fi pineapple is a device created by Hak5. It is a wireless auditing platform that allows for penetration testers to conduct penetration tests on a company's network. It can also be used as a rouge access point to conduct man in the middle attacks. It is cheap and easy to use which allows those with little experience to collect sensitive information. It is called a _honey pot_ when used for penetration testing purposes. It is called an _evil twin_ or _pineapple sandwich_, when used to conduct a man in the middle attack. The pineapple sits between a users laptop and the network(almost like a router), and inspects the data that flows between the two. 
