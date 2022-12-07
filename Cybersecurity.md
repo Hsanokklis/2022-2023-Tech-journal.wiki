@@ -44,41 +44,36 @@
 
 **[[IP Spoofing]]**
 
-DNS Spoofing: 
+**[[DNS Spoofing]]** 
 
-ARP Spoofing: 
+**[[ARP Spoofing]]** 
 
-Wireshark: 
+**[[Wireshark]]**
 
-TCP: 
+**[[TCP]]**
 
-DNS: 
+**[[DNS]]**
 
-HTTP: 
+**[[HTTP]]** 
 
-TCP Handshake: 
+**[[TCP Handshake]]**
 
-FTP: 
+**[[FTP]]** 
 
-SFTP: 
+**[[SFTP]]**
 
+**[[FTP Server]]**
 
-***
+**[[Ports]]**
 
-**[FTP Server:](https://titanftp.com/2022/07/05/what-is-an-ftp-server/)**
+**[[Bandwidth]]**
 
-***
-
-Ports: 
-
-Bandwidth:
-
-Burp suite: 
+**[[Burp suite]]**
 
 **[Cite Certificate: ](https://www.cisa.gov/uscert/ncas/tips/ST05-010)**
 
 **[Encryption](https://www.virtru.com/blog/encryption-101-works-gets-data)**
 
-Trapdoor Function: 
+**[[Trapdoor Function]]** 
 
-Public Key Encryption: 
+**[[Public Key Encryption]]**
