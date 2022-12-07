@@ -4,16 +4,10 @@
 
 **[[Virtual Machine]]**
 
-***
-
 **[The Cloud:](https://www.cloudflare.com/learning/cloud/what-is-the-cloud/)**
 
-***
+**[[Compressed File]]**
 
-**[Compressed File:](https://www.winzip.com/en/learn/tutorials/file-compression/#:~:text=Essentially%2C%20a%20compressed%20file%20is,higher%20speeds%20over%20the%20Internet.)**
-A compressed file, is essentially a file that has been reduced in size or compressed. This is done so that the file can be stored without taking up much space or can be transferred/sent at a faster rate over the internet. Files that are compressed to be sent to another source, can then be decompressed to revert back to showing more information. 
-
-***
 
 **[YubiKey:](https://www.wired.com/story/how-to-use-a-yubikey/)**
 A Yubikey is a battery-free device that provides 2FA when logging into your devices. They are little devices that plug into your computer and complete the second half of a 2FA web login along with your password. 
