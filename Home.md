@@ -7,8 +7,8 @@
 
 ## Courses
 
-* [[SYS-140(System Fundamentals)]]
-* [[SEC-110(Cybersecurity Fundamentals)]]
+* [[SYS-140-02 (System Fundamentals)]]
+* [[SEC-110-02 (Cybersecurity Fundamentals)]]
 * [[NET-150(Networking Fundamentals)]]
 * [[SEC-250(Computer and Network Security)]]
 * [[Helpful Links]]
