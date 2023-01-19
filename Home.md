@@ -10,7 +10,7 @@
 
 * [[SYS-140-02 (System Fundamentals)]]
 * [[SEC-110-02 (Cybersecurity Fundamentals)]]
-* [[Helpful Links]]
+
 
 # Spring 2023
 
