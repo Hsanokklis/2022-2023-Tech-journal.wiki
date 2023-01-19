@@ -9,8 +9,6 @@
 
 * [[SYS-140-02 (System Fundamentals)]]
 * [[SEC-110-02 (Cybersecurity Fundamentals)]]
-* [[NET-150-01 (Networking Fundamentals)]]
-* [[SEC-250-01 (Computer and Network Security)]]
 * [[Helpful Links]]
 
 # Spring 2023
