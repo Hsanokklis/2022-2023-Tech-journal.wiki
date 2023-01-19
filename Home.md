@@ -18,11 +18,3 @@
 
 * [[NET-150-01 (Networking Fundamentals)]]
 * [[SEC-250-01 (Computer and Network Security)]]
-
-## Practice!
-
-* [[National Cyber League]]
-* [[TryHackMe]]
-* [[HackTheBox]]
-* [[Cybersecurity Club]]
-***
