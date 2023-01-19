@@ -18,7 +18,6 @@
 
 * [[NET-150-01 (Networking Fundamentals)]]
 * [[SEC-250-01 (Computer and Network Security)]]
-* [[Helpful Links]]
 
 ## Practice!
 
