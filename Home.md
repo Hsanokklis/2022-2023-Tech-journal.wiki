@@ -1,6 +1,7 @@
 # Hannelore's Tech Journal FA2022 - FA2023
 ## [[Glossary]] 
 ## [[Application Guides]]
+## [[Helpful Links]]
 
 ***
 # Fall 2022
