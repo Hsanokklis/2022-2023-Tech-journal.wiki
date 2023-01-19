@@ -4,3 +4,10 @@
 ### [[Lab 3 - Accessing Data in Memory]]
 ### [[Lab 4 - Hard Drives]]
 ### [[Lab 5 - PC Purchase]] 
+### [[Lab 6B - Replacing File Explorer]]
+### [[Lab 7 - Accessibility Options]]
+### [[Lab 8A - Exploring Network Tools]]
+### [[Lab 8B - TCP-View and whois]]
+### [[Lab 9A - Scripting Practice]]
+### [[Lab 10A - SysInternals Tools]] 
+
