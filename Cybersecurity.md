@@ -42,6 +42,8 @@
 
 **[[Honeypot]]**
 
+**[[Spoofing]]**
+
 **[[IP Spoofing]]**
 
 **[[DNS Spoofing]]** 
