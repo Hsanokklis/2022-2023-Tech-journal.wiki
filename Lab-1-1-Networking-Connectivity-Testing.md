@@ -1,4 +1,4 @@
-# **Network Discovery Lab Part 1**
+## **Network Discovery Lab Part 1**
 
 Search "windows defender firewall" 
 Turn off public and private network firewall 
