@@ -1,9 +1,7 @@
 [[DHCP]]
 
-***
-**[DHCP Leases](https://www.efficientip.com/glossary/dhcp-lease/#:~:text=A%20DHCP%20lease%20is%20a,a%20limited%20period%20of%20time.)**
-A DHCP lease is the temporary assignment of an IP address to a device on a network. Once the lease period is up the client can no longer communicate on the network with that IP address. The lease period is expressed in seconds. 
-***
+[[DHCP Leases]]
+
 
 **[Rouge DHCP Server](https://sites.google.com/d/1EAVyC9h2pJD7Meoh5YzUj0cUPBAtdE8z/p/1J8MOzMbYU3_Rx13MpOzsGH025LibwwPn/edit)**
 A Rogue DHCP server is a server that does not have the authorization to give out IP addresses on your network.  It can often go undetected until it starts to cause problems on the network.  The most common issues are: performance issues, inability to reach needed resources, and connectivity problems. If the RogueDHCP is malicious, then it could cause more destructive problems. Information on the network could be compromised and given to attackers. More often then not, a Rogue DHCP is the result of a misconfiguration, and is not always malicious, but it is still not something you want to have on your network. 
