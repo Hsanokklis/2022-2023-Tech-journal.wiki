@@ -42,6 +42,7 @@ The router names are in the rightmost column(there are 14 of them, an example wo
 ![image](https://user-images.githubusercontent.com/113212665/213742589-d1596c66-11d5-4106-97cf-400dad20e560.png)
 
 Run the command **nslookup**
+
 _This command line tool is used to querying the Domain Name System (DNS) to obtain domain name or IP address mapping or for any other specific DNS record_
 
 
