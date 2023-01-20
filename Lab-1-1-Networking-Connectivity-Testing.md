@@ -25,10 +25,11 @@ _default gateway: The router that connects the VM to the greater Champlain colle
 
 ![image](https://user-images.githubusercontent.com/113212665/213741397-d5fc5e25-e687-471f-8fa2-a65860637014.png)
 
-How are the results different then pinging Google? 
+**How are the results different then pinging Google?**
+
 It took more time to get the successful ping from Google then pinging someone on the same network. 
 
-Network Discovery Lab Part 2
+## **Network Discovery Lab Part 2**
 
 In computer networks a diagnostic tool for displaying the route (path) and measuring transit delays of packets across an Internet Protocol (IP) network is traceroute. This is an effective, easy and simple command tool Network Administrators have at their disposal for quick and easy initial diagnosis of their networks.
 
