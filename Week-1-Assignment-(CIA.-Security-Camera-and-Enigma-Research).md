@@ -4,7 +4,7 @@ Confidentiality is breached in this situation. This is because someone gained un
 
 1. **Do you think security cameras are a positive move or negative.   Explain  Do some research and cite some examples of uses of security cameras in good or bad ways.**
 
-_**Pros: **_
+_**Pros:**_
 
 **Deter crime**
 * With the prospect of being watched, crime can be deterred with security cameras. According to a study by UNC, outdoor security cameras reduce property crime by at least half.
