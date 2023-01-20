@@ -1,4 +1,4 @@
-**[[DHCP]]
+[[DHCP]]
 
 ***
 **[DHCP Leases](https://www.efficientip.com/glossary/dhcp-lease/#:~:text=A%20DHCP%20lease%20is%20a,a%20limited%20period%20of%20time.)**
