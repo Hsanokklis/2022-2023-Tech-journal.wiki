@@ -46,12 +46,13 @@ Run the command **nslookup**
 _This command line tool is used to querying the Domain Name System (DNS) to obtain domain name or IP address mapping or for any other specific DNS record_
 
 
-Run command nslookup and type bing.com 
+**Run command nslookup and type bing.com**
 There are 3 addresses assigned to bing.com
 
 ![image](https://user-images.githubusercontent.com/113212665/213743629-b287f454-d212-4be8-9ef8-b74a676583c7.png)
 
-Run command nslookup and type [www.champlain.edu](http://www.champlain.edu/) 
+**Run command nslookup and type [www.champlain.edu](http://www.champlain.edu/)**
+
 There is 1 address assigned to www.champlain.edu
 
 ![image](https://user-images.githubusercontent.com/113212665/213744028-4a5824d2-3d58-4bcc-8cef-048eed5afd6f.png)
