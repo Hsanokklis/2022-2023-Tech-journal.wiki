@@ -17,10 +17,11 @@ _default gateway: The router that connects the VM to the greater Champlain colle
 
 ![image](https://user-images.githubusercontent.com/113212665/213738607-41132558-1049-4965-88bc-69527cbbad11.png)
 
-Ping www.google.com 
+**Ping www.google.com**
+
 ![image](https://user-images.githubusercontent.com/113212665/213739969-6a719077-81d3-4da7-af4c-ad5d1e54557f.png)
 
-Ping someone else 
+**Ping someone else**
 
 ![image](https://user-images.githubusercontent.com/113212665/213741397-d5fc5e25-e687-471f-8fa2-a65860637014.png)
 
