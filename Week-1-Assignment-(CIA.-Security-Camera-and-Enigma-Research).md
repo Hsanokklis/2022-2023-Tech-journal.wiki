@@ -30,15 +30,21 @@ _**Pros:**_
 _**Cons:**_
 
 **Lack of Privacy**
-Sometimes surveillance cameras can be installed in places that people are not aware of, which can be a breach of privacy. 
-Costly
-bigger successful surveillance system is very expensive to implement, especially with cameras that have audio and recording capabilities. 
-Vulnerable
-Weather can break outdoor cameras 
-Cameras can be covered up which would render them useless
-They are often easy to gain access to(I have seen many YouTubers easily hack CCTV cameras) 
-Won't stop crime 
-Surveillance cameras can deter crime but they cannot stop it. There are plenty of people who are fine committing crimes with cameras in the room,  I mean all they would really have to do is wear a mask. 
+* Sometimes surveillance cameras can be installed in places that people are not aware of, which can be a breach of privacy. 
+
+**Costly**
+
+* bigger successful surveillance system is very expensive to implement, especially with cameras that have audio and recording capabilities. 
+
+**Vulnerable**
+* Weather can break outdoor cameras 
+* Cameras can be covered up which would render them useless
+* They are often easy to gain access to(I have seen many YouTubers easily hack CCTV cameras) 
+
+**Won't stop crime**
+
+* Surveillance cameras can deter crime but they cannot stop it. There are plenty of people who are fine committing crimes with cameras in the room,  I mean all they would really have to do is wear a mask. 
+
 There are many pros and cons to security cameras, but I think overall the positive outweighs the negative of surveillance systems. This doesn't mean that I think security cameras are perfect; They still have a lot of flaws that need to be improved upon, but I think that we are better off with security cameras than without them. 
 
 
