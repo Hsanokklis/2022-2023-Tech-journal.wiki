@@ -33,8 +33,10 @@ It took more time to get the successful ping from Google then pinging someone on
 
 In computer networks a diagnostic tool for displaying the route (path) and measuring transit delays of packets across an Internet Protocol (IP) network is traceroute. This is an effective, easy and simple command tool Network Administrators have at their disposal for quick and easy initial diagnosis of their networks.
 
-Run tracert www.google.com 
+**Run tracert www.google.com**
+
 There are 14 hops between me and www.google.com 
+
 The router names are in the rightmost column(there are 14 of them, an example would be champlain.edu )
 
 ![image](https://user-images.githubusercontent.com/113212665/213742589-d1596c66-11d5-4106-97cf-400dad20e560.png)
