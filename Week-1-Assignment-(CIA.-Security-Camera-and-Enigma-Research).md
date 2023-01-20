@@ -2,7 +2,7 @@
 
 Confidentiality is breached in this situation. This is because someone gained unauthorized access to information that was meant to be private and secure, thus breaching the confidentiality of the information. 
 
-1. **Do you think security cameras are a positive move or negative.   Explain  Do some research and cite some examples of uses of security cameras in good or bad ways.**
+2. **Do you think security cameras are a positive move or negative.   Explain  Do some research and cite some examples of uses of security cameras in good or bad ways.**
 
 _**Pros:**_
 
@@ -42,4 +42,7 @@ Surveillance cameras can deter crime but they cannot stop it. There are plenty o
 There are many pros and cons to security cameras, but I think overall the positive outweighs the negative of surveillance systems. This doesn't mean that I think security cameras are perfect; They still have a lot of flaws that need to be improved upon, but I think that we are better off with security cameras than without them. 
 
 
-1. **In World War II, Enigma was an encrypting device.  How was that encryption code broken?**
+3. **In World War II, Enigma was an encrypting device.  How was that encryption code broken?**
+
+In 1932, the Polish and French worked together and broke Enigma. The Polish mathematician Marian Rejewski used permutation theory and weaknesses in the German encryption protocols to crack the code of the code keys used by the Enigma plugboard machine. The Germans then made the enigma harder to crack, thus rendering the original cracking of the enigma code ineffective. The British team Ultra then began trying to crack the code led by Alan Turing. Alan Turing created a machine called the Bombe, which he used to decipher Enigma messages. One of the biggest flaws of the Enigma is that a letter in a message never becomes itself. This means that if you are encrypting a B, it can be any letter but a B. This was the flaw that Alan Turing used to crack the enigma code. He used words from the German messages that he knew were going to be the same every day, such as “Heil Hitler” or “Weather report” to figure out what the setting for enigma was for the day. 
+
