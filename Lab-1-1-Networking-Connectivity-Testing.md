@@ -2,6 +2,7 @@
 
 **Search "windows defender firewall" Turn off public and private network firewall**
 ![image](https://user-images.githubusercontent.com/113212665/213735391-bdef9033-9c19-4050-bb16-58d7efb61783.png)
+
 run command **ipconfig**
 
 ![image](https://user-images.githubusercontent.com/113212665/213735635-5d40eb60-60d8-43f4-9369-58976fc2273c.png)
