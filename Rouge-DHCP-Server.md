@@ -1,0 +1,9 @@
+A Rogue DHCP server is a server that does not have the authorization to give out IP addresses on your network.  It can often go undetected until it starts to cause problems on the network.  The most common issues are: performance issues, inability to reach needed resources, and connectivity problems. If the RogueDHCP is malicious, then it could cause more destructive problems. Information on the network could be compromised and given to attackers. More often then not, a Rogue DHCP is the result of a misconfiguration, and is not always malicious, but it is still not something you want to have on your network. 
+If there are 2 DHCP servers on your network, (one rogue and one authorized) then they will both start to give out IP addresses at the same time. When a DHCP request comes in from a new device, it will be sent to both servers, and then it just becomes a race of which server can send an IP address back to the device faster. If the Rogue DHCP wins the race, then the new device will not be able to communicate with other devices on the network. 
+
+<img src="https://user-images.githubusercontent.com/113212665/196507548-4ef5ae3e-94a8-49f9-83b6-24ce5e883bfa.png" width="500" height="300">
+
+***
+
+Link used: 
+https://sites.google.com/d/1EAVyC9h2pJD7Meoh5YzUj0cUPBAtdE8z/p/1J8MOzMbYU3_Rx13MpOzsGH025LibwwPn/edit
