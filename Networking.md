@@ -7,47 +7,47 @@
 
 Disc Image:
 
-Cores:
+Cores
 
-I/O:
+I/O
 
-Monitor mode:
+Monitor mode
 
-Linux:
+Linux
 
-NAT Network:
+NAT Network
 
-Open Source: 
+Open Source 
 
-OVA file:
+OVA file
 
-Ports:
+Ports
 
-Arpanet:
+Arpanet
 
-BIOS:
+BIOS
 
-Compressed File:
+Compressed File
 
-RAID: 
+RAID
 
-NAS: 
+NAS
 
-RAM: 
+RAM
 
-KVM switch: 
+KVM switch
 
-Chipset: 
+Chipset
 
-Scalpers: 
+Scalpers
 
-[LAN: ](https://www.cisco.com/c/en/us/products/switches/what-is-a-lan-local-area-network.html)Computers that can talk to each other without going through a router/computers that are on a network in a close geographical area
+[[LAN]]
 
-PAN(personal area network): 
+[[PAN(personal area network)]]
 
-WAN: 
+[[WAN]]
 
-Network Topologies: 
+[[Network Topologies]] 
 
 Hub: 
 
