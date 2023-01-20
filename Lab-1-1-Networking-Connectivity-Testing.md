@@ -11,8 +11,8 @@ run command **ipconfig /all**
 
 ![image](https://user-images.githubusercontent.com/113212665/213737174-ec0ae696-0b26-438c-8362-f23deb27e898.png)
 
-Ping the default gateway 
-default gateway: The router that connects the VM to the greater Champlain college network.  
+**Ping the default gateway**
+_default gateway: The router that connects the VM to the greater Champlain college network._
 
 ![image](https://user-images.githubusercontent.com/113212665/213738607-41132558-1049-4965-88bc-69527cbbad11.png)
 
