@@ -1,2 +1,2 @@
-## [[SEC 110 Labs]] 
+## [[SYS 140 Labs]] 
 ## [[Reading Journal Entries]]
