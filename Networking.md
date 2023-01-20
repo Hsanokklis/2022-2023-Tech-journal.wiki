@@ -1,89 +1,40 @@
-[[DHCP]]
-
+[[Arpanet]]
+[[Bandwidth]]
+[[BIOS]]
+[[Chipset]]
+[[Compressed File]]
+[[Cores]]
 [[DHCP Leases]]
-
-[[Rouge DHCP Server]]
-
-
-Disc Image:
-
-Cores
-
-I/O
-
-Monitor mode
-
-Linux
-
-NAT Network
-
-Open Source 
-
-OVA file
-
-Ports
-
-Arpanet
-
-BIOS
-
-Compressed File
-
-RAID
-
-NAS
-
-RAM
-
-KVM switch
-
-Chipset
-
-Scalpers
-
+[[DHCP]]
+[[Disc Image]]
+[[Ethernet]]
+[[FAT32/FAT16 drives]]
+[[Hardening]]
+[[Hub]]
+[[I/O]]
+[[IPv4]]
+[[IPv6]]
+[[KVM switch]]
 [[LAN]]
-
+[[Linux]]
+[[Monitor mode]]
+[[NAS]]
+[[NAT Network]]
+[[Network Interface Controller(NIC)]]
+[[Network Topologies]]
+[[NIC(network interface card)]]
+[[NTFS drives]]
+[[Open Source]]
+[[OSI Model]]
+[[OVA file]]
 [[PAN(personal area network)]]
-
+[[Ports]]
+[[RAID]]
+[[RAM]]
+[[Raspberry pi]]
+[[Rouge DHCP Server]]
+[[Scalpers]]
+[[SSH]]
+[[Switch]]
+[[TCP/IP]]
 [[WAN]]
-
-[[Network Topologies]] 
-
-Hub: 
-
-Switch: 
-
-NIC(network interface card):
-
-Bandwidth: 
-
-SSH: 
-
-Ethernet: 
-
-Raspberry pi: 
-
-FAT32/FAT16 drives: 
-
-NTFS drives: 
-
-Hardening: 
-
-TCP/IP: 
-
-Network Interface Controller(NIC): 
-
-IPv4: 
-- does a bad job with location 
-- 2^32 bits
-
-IPv6: 
-- 2^128 bits 
-
-OSI Model: 
-
-
-
-
-
-
