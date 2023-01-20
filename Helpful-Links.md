@@ -60,3 +60,5 @@
 
 **[Crowdstrike Adversaries](https://adversary.crowdstrike.com/en-US/)**
 
+**[Hak5(pen testing equipment shop) ](https://shop.hak5.org/)**
+
