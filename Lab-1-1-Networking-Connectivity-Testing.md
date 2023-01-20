@@ -1,7 +1,6 @@
 ## **Network Discovery Lab Part 1**
 
-Search "windows defender firewall" 
-Turn off public and private network firewall 
+**Search "windows defender firewall" Turn off public and private network firewall **
 ![image](https://user-images.githubusercontent.com/113212665/213735391-bdef9033-9c19-4050-bb16-58d7efb61783.png)
 run command **ipconfig**
 
