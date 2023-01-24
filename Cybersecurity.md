@@ -14,6 +14,8 @@
 
 **[[Wi-Fi Pineapple]]**
 
+[[Kensington lock]]
+
 **[[Firewall]]**
 
 **[[Google Dorking]]**
