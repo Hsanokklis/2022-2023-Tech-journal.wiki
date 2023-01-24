@@ -2,6 +2,8 @@
 
 [[Bandwidth]]
 
+[[Binary]]
+
 [[BIOS]]
 
 [[Chipset]]
