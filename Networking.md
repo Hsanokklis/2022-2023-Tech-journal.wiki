@@ -54,7 +54,7 @@
 
 [[Network Interface Controller(NIC)]]
 
-[[Network Topologies]]
+[[Network Addressing]]
 
 [[NIC(network interface card)]]
 
