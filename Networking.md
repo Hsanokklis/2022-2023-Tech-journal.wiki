@@ -24,6 +24,8 @@
 
 [[Hardening]]
 
+[[Hexadecimal]]
+
 [[Hub]]
 
 [[I/O]]
