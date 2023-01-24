@@ -38,6 +38,8 @@
 
 [[KVM switch]]
 
+[[Latency]]
+
 [[LAN]]
 
 [[Linux]]
