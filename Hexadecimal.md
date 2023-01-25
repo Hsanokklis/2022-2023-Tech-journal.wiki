@@ -32,3 +32,6 @@ Hexadecimal is a base 16-number system, it uses characters 0-F
 
 15 - F 
 
+![image](https://user-images.githubusercontent.com/113212665/214452616-c7c14bad-7be5-4888-b49e-b6c72f895d54.png)
+
+
