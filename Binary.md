@@ -1,6 +1,9 @@
 Binary is a base 2 number system 
+
 Charged - 1 
+
 Discharged - 0 
+
 a byte is 8 bites
 
 256 128 64 32 28 16 8 4 2 1
