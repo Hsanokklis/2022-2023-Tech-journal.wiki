@@ -54,6 +54,28 @@ It is the MAC address of the Source in the request packet because the MAC addres
 
 ![image](https://user-images.githubusercontent.com/113212665/215136612-b1cc8e0a-b43f-4879-b504-101a540419c8.png)
 
+2. What is the first IPv4 IP address from the site?
+
+![image](https://user-images.githubusercontent.com/113212665/215165561-a088797f-0c57-4288-b406-7a711c552a6c.png)
+
+![image](https://user-images.githubusercontent.com/113212665/215165660-ef4ab929-5047-4b54-a30d-5eff537524c5.png)
+
+_you can find the IP address in both packet tracer and the command line when the site was pinged_
+
+3. Click on the ICMP Ping Request packet and record the the source and destination MAC addresses. 
+
+![image](https://user-images.githubusercontent.com/113212665/215166178-f76dfb8c-24df-40c7-812d-b3ab5387aeb8.png)
+
+![image](https://user-images.githubusercontent.com/113212665/215166692-bf3b8b56-ac3e-4d94-bbe9-48ad0905a315.png)
+
+_MAC address of source: 00:0c:29:6f:4e:25_
+
+_MAC address of destination: ec:13:db:c8:8e:81_
+
+_The reason that you don't see the MAC address for the server that the website is on is because you can't. You are only able to see the MAC of the host device and the default gateway._
+
+__
+
 
 
 
