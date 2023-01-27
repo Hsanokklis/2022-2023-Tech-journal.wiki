@@ -43,6 +43,7 @@ The bottom category is subcategories
 ![image](https://user-images.githubusercontent.com/113212665/215124610-fc4d76b6-3fec-47d8-aa51-82c5d72d8d59.png)
 
 ![image](https://user-images.githubusercontent.com/113212665/215124870-ed24bfe6-72fe-40c5-ba15-cf8f277c8738.png)
+
 The devices are now connected(at first the arrows are blinking and one is green and one is amber but then they both turn green) 
 
 8. Now we are going to cable all the PCs
