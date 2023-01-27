@@ -34,6 +34,19 @@ _Ip address for the default gateway: 192.168.3.250_
 
 ![image](https://user-images.githubusercontent.com/113212665/215134265-b49d6ce3-e6f5-4b6b-aa4a-9c29db28cf14.png)
 
+Question: What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?
+
+It is the MAC address of the Source in the request packet because the MAC address is burned into the NIC so its the same.  
+
+![image](https://user-images.githubusercontent.com/113212665/215135365-afc1bbcb-38df-49c5-8b04-c6ab102846a2.png)
+
+# Part 2: Observe a simple capture - Ping outside LAN IP addresses
+
+1. Repeat the Wireshark capture of a ping - but this time use https://www.timeslive.co.za/
+
+![image](https://user-images.githubusercontent.com/113212665/215136612-b1cc8e0a-b43f-4879-b504-101a540419c8.png)
+
+
 
 
 
