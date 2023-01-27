@@ -27,6 +27,7 @@ _Ip address for the default gateway: 192.168.3.250_
 ![image](https://user-images.githubusercontent.com/113212665/215133345-7c99d27a-23b2-4703-a372-85ea8e995a87.png)
 
 _MAC address of the source(host computer): 00:0c:29:6f:4e:25_
+
 _MAC address of the destination(default gateway): ec:13:db:c8:8e:81_
 
 3. Click on the ICMP Ping **Reply** packet 
