@@ -38,7 +38,11 @@ _MAC address of the destination(default gateway): ec:13:db:c8:8e:81_
 
 ![image](https://user-images.githubusercontent.com/113212665/215134265-b49d6ce3-e6f5-4b6b-aa4a-9c29db28cf14.png)
 
-Question: What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?
+_MAC address of source(defualt gateway): ec:13:db:c8:8e:81_
+
+_MAC address of the destination(host computer): 00:0c:29:6f:4e:25_
+
+**Question: What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?**
 
 It is the MAC address of the Source in the request packet because the MAC address is burned into the NIC so its the same.  
 
