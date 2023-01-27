@@ -2,7 +2,7 @@
 
 ***
 
-## Step 1: Observe a simple capture - Ping the Default Gateway 
+## Part 1: Observe a simple capture - Ping the Default Gateway 
 
 1. Capture a "ping" to the default gateway
 
@@ -52,7 +52,7 @@ It is the MAC address of the Source in the request packet because the MAC addres
 
 ![image](https://user-images.githubusercontent.com/113212665/215135365-afc1bbcb-38df-49c5-8b04-c6ab102846a2.png)
 
-# Part 2: Observe a simple capture - Ping outside LAN IP addresses
+## Part 2: Observe a simple capture - Ping outside LAN IP addresses
 
 1. Repeat the Wireshark capture of a ping - but this time use https://www.timeslive.co.za/
 
