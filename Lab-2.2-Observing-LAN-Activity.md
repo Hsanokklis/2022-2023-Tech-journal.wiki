@@ -1,8 +1,8 @@
-# Step 1: Observe a simple capture - Ping the Default Gateway 
-
-## Summary: In this lab our objective was to understand the role of MAC addresses in LAN communication. To do this we used Wireshark to monitor a ping from our host computer to the default gateway, and a ping to an external website. 
+# Summary: In this lab our objective was to understand the role of MAC addresses in LAN communication. To do this we used Wireshark to monitor a ping from our host computer to the default gateway, and a ping to an external website. 
 
 ***
+
+## Step 1: Observe a simple capture - Ping the Default Gateway 
 
 1. Capture a "ping" to the default gateway
 
