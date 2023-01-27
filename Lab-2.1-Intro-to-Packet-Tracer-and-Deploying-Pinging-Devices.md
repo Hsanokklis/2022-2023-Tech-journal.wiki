@@ -1,4 +1,4 @@
-# Summary: Our objective in this lab was to begin to understand the working of Cisco Packet Tracer. We made an Cisco networking academy account, and then practices deploying devices in a network. 
+# Summary: Our objective in this lab was to begin to understand the functionality and layout of Cisco Packet Tracer. We made an Cisco networking academy account, and  practiced deploying network devices. 
 
 ***
 
