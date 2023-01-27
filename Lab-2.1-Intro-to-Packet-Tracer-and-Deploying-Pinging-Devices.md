@@ -1,11 +1,15 @@
-# **Part 1: setup** 
+# Summary: Our objective in this lab was 
+
+***
+
+## **Part 1: setup** 
 
 **Step 0: Install Packet Tracer on your personal computer**
 _It was already on my host workstation_ 
 
 **1. Register for a Cisco Network Academy Account**
 
-# Part 1: Lab
+## Part 2: Lab
 
 Use Packet Tracer and follow the instructions in the following lab manual
 
