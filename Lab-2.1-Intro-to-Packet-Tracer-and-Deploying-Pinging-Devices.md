@@ -68,6 +68,7 @@ Click on Gigabit 0/1 for both switches
 The wire eventually turns green! 
 
 10. Put your name in! 
+
 ![image](https://user-images.githubusercontent.com/113212665/215126498-bcbbc6fa-d8b4-4590-b84d-0d00d35c5e83.png)
 
 
