@@ -20,10 +20,12 @@ Use Packet Tracer and follow the instructions in the following lab manual
 2. Learn how to deploy devices and cable them in Packet Tracer
 
 ![image](https://user-images.githubusercontent.com/113212665/215122241-8688b79a-1c51-4645-8c0f-65afa7235881.png)
+
 The top row is categories of devices 
 
 
 ![image](https://user-images.githubusercontent.com/113212665/215122910-74e58a4b-db94-41be-8e9f-27f326a730c3.png)
+
 The bottom category is subcategories
 
 3.Deploy two 2960 switches 
@@ -56,11 +58,13 @@ The devices are now connected(at first the arrows are blinking and one is green 
 ![image](https://user-images.githubusercontent.com/113212665/215125619-1921c97f-bc3a-470a-b1f6-e7388728424a.png)
 
 9. Now we are going to connect the switches with a "copper cross over cable"
+
 Click on Gigabit 0/1 for both switches
 
 ![image](https://user-images.githubusercontent.com/113212665/215126087-fcd4e4f6-ae79-4bf9-be98-9969c04f1463.png)
 
 ![image](https://user-images.githubusercontent.com/113212665/215126131-49075d45-8020-4902-8dfb-c9a13973d92e.png)
+
 The wire eventually turns green! 
 
 10. Put your name in! 
