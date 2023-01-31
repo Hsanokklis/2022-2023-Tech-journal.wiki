@@ -47,3 +47,5 @@
 
 ### arp -a 
 * displays your arp table 
+
+![image](https://user-images.githubusercontent.com/113212665/215811580-200b2c8a-413b-4265-8726-895fcb3fa2be.png)
