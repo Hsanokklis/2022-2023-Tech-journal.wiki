@@ -44,3 +44,6 @@
 
 ### tasklist
 * shows applications running in system
+
+### arp -a 
+* displays your arp table 
