@@ -38,6 +38,8 @@
 
 [[FTP]]
 
+[[Golden Image]]
+
 [[Google Dorking]]
 
 [[Hardening of Servers]]
