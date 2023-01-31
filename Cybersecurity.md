@@ -20,6 +20,8 @@
 
 [[Cite Certificate]]
 
+[[Checksum]]
+
 [[Compressed File]]
 
 [[DDoS]]
