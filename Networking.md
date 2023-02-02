@@ -24,6 +24,8 @@
 
 [[FAT32/FAT16 drives]]
 
+[[Gateway]]
+
 [[Hardening]]
 
 [[Hexadecimal]]
