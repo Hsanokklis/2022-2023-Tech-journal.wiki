@@ -94,6 +94,7 @@ Go to Permissions:
 
 
 Make a txt file in TestMonkey 
+
 ![image](https://user-images.githubusercontent.com/113212665/216790221-662d9426-6b72-4d0a-9fe3-ee4b3a9804ea.png)
 
 
@@ -106,11 +107,27 @@ James connecting to VM
 ![image](https://user-images.githubusercontent.com/113212665/216790455-e3228f51-bb61-494f-a281-8a5b8cf1d209.png)
 
 I had to share the folder
+
 ![image](https://user-images.githubusercontent.com/113212665/217330593-2f628ac1-f145-4659-956d-001336b89772.png)
 
 I gave permissions to James and Mike with the sharing part 
+
 ![image](https://user-images.githubusercontent.com/113212665/217330650-3566b45f-a6e8-4813-b3a1-1ca7c8cf433a.png)
 
+
+To add users that were able to remote desktop into the VM we went to control panel --> System and Security --> System ---> Allow remote access --> select users
+
+![image](https://user-images.githubusercontent.com/113212665/217333445-6e41387b-03f7-4cb7-af9f-5aef44390609.png)
+
+![image](https://user-images.githubusercontent.com/113212665/217333479-a75f1988-24d1-43e6-8124-00e0f3929f74.png)
+
+This is when the user Mike remoted into my desktop
+
+![image](https://user-images.githubusercontent.com/113212665/217333733-fdf4f0bd-b68f-4828-81c7-8fbbcf654ba1.png)
+
+
+Denied access for the Mike user! 
+![image](https://user-images.githubusercontent.com/113212665/217336677-acb846a2-7665-477a-8e97-3a7c08290111.png)
 
 
 
