@@ -1,5 +1,7 @@
 ### Summary: 
 
+Lab link: https://champlain.instructure.com/courses/2028042/files/256580715/download?wrap=1
+
 Go to Programs--> Programs and features --> Turn Windows features on or off
 
 ![image](https://user-images.githubusercontent.com/113212665/216788305-671a4c9e-e5bf-413a-9d0b-8e5be0ec026d.png)
@@ -102,5 +104,13 @@ Enable remote desktop in settings
 James connecting to VM 
 
 ![image](https://user-images.githubusercontent.com/113212665/216790455-e3228f51-bb61-494f-a281-8a5b8cf1d209.png)
+
+I had to share the folder
+![image](https://user-images.githubusercontent.com/113212665/217330593-2f628ac1-f145-4659-956d-001336b89772.png)
+
+I gave permissions to James and Mike with the sharing part 
+![image](https://user-images.githubusercontent.com/113212665/217330650-3566b45f-a6e8-4813-b3a1-1ca7c8cf433a.png)
+
+
 
 
