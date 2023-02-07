@@ -129,5 +129,8 @@ This is when the user Mike remoted into my desktop
 Denied access for the Mike user! 
 ![image](https://user-images.githubusercontent.com/113212665/217336677-acb846a2-7665-477a-8e97-3a7c08290111.png)
 
+Me connecting to mikes computer: 
+![image](https://user-images.githubusercontent.com/113212665/217339123-74356913-a9ad-4155-a572-79295dba3a01.png)
+
 
 
