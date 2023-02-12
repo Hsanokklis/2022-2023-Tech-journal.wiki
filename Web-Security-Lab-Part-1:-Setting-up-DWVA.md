@@ -172,6 +172,18 @@ _This is the list of databases_
 
 ![image](https://user-images.githubusercontent.com/113212665/218341155-869602e4-c926-4933-88ac-d755c5daaa23.png)
 
+20. Input the reCAPTCHA key(in the lab instructions) 
+
+![image](https://user-images.githubusercontent.com/113212665/218341328-cd285267-3330-49e4-b370-59e2eadfcdf1.png)
+
+21. Change default secuirty level to low 
+
+![image](https://user-images.githubusercontent.com/113212665/218341376-c29bf5f7-abf3-4adf-9f4b-0c09c75f2b42.png)
+
+![image](https://user-images.githubusercontent.com/113212665/218341455-75272bc1-f73d-4815-af19-bf7318057fe8.png)
+
+
+
 
 
 
