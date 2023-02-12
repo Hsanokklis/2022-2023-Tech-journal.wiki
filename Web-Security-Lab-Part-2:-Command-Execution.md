@@ -54,8 +54,9 @@ _You should get the ping response, but also a directory listing from the server_
 
 _I typed in the command 192.168.7.85 && ipconfig /all and I was able to find the MAC address_
 
-![image](https://user-images.githubusercontent.com/113212665/218342823-855bb497-c21a-4753-bc24-b61237a067d7.png)
+![image](https://user-images.githubusercontent.com/113212665/218342892-d328fbf5-75a6-4892-a802-fd926c188d6c.png)
 
+![image](https://user-images.githubusercontent.com/113212665/218342823-855bb497-c21a-4753-bc24-b61237a067d7.png)
 
 * Find the original install time & date.
 
