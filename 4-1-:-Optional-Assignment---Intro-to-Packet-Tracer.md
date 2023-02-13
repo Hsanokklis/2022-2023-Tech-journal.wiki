@@ -2,6 +2,8 @@
 
 ## [[Deploying Devices]] 
 
+## [[GUI and CLI Configuration in Cisco Packet Tracer]]
+
 
 
 
