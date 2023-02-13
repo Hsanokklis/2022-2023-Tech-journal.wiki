@@ -17,7 +17,7 @@
 
 ## [[Packet Tracer Assessments]] 
 
-##[[Using .pka Activities]]
+##[[Create a simple network]]
 
 
 
