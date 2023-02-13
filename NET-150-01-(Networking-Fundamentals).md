@@ -8,4 +8,4 @@
  
 ## [[Week 3: LANs and ARP]]
 
-#3 [[Week 4: Interconnecting LANs]]
+## [[Week 4: Interconnecting LANs]]
