@@ -24,7 +24,7 @@ Provides access to the command line interface of a Cisco device. Using the CLI t
 
 For some end devices, such as PCs and laptops, Packet Traces provides a desktop interface that gives you access to OP configuration, wireless configuration, a command prompt, a web browser, and other applications 
 
-** Services Tab** 
+**Services Tab** 
 
 A server has all of the functions of a host with the addition of one more tab, the Services tab. This tab allows a server to be configured with common server processes such as HTTP, DHCP, DNS, or other services. as shown in the figure. 
 
