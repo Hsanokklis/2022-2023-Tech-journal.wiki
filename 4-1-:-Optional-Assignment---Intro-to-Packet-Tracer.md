@@ -13,7 +13,7 @@
 
 # Module 2 Cisco Packet Tracer File Types 
 
-[[File Types]]
+## [[File Types]]
 
 
 
