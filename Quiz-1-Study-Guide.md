@@ -14,4 +14,5 @@ This is a study guide and reminder to review the following for the quiz!
 * The role of the Default Router/Default Gateway
 * ARP and the Default Gateway
 * ARP and Broadcast Domains
+
 Quiz will be a combination of multiple choice and short answer
