@@ -82,6 +82,20 @@ Task:
 
 ![image](https://user-images.githubusercontent.com/113212665/218356201-156ac654-8bd8-4155-9b73-109ccf299aad.png)
 
+### **Reflection**
+
+**Besides Ethernet and the console cables, what are other ways to connect devices?**
+
+* Wireless cables, USB cables 
+
+**What is the difference between the wiring closet Rack, Table and Shelf?**
+
+* Heavy devices such as servers and network devices are mounted on the rack. PCs, laptops and other "personal" devices are placed on the table. The shelf is for unused devices.
+
+**How does logical mode differ from physical mode?**
+
+* Logical mode provides a high level view of our network toplogy, and ignores any of the physical aspect of the network. Physical mode takes account of the physical scale and placement of the devices in the network. 
+
 
 
 
