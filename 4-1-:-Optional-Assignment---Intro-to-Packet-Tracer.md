@@ -4,6 +4,9 @@
 
 ## [[GUI and CLI Configuration in Cisco Packet Tracer]]
 
+## [[Packet Tracer Tutored Activity]] 
+
+
 
 
 
