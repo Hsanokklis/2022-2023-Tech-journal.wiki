@@ -1,0 +1,61 @@
+### Summary: 
+
+**Objectives: Build and observe a Simple Network with 2 Networks**
+
+Goals: 
+
+* Observe the role of the router
+* Identify the impact of each networks as it's own Broadcast Domain
+
+
+Doc Link 
+
+***
+
+
+**1. Deploy and name your devices**
+
+![image](https://user-images.githubusercontent.com/113212665/218635826-27ed9408-de3a-4993-8360-f638d8a55241.png)
+
+**2. Connect your devices**
+
+1. Foster Laptop(FastEthernet) --> Foster Switch(FastEthernet0/1)
+
+1. Skiff Server(FastEthernet0) --> Skiff Switch(FastEthernet0/1)
+
+1. Foster Switch(FastEthernet0/2) --> CNCS Router(FastEthernet0/0)
+
+1. Skiff Switch(FastEthernet0/2) --> CNCS Router(FastEthernet0/1)
+
+_I had to turn on the ports for the Ethernet connects in the CNCS router_ 
+
+![image](https://user-images.githubusercontent.com/113212665/218636619-68c69f5f-1d12-4dde-832c-363ec7e061d4.png)
+
+
+**3. Assign the IP 192.168.3.1 and subnet mask 255.255.255.0 to the Interface connected to the Foster Network**
+
+![image](https://user-images.githubusercontent.com/113212665/218636978-7c076d35-e1c6-42e4-aa49-b79cf1d22dcf.png)
+
+**4. Assign the IP 192.168.1.1 and subnet mask 255.255.255.0 to the Interface connected to the Skiff Network**
+
+![image](https://user-images.githubusercontent.com/113212665/218637120-2980d0b2-227a-4fef-87de-c1a9d37ab628.png)
+
+**5. Configure IP's subnet mask and Default Gateway on the Laptop and Server**
+
+* On the Laptop assign 192.168.3.20, mask 255.255.255.0 and 192.168.3.1 as the Gateway
+* On the Server assign 192.168.1.40 Mask 255.255.255.0 and 192.168.1.1 as the Gateway
+
+**6. Ping the server from the laptop:**
+
+![image](https://user-images.githubusercontent.com/113212665/218637868-51946d9e-ae6a-48b5-937e-dbda7ea2742a.png)
+
+
+
+
+
+
+
+
+
+
+
