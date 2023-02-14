@@ -86,6 +86,13 @@ _Use copper straight-through wires since they are unalike devices_
 
 **9. From the command prompt on PC0, ping PC3 using it’s IP address.**
 
+![image](https://user-images.githubusercontent.com/113212665/218628065-5088f83c-aa3a-4a2a-b120-121e8b260969.png)
+
+**10. Now, inspect the configuration of the Switch in the CLI using show mac-address-table.**
+
+![image](https://user-images.githubusercontent.com/113212665/218628295-902439cc-dd2e-4641-a3d2-add35a2b7e09.png)
+
+
 
 
 
