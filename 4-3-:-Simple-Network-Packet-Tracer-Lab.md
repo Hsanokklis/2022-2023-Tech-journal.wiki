@@ -49,6 +49,16 @@ _I had to turn on the ports for the Ethernet connects in the CNCS router_
 
 ![image](https://user-images.githubusercontent.com/113212665/218637868-51946d9e-ae6a-48b5-937e-dbda7ea2742a.png)
 
+### Traffic Analysis in Packet Tracer
+
+1. Go into "Simulation Mode" in Packet Tracer (stopwatch on lower right)
+
+2. From Laptop - open up "Web Browser" on Laptop Desktop
+
+3. Enter the IP address of server and hit "go"
+
+
+
 
 
 
