@@ -182,6 +182,11 @@ _This is the list of databases_
 
 ![image](https://user-images.githubusercontent.com/113212665/218341455-75272bc1-f73d-4815-af19-bf7318057fe8.png)
 
+### Fully setup DVWA 
+
+![image](https://user-images.githubusercontent.com/113212665/218822537-adf66682-061d-4c20-a20e-7b7eecff7d27.png)
+
+
 
 
 
