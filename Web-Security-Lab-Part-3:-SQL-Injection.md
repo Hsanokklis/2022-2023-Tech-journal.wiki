@@ -22,6 +22,7 @@ _ This means that this command is being executed in the database **SELECT First_
 
 * code '=> gives me a fatal error 
 
+
 ![image](https://user-images.githubusercontent.com/113212665/218343427-a9c079d7-33a4-45ef-ab65-831288339380.png)
 
 3. Test code ' or 1=1# (when I did the code ' or 1=1# => it returned the same thing) 
