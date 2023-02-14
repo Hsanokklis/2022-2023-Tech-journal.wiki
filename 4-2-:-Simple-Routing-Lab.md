@@ -93,6 +93,13 @@ _you can watch the packets go between the switch and each other_
 
 **Why does the Destination MAC of the packet arriving at the switch match the Source MAC of the packet leaving the switch?**
 
+This is because PC0 first destination is really the switch, so that will be the destination of the packet arriving at the switch. The packet leaving the switch will be leaving from the source which is technically the switch so it will be the same as the previous destination. 
+
+
+How do you set the gateway address on a workstation in Packet Tracer?
+How do you set the IP and subnet mask on different interfaces of a multilayer switch?
+How do you enter simulation mode in Packet Tracer?
+How do you set which types of packets you want to see in Simulation Mode?
 
 
 
