@@ -29,7 +29,7 @@ _ This means that this command is being executed in the database **SELECT First_
 
 ![image](https://user-images.githubusercontent.com/113212665/218343542-be84e42e-9557-4af8-b3ca-a1c4dce4f76c.png)
 
-4. Test code ** ' or 0=0 union select null, version() #**
+4. Test code **' or 0=0 union select null, version() #**
 
 ![image](https://user-images.githubusercontent.com/113212665/218343621-28868cf0-fc1a-4dce-9074-5ed8117cf1d4.png)
 
