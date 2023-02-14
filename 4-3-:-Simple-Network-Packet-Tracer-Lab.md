@@ -57,8 +57,13 @@ _I had to turn on the ports for the Ethernet connects in the CNCS router_
 
 3. Enter the IP address of server and hit "go"
 
+5. Continue until you see HTTP Packets in the Simulation Panel
 
+![image](https://user-images.githubusercontent.com/113212665/218780888-78880192-86d3-49db-9062-afc3c347061d.png)
 
+6. Review Packet Details of a HTTP Packet in the Simulation Panel
+
+![image](https://user-images.githubusercontent.com/113212665/218780068-a6887858-3b1d-42a8-89ad-057de6e4bf1c.png)
 
 
 
