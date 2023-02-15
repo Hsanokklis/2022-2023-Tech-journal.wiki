@@ -20,6 +20,8 @@ Doc link
 
 _What is a subnet mask?_ 
 
+It's used to divide Ip addresses into 2 parts. One part identifies the host computer and the other identifies the network it belongs to. 
+
 ![image](https://user-images.githubusercontent.com/113212665/218629950-b46ddda9-920b-40d4-8c63-c5f602664e15.png)
 
 **3. Since we'll be pinging across different networks, we'll need to define the gateway addresses for our PCs.**
