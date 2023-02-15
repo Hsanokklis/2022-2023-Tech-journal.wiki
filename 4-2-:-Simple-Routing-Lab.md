@@ -30,6 +30,9 @@ It's used to divide Ip addresses into 2 parts. One part identifies the host comp
 
 _Define default gateway?_
 
+The default gateway allows for connection between networks. If you are on a LAN and you want to communicate with google, you have to go through the default gateway first. 
+
+
 **4. Enter the following gateway IPs for each PC:**
 
 ![image](https://user-images.githubusercontent.com/113212665/218630442-877baf07-3282-4b71-b65a-3033a252eb4c.png)
