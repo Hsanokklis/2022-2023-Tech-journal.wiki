@@ -31,6 +31,8 @@ _Hold the mouse over the switch to see the configuration._
 
 No, there are no IP addresses assigned. 
 
+![image](https://user-images.githubusercontent.com/113212665/218937320-2ddeb17d-3fd0-423d-a9cd-3315c7c732aa.png)
+
 **3. Click on PC0 --> desktop tab --> command prompt**
 
 * Type arp  –a to  see the arp table and review to see if there are any entries
