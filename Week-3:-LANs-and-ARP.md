@@ -1,4 +1,8 @@
-[LANs and ARP Presentation](https://champlain.instructure.com/courses/2027978/files/255253239/download?download_frd=1)
+[LANs and ARP Lecture](https://champlain.instructure.com/courses/2027978/files/255253239/download?download_frd=1)
+
+[Networking Essentials Chapter 5 Textbook pdf](https://champlain.instructure.com/courses/2027978/files/255253319/download?download_frd=1)
+
+[[Chapter 5 Reading Quiz]]
 
 [[Lab 3-1: ARP Observation]] 
 
