@@ -6,7 +6,7 @@
 * To become familiar with Cisco's network emulator tool - Packet Tracer
 * To gain some more exposure to Address Resolution Protocol and Ethernet and develop a deeper understanding of the relationship between these two protocols.
 
-Doc link
+[Doc Link](https://docs.google.com/document/d/1q59XmcXlE__xAh06nVTozMPezS4ymWsMWcoawFWz0YU/edit?usp=sharing)
 
 
 ***
