@@ -53,7 +53,7 @@ The default gateway allows for connection between networks. If you are on a LAN 
 
 ![image](https://user-images.githubusercontent.com/113212665/218631576-fc32a9bd-cc9c-4127-a712-e9259d1e2dfd.png)
 
-* Pinging PC1 from PC0 
+* Pinging PC2 from PC0 
 
 ![image](https://user-images.githubusercontent.com/113212665/218631612-ccc3f674-5777-4b46-894a-993d7d15676c.png)
 
