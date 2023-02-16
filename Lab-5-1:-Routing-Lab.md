@@ -105,7 +105,7 @@ _THESE THREE IPS WILL BE USED AT THE DEFAULT GATEWAY IP ADDRESSES SINCE YOU ARE 
 
 **5.Once all of the interfaces are configured, try pinging from HELLO! laptop to Ping Me laptop**
 
-_successful ping from HELLO!(192.168.3.30) to Ping Me(192.168.2.10)
+_successful ping from HELLO!(192.168.3.30) to Ping Me(192.168.2.10)_
 
 ![image](https://user-images.githubusercontent.com/113212665/219251090-e7c79e02-677f-4c29-8504-30724260f7af.png)
 
