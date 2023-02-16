@@ -6,8 +6,7 @@ Goals:
 * Observe the Layer 2 header changes as a packet crosses a router
 * Recognize the role of the default gateway
 
-Doc Link 
-
+[Doc Link](https://docs.google.com/document/d/1JigHc94TAIqqK6ZUHkF4eX2tLv43u4xUNOblOl8hxfE/edit?usp=sharing)
 
 ***
 
