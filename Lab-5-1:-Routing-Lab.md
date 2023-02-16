@@ -146,6 +146,8 @@ _I had to use the copper cross over wire to connect the switch to the sniffer_
 
 **What was different about the sniffer information when it was connected to a hub?**
 
+The hub sniffer GUI only displayed the ARP and ping packets that were broadcasted. The switch sniffer GUI had a lot more packets that were travelling such as STP and DTP.
+
 
 
 
