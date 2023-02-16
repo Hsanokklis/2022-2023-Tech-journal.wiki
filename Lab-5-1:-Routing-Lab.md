@@ -115,3 +115,38 @@ _successful ping from HELLO!(192.168.3.30) to Ping Me(192.168.2.10)
 
 _the router is connecting LANs, the switch is connecting the PCs_ 
 
+### Part 2: Packet Capture Observation
+
+1. Install a Sniffer between the switch and the router 
+
+* Go to end devices and drag the sniffer onto the screen 
+
+![image](https://user-images.githubusercontent.com/113212665/219254320-0cd0c5e8-7e21-4975-955e-82be151a9eb2.png)
+
+* Connect the switch and the router to the sniffer
+
+![image](https://user-images.githubusercontent.com/113212665/219255525-8145fb8e-af6e-4c5a-9377-6d67375d6b5d.png)
+
+_I had to use the copper cross over wire to connect the switch to the sniffer_ 
+
+
+**2. Using the sniffer inspect packets going from HELLO! to Ping Me and back.  Ping both ways**
+
+![image](https://user-images.githubusercontent.com/113212665/219255875-6499a74a-33d0-4abe-a5bb-dc8245ff3790.png)
+
+![image](https://user-images.githubusercontent.com/113212665/219256329-4ea1eeb6-56f3-4347-8914-81006ac9ac96.png)
+
+**3. Replace switch with a hub and repeat above steps**
+
+![image](https://user-images.githubusercontent.com/113212665/219256690-aebc5a5e-bd73-42d1-8044-57f2250664a0.png)
+
+* GUI with hub
+
+![image](https://user-images.githubusercontent.com/113212665/219256866-23866517-b57d-42d2-8472-684d31d2691d.png)
+
+**What was different about the sniffer information when it was connected to a hub?**
+
+
+
+
+
