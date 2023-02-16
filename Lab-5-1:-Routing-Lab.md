@@ -69,37 +69,37 @@ _COPPER STRAIGHT-THROUGH WIRES ARE USED TO CONNECTED DEVICES OPERATEING AT DIFFE
 
 _THESE THREE IPS WILL BE USED AT THE DEFAULT GATEWAY IP ADDRESSES SINCE YOU ARE TECHNICALLY CONNECTING 3 LANS_ 
 
-4.  Set the appropriate IP's to your workstation's. Workstations IP should be in same network as default gateway. 
+**4.  Set the appropriate IP's to your workstation's. Workstations IP should be in same network as default gateway.**
 
 **IP addresses for the PCs**
 
 * Ping Me(Ethernet1/0) 
 
-![image](https://user-images.githubusercontent.com/113212665/219249149-2a0d3093-9669-4c70-8700-10b545b18aad.png)
+![image](https://user-images.githubusercontent.com/113212665/219250590-ee4fa3c2-f201-44a0-9a0f-e298c9abd976.png)
 
 ![image](https://user-images.githubusercontent.com/113212665/219249195-a08f944e-4d49-404f-a699-a667c3d82ac4.png)
 
 * PC3 (FastEthernet0/0)
 
-![image](https://user-images.githubusercontent.com/113212665/219249301-7815512c-91d0-4f89-a653-a15aa0000924.png)
+![image](https://user-images.githubusercontent.com/113212665/219250519-bd756937-5ce7-4820-b3b2-81e212a38fdb.png)
 
 ![image](https://user-images.githubusercontent.com/113212665/219249325-c3d20b1e-9b48-46d2-906b-0564529ffba6.png)
 
 * PC HELLO! 
 
-![image](https://user-images.githubusercontent.com/113212665/219249699-21b5c2db-a3b2-4dd5-af60-804bd33a0618.png)
+![image](https://user-images.githubusercontent.com/113212665/219250428-2503fc23-17af-4d01-b081-1edd0f3f0d74.png)
 
 ![image](https://user-images.githubusercontent.com/113212665/219249736-f9d82484-8bfa-436c-80b9-69e78d22c1fc.png)
 
 * PC1
 
-![image](https://user-images.githubusercontent.com/113212665/219249850-16f66e82-b6bf-4052-904d-a54e982748ae.png)
+![image](https://user-images.githubusercontent.com/113212665/219250377-cd1041df-5a16-4c3c-91cd-76563882f7d9.png)
 
 ![image](https://user-images.githubusercontent.com/113212665/219249888-f7cde70a-e4ba-46de-b548-334dfdf53560.png)
 
 * PC2
 
-![image](https://user-images.githubusercontent.com/113212665/219249947-ef3eb2f0-2d65-42eb-84e8-3ed16862c4b2.png)
+![image](https://user-images.githubusercontent.com/113212665/219250332-bb8e795d-09a7-48c4-8aed-9635875bb928.png)
 
 ![image](https://user-images.githubusercontent.com/113212665/219249975-de5b640e-43a7-4a93-b45f-8d78868f407f.png)
 
