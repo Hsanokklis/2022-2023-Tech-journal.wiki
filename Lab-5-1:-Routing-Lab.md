@@ -109,22 +109,9 @@ _successful ping from HELLO!(192.168.3.30) to Ping Me(192.168.2.10)
 
 ![image](https://user-images.githubusercontent.com/113212665/219251090-e7c79e02-677f-4c29-8504-30724260f7af.png)
 
+**Diagram of Understanding:**
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/113212665/219253180-3bd8a9e1-3719-4dba-8ec7-2ef4a370346b.png)
 
 _the router is connecting LANs, the switch is connecting the PCs_ 
 
