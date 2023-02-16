@@ -55,20 +55,66 @@ _COPPER STRAIGHT-THROUGH WIRES ARE USED TO CONNECTED DEVICES OPERATEING AT DIFFE
 
 **3. Configure the IPs on the router interfaces. You will need 3 different network/IPs**
 
-* FastEthernet0/0 
+* FastEthernet0/0(PC3) 
 
-![image](https://user-images.githubusercontent.com/113212665/219234565-deb0c17d-c09b-4f23-a6de-26b69e8fc9d5.png)
+![image](https://user-images.githubusercontent.com/113212665/219248766-d1b0e7a8-b6d2-44a3-9b48-b7970e6127b2.png)
 
-* FastEthernet1/0
+* FastEthernet1/0(Ping Me)
 
-![image](https://user-images.githubusercontent.com/113212665/219234527-38c1c2b9-0bd7-4754-bb4c-ec6c105312be.png)
+![image](https://user-images.githubusercontent.com/113212665/219248872-4cefe742-b23a-4695-85ba-ed3e33c4ce48.png)
 
-* FastEthernet2/0 
+* FastEthernet2/0(Switch0) 
 
-![image](https://user-images.githubusercontent.com/113212665/219234771-3e01c14b-cf5a-49aa-a14f-3956e5e1f718.png)
+![image](https://user-images.githubusercontent.com/113212665/219248941-f9423159-f815-4112-83ce-8681b9f0b30c.png)
 
+_THESE THREE IPS WILL BE USED AT THE DEFAULT GATEWAY IP ADDRESSES SINCE YOU ARE TECHNICALLY CONNECTING 3 LANS_ 
 
 4.  Set the appropriate IP's to your workstation's. Workstations IP should be in same network as default gateway. 
+
+**IP addresses for the PCs**
+
+* Ping Me(Ethernet1/0) 
+
+![image](https://user-images.githubusercontent.com/113212665/219249149-2a0d3093-9669-4c70-8700-10b545b18aad.png)
+
+![image](https://user-images.githubusercontent.com/113212665/219249195-a08f944e-4d49-404f-a699-a667c3d82ac4.png)
+
+* PC3 (FastEthernet0/0)
+
+![image](https://user-images.githubusercontent.com/113212665/219249301-7815512c-91d0-4f89-a653-a15aa0000924.png)
+
+![image](https://user-images.githubusercontent.com/113212665/219249325-c3d20b1e-9b48-46d2-906b-0564529ffba6.png)
+
+* PC HELLO! 
+
+![image](https://user-images.githubusercontent.com/113212665/219249699-21b5c2db-a3b2-4dd5-af60-804bd33a0618.png)
+
+![image](https://user-images.githubusercontent.com/113212665/219249736-f9d82484-8bfa-436c-80b9-69e78d22c1fc.png)
+
+* PC1
+
+![image](https://user-images.githubusercontent.com/113212665/219249850-16f66e82-b6bf-4052-904d-a54e982748ae.png)
+
+![image](https://user-images.githubusercontent.com/113212665/219249888-f7cde70a-e4ba-46de-b548-334dfdf53560.png)
+
+* PC2
+
+![image](https://user-images.githubusercontent.com/113212665/219249947-ef3eb2f0-2d65-42eb-84e8-3ed16862c4b2.png)
+
+![image](https://user-images.githubusercontent.com/113212665/219249975-de5b640e-43a7-4a93-b45f-8d78868f407f.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
