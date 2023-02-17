@@ -8,6 +8,6 @@
 
 [[4.2 : Simple Routing Lab]] 
 
-[[4-3 : Simple Network Packet Tracer Lab]] 
+[[4.3 : Simple Network Packet Tracer Lab]] 
 
 [[Quiz 1 Study Guide]]
