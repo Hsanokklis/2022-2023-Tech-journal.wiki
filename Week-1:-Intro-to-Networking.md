@@ -2,7 +2,7 @@
 
 [Lecture: The OSI Model](https://champlain.instructure.com/courses/2027978/files/255253205/download?download_frd=1)
 
-Chapter 1 Reading: 
+[[Chapter 1 Reading]] 
 
 [[Chapter 1 Reading Quiz]]
 
