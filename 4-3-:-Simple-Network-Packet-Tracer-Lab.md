@@ -8,8 +8,7 @@ Goals:
 * Identify the impact of each networks as it's own Broadcast Domain
 
 
-Doc Link 
-
+[Doc Link](https://docs.google.com/document/d/1QMODtq8QE5FNyQbYCltliuHhuzQh6EPoiC746aSuOAM/edit?usp=sharing)
 ***
 
 
