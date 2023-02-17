@@ -6,7 +6,7 @@
 
 [[4-1 : Observing ARP in Packet Tracer]] 
 
-[[4-2 : Simple Routing Lab]] 
+[[4.2 : Simple Routing Lab]] 
 
 [[4-3 : Simple Network Packet Tracer Lab]] 
 
