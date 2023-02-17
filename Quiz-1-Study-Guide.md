@@ -4,7 +4,10 @@ Please create a mind map sub the below material.
 
 This is a study guide and reminder to review the following for the quiz!
 
-* 7 Layers of OSI Model [[OSI Model]]
+* 7 Layers of OSI Model 
+
+![image](https://user-images.githubusercontent.com/113212665/219555505-1114884d-2cb1-416d-8d20-790af610698a.png)
+
 * Common Network Topologies (Bus, star, ring...)
 * Format of MAC addresses
 * Role of MAC addresses
@@ -34,3 +37,20 @@ Quiz will be a combination of multiple choice and short answer
 * Check your ARP cache before you ARP for anything(Check if the IP address you get are in your ARP cache)
 
 What are the 4 [[Topologies]]
+
+**What is the most commonly used networking topology?**
+
+* star
+
+**what addressing is used at the data link layer**
+
+* MAC address
+
+**What layers do NIC work at?**
+
+* physical and data link (because 1 can only talk to 2)
+
+
+
+
+
