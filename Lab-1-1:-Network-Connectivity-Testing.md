@@ -1,5 +1,9 @@
 ## Objectives: Test simple network connectivity using common command-line tools like ping, tracert, and nslookup. Introduce concepts of IP addresses and hostnames. 
 
+[Doc Link](https://docs.google.com/document/d/1CRCUAZDhrH57I15PtiZoxsTkqkGgIX6uXyRbVwPGV5Y/edit?usp=sharing)
+
+***
+
 ## **Network Discovery Lab Part 1**
 
 **Search "windows defender firewall", click on turn on/off firewall, Turn off public and private network firewall**
