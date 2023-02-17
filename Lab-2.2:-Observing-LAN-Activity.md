@@ -1,5 +1,7 @@
 ## **Summary**: In this lab our objective was to understand the role of MAC addresses in LAN communication. To do this we used Wireshark to monitor a ping from our host computer to the default gateway, and a ping to an external website. 
 
+[Doc Link](https://docs.google.com/document/d/1PboL3ebi2yHRsy7sfGLYeWv74gXcNEP4s6RQ7jTQii8/edit?usp=sharing)
+
 ***
 
 ## Part 1: Observe a simple capture - Ping the Default Gateway 
