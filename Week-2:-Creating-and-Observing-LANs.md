@@ -6,7 +6,7 @@
 
 [[Lab 2.1: Intro to Packet Tracer and Deploying/Pinging Device]]
 
-[[Lab 2-2: Observing LAN Activity]] 
+[[Lab 2.2: Observing LAN Activity]] 
 
 [[Chapter 1.5 Reading]]
 
