@@ -4,14 +4,20 @@ Please create a mind map sub the below material.
 
 This is a study guide and reminder to review the following for the quiz!
 
-* 7 Layers of OSI Model
+* 7 Layers of OSI Model [[OSI Model]]
 * Common Network Topologies (Bus, star, ring...)
 * Format of MAC addresses
 * Role of MAC addresses
 * Hubs and Switches
 * What ARP is for
+
+The Address Resolution Protocol is a communication protocol used for discovering the link layer address, such as a MAC address, associated with a given internet layer address, typically an IPv4 address. This mapping is a critical function in the Internet protocol suite
+
 * How ARP works (basic)
 * The role of the Default Router/Default Gateway
+
+The default gateway is the path used to pass information when the device doesn't know where the destination is. More directly, a default gateway is a router that connects your host to remote network segments. It's the exit point for all the packets in your network that have destinations outside your network.
+
 * ARP and the Default Gateway
 * ARP and Broadcast Domains
 
