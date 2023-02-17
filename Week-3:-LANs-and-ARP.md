@@ -4,7 +4,7 @@
 
 [[Lab 3-1: ARP Observation]] 
 
-[[Lab 3-2: Exploring Broadcast Domains]]
+[[Lab 3.2: Exploring Broadcast Domains]]
 
 [[Chapter 5 Reading]]
 
