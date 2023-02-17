@@ -10,4 +10,4 @@
 
 [[Pre-Lab Work]]
 
-[[Lab 1-1: Network Connectivity Testing]]
+[[Lab 1.1: Network Connectivity Testing]]
