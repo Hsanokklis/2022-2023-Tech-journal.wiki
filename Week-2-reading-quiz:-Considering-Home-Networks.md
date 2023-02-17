@@ -1,48 +1,25 @@
-## Question 1: 
 
-Look at Figure's 1-10 A and 1-10 B
+![image](https://user-images.githubusercontent.com/113212665/219551835-df772e1e-a1d4-47ec-b2d7-84e0e9f2322a.png)
 
 ![image](https://user-images.githubusercontent.com/113212665/215874358-4223c612-b451-4ac3-be8a-f534a8ee1e84.png)
 
-Based on your own understanding and as mentioned in the textbook, which one is used in most home networks today?
+_Figure a and b_ 
 
-Answer: 
+![image](https://user-images.githubusercontent.com/113212665/219551939-d1bc17dd-b5fd-4f92-a417-8ac0ceaf1e0a.png)
 
+![image](https://user-images.githubusercontent.com/113212665/219552174-b742143a-240f-407c-9dd9-330bf94be706.png)
 
-## Question 2: 
+![image](https://user-images.githubusercontent.com/113212665/219552238-e794c1af-53f0-41e7-8bfb-9b653d823c78.png)
 
-Wi-Fi stands for the _______, but also stands for ______. 
+![image](https://user-images.githubusercontent.com/113212665/219552269-48eb8838-6c92-4a71-a238-b572c0824934.png)
 
-Answers: 
+![image](https://user-images.githubusercontent.com/113212665/219552326-6aa3e433-855d-4a23-b323-860376424246.png)
 
-## Question 3: 
-
-Which 802.11 standard provides high speeds and operates at both 2.4 and 5GHz?
-
-Answer: 
-
-## Question 4: 
-
-Which one is NOT an advantage of using wireless networks within the home?
-
-Answer: 
-
-## Question 5: 
-
-The data rate for the connection to/from the ISP will be the limiting factor for the data transfer rate for public access
-
-Answer:
-
-## Question 6: 
+![image](https://user-images.githubusercontent.com/113212665/219552432-e2b2a1d4-3657-47bd-b361-17e74038ab98.png)
 
 ![image](https://user-images.githubusercontent.com/113212665/215877274-7f9b0631-e339-47bb-8317-55aa4b7715ba.png)
 
-## Question 7: 
-The name used to identify your wireless network and is used by your access point or wireless router to establish an association is:
-
 ![image](https://user-images.githubusercontent.com/113212665/215877513-9d759d28-0c65-4a4b-91c4-a4f9a58bb221.png)
-
-## Question 8: 
 
 ![image](https://user-images.githubusercontent.com/113212665/215879285-d2fe9b14-8d41-4564-a224-b31ca2a5ac23.png)
 
