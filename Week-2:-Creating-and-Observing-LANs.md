@@ -4,7 +4,7 @@
 
 [Lecture: Intro to Packet-Tracer ](https://champlain.instructure.com/courses/2027978/files/255253291/download?download_frd=1)
 
-[[Lab 2-1: Intro to Packet Tracer and Deploying/Pinging Device]]
+[[Lab 2.1: Intro to Packet Tracer and Deploying/Pinging Device]]
 
 [[Lab 2-2: Observing LAN Activity]] 
 
