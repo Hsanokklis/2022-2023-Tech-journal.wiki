@@ -1,5 +1,8 @@
 ## Summary:
 
+[Doc Link](https://docs.google.com/document/d/1SnzizZmxsORQvujrYFk4q5r3agvFOOc_zj55DvIMj4M/edit?usp=sharing)
+***
+
 ### Part 1: Capture and Analyze an ARP request 
 
 1. Clear the arp cache with the command **"arp -d"**
