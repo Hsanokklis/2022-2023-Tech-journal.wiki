@@ -27,4 +27,4 @@ Quiz will be a combination of multiple choice and short answer
 
 * Check your ARP cache before you ARP for anything(Check if the IP address you get are in your ARP cache)
 
-What are the 4 [[Netowork Topologies]]
+What are the 4 [[Topologies]]
