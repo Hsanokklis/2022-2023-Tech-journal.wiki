@@ -1,7 +1,6 @@
 ## Summary: 
 
-Doc Link
-
+[Doc Link](https://docs.google.com/document/d/170zB6ifn8f0XoTQ0BxRgiB7UQQOPqdXtGed9SAZmKCo/edit?usp=sharing)
 ***
 
 ### Part 1: Analyze Traffic to a Remote Network (different LAN)
