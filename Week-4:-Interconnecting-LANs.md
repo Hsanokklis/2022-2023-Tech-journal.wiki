@@ -4,7 +4,7 @@
 
 [[4-1 : Optional Assignment - Intro to Packet Tracer]] 
 
-[[4-1 : Observing ARP in Packet Tracer]] 
+[[4.1 : Observing ARP in Packet Tracer]] 
 
 [[4.2 : Simple Routing Lab]] 
 
