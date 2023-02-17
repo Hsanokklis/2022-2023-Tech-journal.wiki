@@ -16,3 +16,13 @@ This is a study guide and reminder to review the following for the quiz!
 * ARP and Broadcast Domains
 
 Quiz will be a combination of multiple choice and short answer
+
+**Essay Question:** Please briefly describe what ARP does on the LAN. Be very specific in your writing to show that you fully understand what ARP is and how it works.
+
+* know someone's IP but not MAC 
+
+* send broadcast out to everyone
+
+* determine whether its on a local or distant address, know whether to ARP directly to the IP address or to the default gateway(if you are pinging google, which is 8.8.8.8, is not on the local LAN) 
+
+* Check your ARP cache before you ARP for anything(Check if the IP address you get are in your ARP cache)
