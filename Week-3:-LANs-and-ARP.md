@@ -6,6 +6,6 @@
 
 [[Lab 3-2: Exploring Broadcast Domains]]
 
-[[Assignment 3-1: Chap 5 questions]] 
+[[Chapter 5 Reading]]
 
 [[Chapter 5 Reading Quiz]]
