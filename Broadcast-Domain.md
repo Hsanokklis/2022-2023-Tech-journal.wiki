@@ -1,0 +1,1 @@
+A domain in which any broadcast sent out on the network is seen by all hosts in the domain
