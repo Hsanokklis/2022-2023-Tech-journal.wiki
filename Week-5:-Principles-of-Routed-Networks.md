@@ -2,7 +2,7 @@
 
 [[Chapter 8.2 Reading: Routing Fundamentals]]
 
-[[Quiz 8-2: Router Fundamentals]]
+[[Quiz 8.2: Router Fundamentals]]
 
 [[Lab 5-1: Routing Lab]]
 
