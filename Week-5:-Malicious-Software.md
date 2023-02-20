@@ -1,5 +1,7 @@
 Summary: 
 
+[Lab Link](https://champlain.instructure.com/courses/2028042/files/256580723?wrap=1)
+
 [Doc Link](https://docs.google.com/document/d/1ymTef08pPp6nw50p8MG57mewXRM0nH-ui-N61zgTj9M/edit?usp=sharing)
 
 *** 
