@@ -4,6 +4,8 @@
 
 [[Bandwidth]]
 
+[[Broadcast Domain]]
+
 [[Binary]]
 
 [[BIOS]]
