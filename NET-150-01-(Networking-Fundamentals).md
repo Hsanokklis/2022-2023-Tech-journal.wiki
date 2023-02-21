@@ -7,3 +7,5 @@
 ## [[Week 4: Interconnecting LANs]]
 
 ## [[Week 5: Principles of Routed Networks]]
+
+## [[Week 6: IP Addressing]]
