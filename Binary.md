@@ -59,3 +59,14 @@ a byte is 8 bites
 14 - 0000 1110
 
 15 - 0000 1111
+
+***
+
+links: 
+
+https://www.mathsisfun.com/binary-number-system.html
+
+https://youtu.be/C5EkxfNEMjE
+
+https://youtu.be/tEv2PKT5Lv8
+
