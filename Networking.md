@@ -8,6 +8,8 @@
 
 [[Binary]]
 
+[[Bits and Bytes]]
+
 [[BIOS]]
 
 [[Chipset]]
