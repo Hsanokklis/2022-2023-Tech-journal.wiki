@@ -90,6 +90,8 @@
 
 [[SSH]]
 
+[[Subnet Mask]]
+
 [[Switch]]
 
 [[TCP/IP]]
