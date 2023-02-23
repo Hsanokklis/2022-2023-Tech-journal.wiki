@@ -1,7 +1,20 @@
+Classful Addressing: 
+* Addresses were handed out in classes 
+* A,B,C,D,E 
 
+**Class A**
 
-***
+* subnet mask of 255.0.0.0/8 
+* ranges from 1.0.0.0 - 127.255.255.255 
+* 0.0.0.0 is not routable 
+* 10.0.0.0 - 10.255.255.255 is reserved as private class A space 
 
-link used: https://www.spiceworks.com/tech/networking/articles/what-is-subnet-mask/#:~:text=A%20subnet%20mask%20is%20defined,device%20operating%20on%20that%20network.
+**Class B** 
 
-youtube video: https://youtu.be/s_Ntt6eTn94
+* Subnet mask of 255.255.0.0/16 
+* 128.0.0.0 - 191.255.255.255
+
+**Class C**
+
+* Subnet mask of 255.255.255.0/24 
+* 192.0.0.0 - 233.255.255.255
