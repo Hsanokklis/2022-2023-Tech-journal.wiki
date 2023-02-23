@@ -109,7 +109,20 @@ _Ping between first and last PCs were all successful(I tested PCs to gateway as 
 
 ![image](https://user-images.githubusercontent.com/113212665/220827553-b78a6dc6-e414-486c-b9a5-af1958a4efda.png)
 
-**13.
+**13. Connect FosterRouter to SkiffRouter** 
+
+![image](https://user-images.githubusercontent.com/113212665/220828289-d28ec707-3439-4fd4-a757-c83f13a11d4a.png)
+
+**14. Configure FosterRouter and SkiffRouter on Serial 0/1/1**
+
+**FosterRouter**
+
+![image](https://user-images.githubusercontent.com/113212665/220828395-64a2cb50-8ff7-480a-8876-81ecf606b74a.png)
+
+**SkiffRouter** 
+
+![image](https://user-images.githubusercontent.com/113212665/220828374-6e8ef326-88a4-49ea-8f3b-af0586659ca0.png)
+
 
 
 
