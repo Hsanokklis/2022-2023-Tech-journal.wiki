@@ -124,6 +124,15 @@ _Ping between first and last PCs were all successful(I tested PCs to gateway as 
 ![image](https://user-images.githubusercontent.com/113212665/220828374-6e8ef326-88a4-49ea-8f3b-af0586659ca0.png)
 
 
+**15. Send a ping from FosterLast to SkiffLast and from FosterFirst to JoyceFirst**
+
+![image](https://user-images.githubusercontent.com/113212665/220828568-b53ef9d1-2f2b-4710-a672-b3774de41648.png)
+
+### A beautiful working network! 
+
+![image](https://user-images.githubusercontent.com/113212665/220828695-2f40f3e6-5177-492e-80b8-ba3f2e31d5d0.png)
+
+![image](https://user-images.githubusercontent.com/113212665/220828782-b0a5d862-6e2e-4601-b595-1b9982c39a20.png)
 
 
 
