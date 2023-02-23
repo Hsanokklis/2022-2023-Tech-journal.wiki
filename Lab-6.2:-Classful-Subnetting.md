@@ -70,10 +70,38 @@ _First PC will have IP 1 more then the gateway_
 
 **7. Test ping!**
 
-_Ping between first and last PCs were all successful_ 
-
 * To ping quicker then doing it in the command line you can use the tool in the tool section that looks like an envelope and click on the 2 devices you want to test. ![image](https://user-images.githubusercontent.com/113212665/220826032-fa604703-ad41-47e4-816a-f7f2a888fe8b.png)
 
+_Ping between first and last PCs were all successful(I tested PCs to gateway as well and they were successful_ 
+
 ![image](https://user-images.githubusercontent.com/113212665/220825928-f2aaf446-75b9-4126-b631-4bdbe7d80c25.png)
+
+**8. Wire the routers together**
+
+* Use the Serial DCE connection to connect Joyce to Skiff 
+* connect them both to serial 0/0/1 
+*Turn the port on! 
+* Change the clock rate to 64000 for both
+
+![image](https://user-images.githubusercontent.com/113212665/220826702-6e48a867-bd88-4863-a62e-40f8beec4dc2.png)
+
+![image](https://user-images.githubusercontent.com/113212665/220826550-32ca4ba8-f5a8-40e3-9b1a-78197b7a4197.png)
+
+9. Configure IP address for the Routers on Serial 0/0/1
+
+**JoyceRouter** 
+
+![image](https://user-images.githubusercontent.com/113212665/220827080-5781eb84-634c-4d3c-92da-e52da6155a45.png)
+
+**SkiffRouter**
+
+![image](https://user-images.githubusercontent.com/113212665/220827286-8b113c2b-f6d3-452f-81dd-7284c98e543d.png)
+
+**10. Go into RIP on both of the routers and input the network address**
+
+![image](https://user-images.githubusercontent.com/113212665/220827393-86a6f49f-ed43-45f7-b37c-fc26b00d743b.png)
+
+
+
 
 
