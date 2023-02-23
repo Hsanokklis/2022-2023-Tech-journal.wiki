@@ -101,6 +101,17 @@ _Ping between first and last PCs were all successful(I tested PCs to gateway as 
 
 ![image](https://user-images.githubusercontent.com/113212665/220827393-86a6f49f-ed43-45f7-b37c-fc26b00d743b.png)
 
+**11. Ping JoyceFirst to SkiffFirst** 
+
+![image](https://user-images.githubusercontent.com/113212665/220827585-36b0dbdd-8cee-4044-a446-ff29bd1d3ce7.png)
+
+**12. Ping JoyceLast to SKiffLast** 
+
+![image](https://user-images.githubusercontent.com/113212665/220827553-b78a6dc6-e414-486c-b9a5-af1958a4efda.png)
+
+**13.
+
+
 
 
 
