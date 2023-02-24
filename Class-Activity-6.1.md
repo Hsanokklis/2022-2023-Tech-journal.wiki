@@ -4,7 +4,7 @@
 
 ***
 
-Screen capture of IP and subnet mask
+**Screen capture of IP and subnet mask**
 
 ![image](https://user-images.githubusercontent.com/113212665/221215986-7caad9d7-8322-47dd-b464-aa48ca2c83ec.png)
 
