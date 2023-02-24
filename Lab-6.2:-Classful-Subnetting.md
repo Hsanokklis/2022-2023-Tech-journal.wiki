@@ -1,7 +1,6 @@
 ### Summary: configuring a network in packet tracer with the address configurations we created in lab 6.1. 
 
-Doc Link
-
+[Doc Link](https://docs.google.com/document/d/1pEnGbVqa_pp4k-Zvud4Rr-NuIxg4o_BIWNdKVwFSJKg/edit?usp=sharing)
 *** 
 
 **1. Grab 3 routers to represent 3 subnets (use 4331)**
