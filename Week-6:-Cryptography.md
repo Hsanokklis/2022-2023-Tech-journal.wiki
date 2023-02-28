@@ -202,6 +202,8 @@ No you are not, in the older version you can, but they disabled that ability bec
 * What level is the Owner Trust on the keys now? 
 For the key that I own I have unlimited trust, and for the key that I downloaded I have full trust. 
 
+Certificates: 
+
 
 
 
