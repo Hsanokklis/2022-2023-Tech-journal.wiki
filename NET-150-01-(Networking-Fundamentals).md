@@ -9,3 +9,5 @@
 ## [[Week 5: Principles of Routed Networks]]
 
 ## [[Week 6: IP Addressing]]
+
+## [[Week 7: Basic Subnetting]]
