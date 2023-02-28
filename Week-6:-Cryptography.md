@@ -130,5 +130,58 @@ displayed when you clicked on HMAC.
 
 ### **Fun with Public-Private Keys!**
 
+1. Download from gpg4win.org (select $0 to download for free) on your Windows 10 VM.
+* There’s an extensive product tech guide with screenshots on how to install & operate 
+this tool (https://files.gpg4win.org/doc/gpg4win-compendium-en.pdf)
 
+![image](https://user-images.githubusercontent.com/113212665/221734562-64202a39-24af-4729-af62-c507d7b1548e.png)
+
+2. Start the install after downloading 
+
+![image](https://user-images.githubusercontent.com/113212665/221734668-0e15d3d9-d8e9-4b43-8032-67ba0a4f86a1.png)
+
+* select all components during install 
+
+The finished installation(it downloads an application called Kleopatra) 
+
+![image](https://user-images.githubusercontent.com/113212665/221734911-c348d9c1-ec1f-4345-9702-c0f916baa0c0.png)
+
+3. Creating a Key pair & Digital Certificate
+* file > Key Pair > Create a personal OpenPGP key pair
+* Insert your First & Last name, along with an email address. 
+
+![image](https://user-images.githubusercontent.com/113212665/221736732-6558350b-1d6a-41ec-9949-b9318fe7f20c.png)
+
+
+![image](https://user-images.githubusercontent.com/113212665/221736967-dd8d4c8a-d038-42a3-8db1-4e74bb8c092d.png)
+
+ 37E4 0D2D D71A A5BA 03E6  56C8 B9D4 0DD9 CF45 4EAF
+
+4. File > Export your Secret Keys & name your output file your First_Last name, and then save it. 
+
+![image](https://user-images.githubusercontent.com/113212665/221737160-f4571896-b085-49f5-97dc-8633b88425ed.png)
+
+* download GPA signature
+
+![image](https://user-images.githubusercontent.com/113212665/221740129-3c3a6a42-3e5e-40d6-ad80-e57fca9e61fb.png)
+
+*This is the file I got
+
+![image](https://user-images.githubusercontent.com/113212665/221740070-490eb991-6394-480d-86cf-c206e2fb33a7.png)
+
+C:/Users/champuser/Documents/Hannelore_Sanokklis.asc (imported with gpg)
+gpg: key B9D40DD9CF454EAF: "Hannelore Sanokklis <hannelore.sanokklis@mymail.champlain.edu>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+
+![image](https://user-images.githubusercontent.com/113212665/221739752-44adfe0c-35d5-429e-8fa9-1152f326267f.png)
+
+5. Download another key from https://ssl.intevation.de/Intevation-Distribution-Key.asc and save it 
+to your Desktop.
+
+![image](https://user-images.githubusercontent.com/113212665/221740937-5176b85e-2319-42b1-803f-bd2f3b046588.png)
+
+![image](https://user-images.githubusercontent.com/113212665/221740975-db1c1262-3f7e-4949-883a-fe6b14d83ff9.png)
+
+![image](https://user-images.githubusercontent.com/113212665/221740999-5258a2e8-ade5-4de6-99c5-9c99362462cb.png)
 
