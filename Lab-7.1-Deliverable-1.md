@@ -23,4 +23,13 @@ _💡In the Peter Packet Video, Peter and Pixie used Classful Subnetting without
 
 **Complete the following table review lecture slides and charts**
 
+172.16.0.0/16
+
+* order your subnets from largest to smallest(this will keep track of boundaries) 
+* 
+
+172.16.8.0 
+
+last number is groups of 256,how many times does 256 go into 2048 
+
 
