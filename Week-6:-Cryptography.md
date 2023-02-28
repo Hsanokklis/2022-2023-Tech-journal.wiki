@@ -188,15 +188,19 @@ verified it is legit. (Here, we are assuming the verification process has occurr
 ![image](https://user-images.githubusercontent.com/113212665/221944765-9a321838-f7cf-4cc8-8610-bcf321e2ecf1.png)
 
 **8. There’s a key created on 2010 & another on 2016. When selecting the Details tab ...**
-* What are the Key Types? 1,024 DSA and 3,072 RSA
+* What are the Key Types?
+ 1,024 DSA and 3,072 RSA
 * What are their precise expiration dates? 11/2/2021 and 3/16/2020
-* What level is the Owner Trust (that’s you!)? _full_ 
+* What level is the Owner Trust (that’s you!)?
+ _full_ 
 
 **9. Right-click on both keys, and Set Owners Trust to “ultimate”**
 
-* Are you able to set the permissions to ultimate? Why or why not? No you are not, in the older version you can, but they disabled that ability because its generally not a good idea to be able to change the trust to ultimate. I was not able to change from full to ultimate. 
+* Are you able to set the permissions to ultimate? Why or why not? 
+No you are not, in the older version you can, but they disabled that ability because its generally not a good idea to be able to change the trust to ultimate. I was not able to change from full to ultimate. 
 
-* What level is the Owner Trust on the keys now? For the key that I own I have unlimited trust, and for the key that I downloaded I have full trust. 
+* What level is the Owner Trust on the keys now? 
+For the key that I own I have unlimited trust, and for the key that I downloaded I have full trust. 
 
 
 
