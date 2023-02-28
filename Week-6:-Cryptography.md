@@ -110,5 +110,25 @@ displayed when you clicked on HMAC.
 
 ![image](https://user-images.githubusercontent.com/113212665/220436155-c6104a83-312e-402f-a642-235c9aa14188.png)
 
+**download & check an ISO’s integrity, something you’ll be doing in our program frequently**
+
+* download the CentOS-7 Minimal 2009 ISO [here](http://ftp.linux.ncsu.edu/pub/CentOS/7/isos/x86_64/)(Or latest minimal build).
+
+![image](https://user-images.githubusercontent.com/113212665/221731121-c8e3f917-762e-4c8d-9e13-42e8e96df90f.png)
+
+* open the sha265.sum.txt file. This checksum is what we are going to check the download’s checksum against.
+
+* go to https://md5file.com/calculator and select the ISO you just downloaded.
+
+![image](https://user-images.githubusercontent.com/113212665/221731985-abf736c6-6650-40bc-9338-7cf17e5a9000.png)
+
+* sha265.sum.txt file compared to the ISO file 
+
+![image](https://user-images.githubusercontent.com/113212665/221733523-05bbd6b6-beeb-4002-ac04-60bf29e2e362.png)
+
+* Do the both sets of checksums match? Yes 
+
+### **Fun with Public-Private Keys!**
+
 
 
