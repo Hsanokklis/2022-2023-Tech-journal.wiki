@@ -150,38 +150,56 @@ The finished installation(it downloads an application called Kleopatra)
 * file > Key Pair > Create a personal OpenPGP key pair
 * Insert your First & Last name, along with an email address. 
 
-![image](https://user-images.githubusercontent.com/113212665/221736732-6558350b-1d6a-41ec-9949-b9318fe7f20c.png)
+![image](https://user-images.githubusercontent.com/113212665/221941228-5746b627-056a-4385-b57d-4b800799019f.png)
 
+![image](https://user-images.githubusercontent.com/113212665/221941318-265aaf99-1f64-44bc-8bcb-a29a8477b230.png)
 
-![image](https://user-images.githubusercontent.com/113212665/221736967-dd8d4c8a-d038-42a3-8db1-4e74bb8c092d.png)
+_passphrase is james_
 
- 37E4 0D2D D71A A5BA 03E6  56C8 B9D4 0DD9 CF45 4EAF
+![image](https://user-images.githubusercontent.com/113212665/221941423-a490c1f3-1fa8-4ed2-8025-bac099c8e1ee.png)
+
+Fingerprint of the new certificate: A914 B7C6 3145 027B 9EA7  E38E 01B0 6060 3003 3800
 
 4. File > Export your Secret Keys & name your output file your First_Last name, and then save it. 
 
-![image](https://user-images.githubusercontent.com/113212665/221737160-f4571896-b085-49f5-97dc-8633b88425ed.png)
-
-* download GPA signature
-
-![image](https://user-images.githubusercontent.com/113212665/221740129-3c3a6a42-3e5e-40d6-ad80-e57fca9e61fb.png)
-
-*This is the file I got
-
-![image](https://user-images.githubusercontent.com/113212665/221740070-490eb991-6394-480d-86cf-c206e2fb33a7.png)
-
-C:/Users/champuser/Documents/Hannelore_Sanokklis.asc (imported with gpg)
-gpg: key B9D40DD9CF454EAF: "Hannelore Sanokklis <hannelore.sanokklis@mymail.champlain.edu>" not changed
-gpg: Total number processed: 1
-gpg:              unchanged: 1
-
-![image](https://user-images.githubusercontent.com/113212665/221739752-44adfe0c-35d5-429e-8fa9-1152f326267f.png)
+![image](https://user-images.githubusercontent.com/113212665/221942457-fd38e380-5240-4245-88e4-e9c5b09aa65c.png)
 
 5. Download another key from https://ssl.intevation.de/Intevation-Distribution-Key.asc and save it 
 to your Desktop.
 
-![image](https://user-images.githubusercontent.com/113212665/221740937-5176b85e-2319-42b1-803f-bd2f3b046588.png)
+![image](https://user-images.githubusercontent.com/113212665/221943510-c55400f0-60d3-4b72-9bb1-09340c9941d6.png)
 
-![image](https://user-images.githubusercontent.com/113212665/221740975-db1c1262-3f7e-4949-883a-fe6b14d83ff9.png)
+6.Import the new key from your desktop, and after selecting it, you should get a message that 2 
+public keys are read & imported. 
 
-![image](https://user-images.githubusercontent.com/113212665/221740999-5258a2e8-ade5-4de6-99c5-9c99362462cb.png)
+![image](https://user-images.githubusercontent.com/113212665/221943899-481af307-9466-43dc-bac6-0d48b9aef557.png)
+
+7. Right-click the keys, and now you can sign both which sets the trust for the keys after you've 
+verified it is legit. (Here, we are assuming the verification process has occurred!)
+
+![image](https://user-images.githubusercontent.com/113212665/221944408-54661ab8-56ab-4668-bc69-2059ab6faa27.png)
+
+![image](https://user-images.githubusercontent.com/113212665/221944581-8e012f68-8685-4161-92c1-0e69d89fd5ef.png)
+
+![image](https://user-images.githubusercontent.com/113212665/221944618-2bdfa67e-7823-4691-9131-d18621e9475a.png)
+
+* Now both certificates are certified 
+
+![image](https://user-images.githubusercontent.com/113212665/221944765-9a321838-f7cf-4cc8-8610-bcf321e2ecf1.png)
+
+**8. There’s a key created on 2010 & another on 2016. When selecting the Details tab ...**
+* What are the Key Types? 1,024 DSA and 3,072 RSA
+* What are their precise expiration dates? 11/2/2021 and 3/16/2020
+* What level is the Owner Trust (that’s you!)? _full_ 
+
+**9. Right-click on both keys, and Set Owners Trust to “ultimate”**
+
+* Are you able to set the permissions to ultimate? Why or why not? No you are not, in the older version you can, but they disabled that ability because its generally not a good idea to be able to change the trust to ultimate. I was not able to change from full to ultimate. 
+
+* What level is the Owner Trust on the keys now? For the key that I own I have unlimited trust, and for the key that I downloaded I have full trust. 
+
+
+
+
+
 
