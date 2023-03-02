@@ -2,6 +2,8 @@
 
 [[Chapter 6 Reading: Application and Web Security]]
 
+[[ Quiz: Software Security]] 
+
 [[Web Security Lab Part 1: Setting up DWVA ]]
 
 [[Web Security Lab Part 2: Command Execution]]
