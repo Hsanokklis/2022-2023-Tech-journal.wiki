@@ -1,6 +1,6 @@
-[Software Security Lecture](https://champlain.instructure.com/courses/2028042/modules/items/95438645)
+[Software Security Lecture](https://docs.google.com/presentation/d/1glXVIt20Fmo1juOgHcwl5cZVSCJroXO9/edit?usp=share_link&ouid=103915834794071318516&rtpof=true&sd=true)
 
-[[Chapter 6 notes]]
+[[Chapter 6 Reading: Application and Web Security]]
 
 [[Web Security Lab Part 1: Setting up DWVA ]]
 
