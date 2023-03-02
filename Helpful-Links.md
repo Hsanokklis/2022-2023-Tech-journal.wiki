@@ -62,3 +62,5 @@
 
 **[Hak5(pen testing equipment shop) ](https://shop.hak5.org/)**
 
+**[Practical Cryptography ](http://practicalcryptography.com/)**
+
