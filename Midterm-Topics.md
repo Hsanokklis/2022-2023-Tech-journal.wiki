@@ -35,7 +35,40 @@ https://securityscorecard.com/blog/what-is-the-cia-triad/
 
 ***
 
-* Compare and contrast Symmetric and Asymmetric encryption
+### Compare and contrast Symmetric and Asymmetric encryption
+
+**Symmetric Key Encryption 
+
+1. Only requires a single key for both encryption and decryption 
+1. The size of cipher text is the same or smaller than the original plain text 
+1. The encryption process is very fast 
+1. It is used when a large amount of data is required to transfer
+1. It only provides confidentiality 
+1. The length of key used is 128 or 256 bits 
+1. In symmetric key encryption, resource utilization is low as compared to asymmetric key encryption. 
+1. It is efficient as it is used for handling large amounts of data 
+1. security is less as only one key is used for both encryption and decryption 
+1. Examples: 3DES, AES, DES, RC4 
+
+**Asymmetric Key Encryption 
+
+1. Requires two keys, a public key and a private key, one to encrypt and the other one to decrypt. 
+1. the size of cipher text us the same or larger than the original plain text. 
+1. the encryption process is slow
+1. it is used to transfer small amounts of data
+1. it provides confidentiality, authenticity and non-repudiation
+1. The length of key used is 2048 or higher 
+1. in asymmetric key encryption resource utilization is high. 
+1. it is comparatively less efficient as it can handle a small amount of data 
+1. it is more secure as two keys are used here - one for encryption and the other for decryption. 
+1. Examples: Diffie- Hellman, ECC, El Gamal, DSA and RSA
+
+
+
+
+https://www.geeksforgeeks.org/difference-between-symmetric-and-asymmetric-key-encryption/
+
+***
 
 * Different kinds of encryption algorithms.
 
