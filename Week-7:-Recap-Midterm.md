@@ -2,7 +2,7 @@
 
 [[Midterm Kahoot]] 
 
-[[Midterm Quizlet]] 
+[Midterm Quizlet ](https://quizlet.com/274092194/sec-250-midterm-flash-cards/)
 
 [[Week 1 Quiz]] 
 
