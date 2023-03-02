@@ -1,3 +1,7 @@
+[Doc Link](https://docs.google.com/document/d/156sf_dd7Gp387vUQ05eFsTaQVaPoMnTvn0qdMbFQmMk/edit?usp=sharing)
+
+*** 
+
 1. **A common method of categorizing security issues is the CIA triad:  Confidentiality, Integrity, and Availability. Which of these are affected if someone knows your campus login and password?  Describe the risk.**
 
 Confidentiality is breached in this situation. This is because someone gained unauthorized access to information that was meant to be private and secure, thus breaching the confidentiality of the information. 
