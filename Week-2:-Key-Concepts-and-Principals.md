@@ -2,6 +2,8 @@
 
 [[Security Lab]]
 
+[[Chapter 3 Reading: Key Concepts and Principles]]
+
 [[Quiz: Key Concepts and Principles]]
 
 
