@@ -8,3 +8,5 @@
 ## [[Week 5: Malicious Software]] 
 
 ## [[Week 6: Cryptography]]
+
+## [[Week 7: Recap/Midterm]]
