@@ -64,13 +64,58 @@ https://securityscorecard.com/blog/what-is-the-cia-triad/
 1. Examples: Diffie- Hellman, ECC, El Gamal, DSA and RSA
 
 
-
-
 https://www.geeksforgeeks.org/difference-between-symmetric-and-asymmetric-key-encryption/
 
 ***
 
-* Different kinds of encryption algorithms.
+### Different kinds of encryption algorithms
+
+* (DES) Data Encryption Standard
+
+A symmetric block cipher which encrypts blocks of data consisting of 64 bits with a 56 bit key 
+
+* (AES) Advanced Encryption Standard 
+
+A symmetric block cipher which works by repeating the same action multiple times and has a block size of 128 bits 
+
+* RC4
+
+A variable stream cipher based on random permutation (symmetric) 
+
+* RC5 
+
+A block cipher with variable block size, key size, and # rounds. Default key size is 128 bits (symmetric) 
+
+* RC6
+
+A symmetric key block cipher derived from RC5 with two additional features, 1: Uses interger multiplication, 2: uses 4 bit working registers 
+
+* (DSA) Digital Signature Algorithm 
+
+An algorithm which is used to generate and authenticate digital signatures of sensitive or unclassified applications. Defined in the Federal Information Processing Standard. (asymmetric) 
+
+* (RSA) Rivest Shamir Adleman 
+
+A public key encryption system used for public key encryption and digital signatures. It uses mathematical computations using large prime numbers (asymmetric) 
+
+* Ceasar Cipher 
+
+* Atbash Cipher 
+
+* Pigpen Cipher 
+
+* Rail Fence Cipher 
+
+* Vigenère Cipher 
+
+* 
+
+
+https://www.keyfactor.com/resources/types-of-encryption-algorithmns/
+
+https://www.arcserve.com/blog/5-common-encryption-algorithms-and-unbreakables-future
+
+***
 
 * Different kinds of malware
 
