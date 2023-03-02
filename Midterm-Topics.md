@@ -100,16 +100,29 @@ A public key encryption system used for public key encryption and digital signat
 
 * Ceasar Cipher 
 
+![image](https://user-images.githubusercontent.com/113212665/222587857-83b9f8cf-2257-4636-a1d6-e1163cd164e7.png)\
+
 * Atbash Cipher 
+
+![image](https://user-images.githubusercontent.com/113212665/222587942-4ae9a5bd-4da6-43db-9807-27299a487026.png)
+
 
 * Pigpen Cipher 
 
+![image](https://user-images.githubusercontent.com/113212665/222588000-dd67754f-9c50-427a-83cc-44196c5461d2.png)
+
+
 * Rail Fence Cipher 
+
+![image](https://user-images.githubusercontent.com/113212665/222588132-233150f8-39a7-4b3d-a2d3-87a181f954a9.png)
+
 
 * Vigenère Cipher 
 
-* 
+![image](https://user-images.githubusercontent.com/113212665/222588173-06e7d814-2277-4bd2-b96f-16b43d050b00.png)
 
+
+http://practicalcryptography.com/
 
 https://www.keyfactor.com/resources/types-of-encryption-algorithmns/
 
