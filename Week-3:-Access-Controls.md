@@ -6,5 +6,5 @@
 
 [[How to remote into a computer]] 
 
-[[Chapter 4: Access Control Quiz]]
+[[Quiz: Access Control ]]
 
