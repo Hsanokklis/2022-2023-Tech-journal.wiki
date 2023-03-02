@@ -6,13 +6,13 @@
 
 [Ports Quizlet ](https://quizlet.com/779613823/ports-flash-cards/?new)
 
-[[Week 1 Quiz]] 
+[[Quiz: Malware]] 
 
-[[Week 2 Quiz]]
+[[Quiz: Key Concepts and Principles]]
 
-[[Week 3 Quiz]] 
+[[Quiz: Access Control]] 
 
-[[Week 4 Quiz]] 
+[[Quiz: Cryptography]] 
 
 [[Week 5 Quiz]]
 
