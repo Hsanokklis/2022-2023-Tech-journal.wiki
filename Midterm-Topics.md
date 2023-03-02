@@ -37,7 +37,7 @@ https://securityscorecard.com/blog/what-is-the-cia-triad/
 
 ### Compare and contrast Symmetric and Asymmetric encryption
 
-**Symmetric Key Encryption 
+**Symmetric Key Encryption**
 
 1. Only requires a single key for both encryption and decryption 
 1. The size of cipher text is the same or smaller than the original plain text 
@@ -50,7 +50,7 @@ https://securityscorecard.com/blog/what-is-the-cia-triad/
 1. security is less as only one key is used for both encryption and decryption 
 1. Examples: 3DES, AES, DES, RC4 
 
-**Asymmetric Key Encryption 
+**Asymmetric Key Encryption** 
 
 1. Requires two keys, a public key and a private key, one to encrypt and the other one to decrypt. 
 1. the size of cipher text us the same or larger than the original plain text. 
