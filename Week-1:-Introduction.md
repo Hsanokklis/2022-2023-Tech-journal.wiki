@@ -6,4 +6,4 @@
 
 [[Security Scenarios]]
 
-## [[Week 1 Assignment (CIA, Security Camera, and Enigma Research)]] 
+[[Week 1 Assignment (CIA, Security Camera, and Enigma Research)]] 
