@@ -5,3 +5,5 @@
 [[Securing Vermont Activity Group Answers]]
 
 [[Security Scenarios]]
+
+## [[Week 1 Assignment (CIA, Security Camera, and Enigma Research)]] 
