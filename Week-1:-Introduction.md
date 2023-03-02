@@ -3,3 +3,5 @@
 [Securing Vermont Lecture](https://docs.google.com/presentation/d/1_SOOLc7xyFWuV96ojaz81a51rZ8mH1JN/edit?usp=sharing&ouid=103915834794071318516&rtpof=true&sd=true)
 
 [[Securing Vermont Activity Group Answers]]
+
+[[Security Scenarios]]
