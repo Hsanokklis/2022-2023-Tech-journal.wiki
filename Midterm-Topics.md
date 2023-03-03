@@ -1,4 +1,4 @@
-### **Explain and apply Confidentiality, Integrity and Availability**
+## **Explain and apply Confidentiality, Integrity and Availability**
 
 The CIA triad is an information security model meant to guide an organizations security procedures and policies 
 
@@ -35,7 +35,7 @@ https://securityscorecard.com/blog/what-is-the-cia-triad/
 
 ***
 
-### Compare and contrast Symmetric and Asymmetric encryption
+## Compare and contrast Symmetric and Asymmetric encryption
 
 **Symmetric Key Encryption**
 
@@ -68,7 +68,7 @@ https://www.geeksforgeeks.org/difference-between-symmetric-and-asymmetric-key-en
 
 ***
 
-### Different kinds of encryption algorithms
+## Different kinds of encryption algorithms
 
 * (DES) Data Encryption Standard
 
@@ -130,7 +130,57 @@ https://www.arcserve.com/blog/5-common-encryption-algorithms-and-unbreakables-fu
 
 ***
 
-* Different kinds of malware
+## Different kinds of malware
+
+* Ransomware 
+
+Uses encryption to disable a target's access to its data until a ransom is paid. The victim is rendered partially or totally unable to operate until it pays, but there is no guarantee that payment will result in the necessary decryption key or that files will function properly afterwards. 
+
+* Fileless malware 
+
+Doesn't install anything initially, instead it makes changes to files that are native to the OS, such as PowerShell or WMI. Because the OS recognizes the edited files as legitimate, a fileless attack is not caught by antivirus software, and because these attacks are stealthy, they are up to 10 times more successful then traditional malware attacks.
+
+* Spyware 
+
+Collects information about uses activities without their knowledge or consent. This can include passwords, pins, payment information, and unstructured messages. It can operate on a desktop browser, app or phone. 
+
+* Adware 
+
+Tracks a users surfing activity to determine which ads to serve them. It is similar to spyware, but it does not install any software on a user's computer not does it capture keystrokes. The danger is that it is an invasion of privacy. It can be used to create a whole profile about someone, such as family, friends, addresses which is all data that could be used for other malicious purposes. 
+
+
+* Trojans 
+
+Disguises itself as desirable code or software. Once downloaded, the trojan can take control of the victims systems for malicious purposes. They hide inside games, apps, software patches, or in attachments included in phishing emails. They require users to download them. 
+
+* Worms 
+
+spreads through a network by replicating itself. They target vulnerabilities in OS's to install themselves into networks. They can gain access in may ways: thorough backdoors built into software, through unintentional software vulnerabilities, or through flash drives. Once in place worms can be used to launch DDoS attacks, steal sensitive data, or conduct ransomware attacks. They do not use applications to execute. 
+
+* Virus 
+
+A pieces of code that inserts itself into an application and executes when the app is run. Once inside a network a virus may be used to steal sensitive data, launch DDoS attacks or conduct ransomware attacks. It cannot execute or reproduce unless the app it has infected is running. 
+
+![image](https://user-images.githubusercontent.com/113212665/222592404-ef0513ed-e48f-4988-aad0-bcda330dcb06.png)
+
+* Rootkits 
+
+software that gives hackers remote control of a victim's device with full admin access. They can be injected into applications, kernels, hypervisors or firmware. They spread through phishing, malicious attachments, malicious downloads, and compromised shared drives. They can be used to conceal other malware like keyloggers. 
+
+* keyloggers 
+
+A type of spyware that monitors user activity through keystrokes. They have legitimate uses, such as businesses can use them to monitor employee activity and families may use them to keep track of children's online behaviors. 
+
+* Bots 
+
+A software application that performs automated tasks on command. They are used for legitimate purposes, such as indexing search engines, but when used for malicious purposes they take the form of self-propagating malware that can connect back to a central server. Normally bots are used in large numbers to create a botnet, which is a network of bots to launch broad remotely controlled floods of attacks such as DDos attacks. Botnets can become quite expansive. The botnet Mirai IoT botnet ranged from 800,000 to 2.5 million computers. 
+
+
+* Wiper malware 
+
+malware with the purpose of erasing user data beyond recoverability. They can be used to take down computer networks in public or private companies across various sectors. Threat actors also use wipers to cover up traces left after an intrusion, weakening their victim's ability to respond.  
+
+**
 
 * Access control methods
 
