@@ -267,10 +267,51 @@ They are a electronic file that uniquely identify people and resources on the in
 
 ***
 
-## AAA framework.
+## AAA framework
+
+A simple way to understand security issues surrounding the access ability of individuals within an organization.
 
 * Authentication
+
+This is the first step in a secure identification system. The system needs to make sure the person accessing it is who they say they are. Authenticating a person can fall into 3 main categories. 
+
+1. What they know 
+
+Such as a password or security questions 
+
+1. Who they are 
+
+Biometrics such as a finger print 
+
+1. What they have 
+
+Access cards to enter a building, mobile devices providing 2FA 
+
+
+* Authorization 
+
+The right people should have access to the right access level to areas of a network.
+
+1. Mandatory Access Control (MAC)
+1. Discretionary Access Control (DAC) 
+1. Role-Based Access Control (RBAC) 
+
+In general, giving users the least amount of privileges needed to accomplish their job is the goal. Limiting access to sensitive areas makes these more secure.
+
+
+* Accounting
+
+After a person begins logging into a network and working, their usage should be monitored. This can be accomplished with auditing tools. Knowing what files a person is accessing or attempting to access can inform whether more or less authorization is needed. SUS activity can prompt questions as to whether the person accessing the network was authenticated correctly. 
 
 https://cipher.com/blog/the-aaa-framework-for-identity-access-security/
 
 * Hashing 
+
+The process of converting a given key into another value. A hash function is used to generate the new value according to a mathematical algorithm. The result of a hash function is known as a hash value or a hash. A good hash function uses a one-way hashing algorithm meaning once encrypted it cannot be decrypted. A collision can happen when two keys generate the same hash. You can salt a hash, which means you add random data to the input of a hash function to guarantee a unique output.
+
+![image](https://user-images.githubusercontent.com/113212665/222608612-51b11c5a-6d81-4514-8114-558d09138d31.png)
+ 
+
+https://www.educative.io/answers/what-is-hashing
+
+https://auth0.com/blog/adding-salt-to-hashing-a-better-way-to-store-passwords/
