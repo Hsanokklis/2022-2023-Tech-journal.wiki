@@ -11,3 +11,5 @@
 ## [[Week 6: IP Addressing]]
 
 ## [[Week 7: Basic Subnetting]]
+
+## [[Week 8: TraceRoute and Midterm]]
