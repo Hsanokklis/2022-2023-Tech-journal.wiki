@@ -315,3 +315,7 @@ The process of converting a given key into another value. A hash function is use
 https://www.educative.io/answers/what-is-hashing
 
 https://auth0.com/blog/adding-salt-to-hashing-a-better-way-to-store-passwords/
+
+
+
+![image](https://user-images.githubusercontent.com/113212665/222796982-11efd8c3-6b25-451a-a43b-c6aacf33177c.png)
