@@ -1,6 +1,6 @@
-### Summary: 
+### Summary: Practicing VLSM subnetting by creating a table of hosts and addresses for 6 different LANs 
 
-Doc Link: 
+[Spreadsheet Link](https://docs.google.com/spreadsheets/d/1Woep4M9SMFcs_YZJXhNo0t1wX44B3gS6DEmk-MLFt9s/edit?usp=sharing) 
 
 *** 
 **7.1  Planetary Pharmaceuticals VLSM**
@@ -26,10 +26,9 @@ _💡In the Peter Packet Video, Peter and Pixie used Classful Subnetting without
 172.16.0.0/16
 
 * order your subnets from largest to smallest(this will keep track of boundaries) 
-* 
 
-172.16.8.0 
+![image](https://user-images.githubusercontent.com/113212665/222769178-709338d2-7060-41e0-9340-484d71e1073f.png)
 
-last number is groups of 256,how many times does 256 go into 2048 
 
+_last number is groups of 256,how many times does 256 go into 2048_
 
