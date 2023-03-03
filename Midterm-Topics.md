@@ -180,14 +180,97 @@ A software application that performs automated tasks on command. They are used f
 
 malware with the purpose of erasing user data beyond recoverability. They can be used to take down computer networks in public or private companies across various sectors. Threat actors also use wipers to cover up traces left after an intrusion, weakening their victim's ability to respond.  
 
+![image](https://user-images.githubusercontent.com/113212665/222596924-6b7dfbcd-41bc-4c9a-acda-b833af9877fb.png)\
+
 **
 
-* Access control methods
+## Access Control Methods 
 
-* Different website attack methods
+
+* Role-based access control (RBAC) 
+
+Access control is granted based on the roles and responsibilites of an individual working in the organization. For example and engineers role would be restricted to accessing design documents and software. He can add, delete or modify his own code but cannot access the project level or production data. Also he will not have access to the HR database or financial database. This system is best for a company that has a high employee turnover. 
+
+![image](https://user-images.githubusercontent.com/113212665/222600713-82ddbbaf-ebad-4f3f-b25d-c26dd566edaf.png)
+
+
+* Discretionary access control (DAC) 
+
+Access Control is based on the owner's discretion. The owner of the resource can decide who gets permission to access, and exactly what they are allowed to access. This is the most common model used in most of the file sharing utilities both in Microsoft OS and UNIX OS. Permission granted to those who need access is classified as "need-to-know" access model. An example of this is Access Control Lists (ACLs).
+
+* Mandatory access control (MAC) 
+
+A group of a set of people are provided access based on the clearance given to a specific level of access depending on the classification of information/data. For example, data that is "top secret" is available to a set of people based on their clearance level to access "top secret" documents. Such people also have clearance to access lower level documents. This model is often implemented in government organizations. 
+
+![image](https://user-images.githubusercontent.com/113212665/222600065-44bf57ed-8f66-4c36-962e-f46799ca5a98.png)
+
+* Attribute-based access control (ABAC) 
+
+Access can be granted using attributes. Subject attributes like identity, roles. Object attributes like device name, file, record, table, application, programs, and network. Environment attributes like location, and time. When the role assigned to a subject is used as the single attribute to control access, that is RBAC. When access control is based on multiple attributes then it is ABAC. 
+
+* Access Control List(ACL) 
+
+A list of rules that specifics which users or systems are granted or denies access to a particular object or system resource. They can be installed in routers or switches to manage which traffic can access the network. Or they can be used for file permissions to allow/deny users file privileges. 
+
+
+https://www.openpath.com/blog-post/access-control-models
+
+https://westoahu.hawaii.edu/cyber/best-practices/best-practices-weekly-summaries/access-control/
+
+***
+
+## Different website attack methods
+
+* Cross-Site Scripting(XXS) 
+
+This involves an attacker uploading a piece of malicious script code onto your website that can them be used to steal data or perform other kinds of mischief. 
+
+* SQL Injection 
+
+This happens when a hacker submits destructive code into an input form. If your system fails to clean this information, it can be summitted into the database, changing, deleting or revealing data to the attacker. Leads to a loss of integrity within a database. 
+
+* command injection
+
+a cyber attack that involves executing arbitrary commands on a host OS. Typically the threat actor injects the commands by exploiting an application vulnerability such as insufficient input validation. 
+
+![image](https://user-images.githubusercontent.com/113212665/222603951-5fdb70f8-a758-4fb8-89ff-c909fc66280d.png)
+
+
+* cookie poisoning/hijacking 
+
+Cookie poisoning is when a malicious hacker injects malicious content into an HTTP cookie before they are delivered from the user's browser to a web application. The aim of cookie poisoning is cookie manipulation. Cookie hijacking is when the hacker attempts to access the data being transmitted(the cookie contents). The aim of cookie hijacking is to gain access to sensitive information stored in the cookies. This information can be used in later attacks. 
+
+* Buffer Overflow attacks 
+
+An attack in which hackers exploits a buffer overflow vulnerability where use-controlled data is written to the memory. By submitting more data than can fit in the allocated memory block, the attacker can overwrite data in other parts of memory. 
+
+![image](https://user-images.githubusercontent.com/113212665/222605333-939ddbfa-4e23-4a3c-896f-9c616ad2f89b.png)
+
+
+* Man in the Middle Attacks
+
+an attack in which a perpetrator positions himself in a conversation between a user and a application either to eavesdrop or to impersonate one of the parties making it appear as if a normal exchange of information is underway. 
+
+![image](https://user-images.githubusercontent.com/113212665/222605296-c78ac17d-d45f-4643-b837-f45a251f6332.png)
+
+
+* URL Poisoning 
+
+This can be recording a user's browsing pattern on a website by tracking a session ID number onto the URL. It can also be hiding one URL behind another, or diverting the user to a different page based on hidden scripting. 
+
+
+https://www.trustnetinc.com/web-application-attacks/
 
 * What are certificates and how are they used?
 
-* AAA framework.
+They are a electronic file that uniquely identify people and resources on the internet. They also enable secure confidential communication between two entities. They can be used to establish secure sessions between the server and clients through secure SSL technology. They are based on public key cryptography which uses pairs of keys to encrypt information so it can be read by only its intended recipient. Its like a passport it identifies the holder and provides other important information. They are issued by a trusted third party canned a Certificate Authority. It is like the passport office. It validates the certificates holder's identity and signs the certificate so that it cannot be forged or tampered with. The certificate binds the owner's public key to the owner's identity. The certificate includes information such as the name of the holder and other identification such as the URL of the Web server using the certificate or the individuals email address. The name of the CA that issued the certificate, and expiration date. 
+
+***
+
+## AAA framework.
+
+* Authentication
+
+https://cipher.com/blog/the-aaa-framework-for-identity-access-security/
 
 * Hashing 
