@@ -30,3 +30,34 @@ It is closed notes and will cover the following topics:
 * Using ping to test connectivity
 * Parsing a Wireshark Capture to find the MAC Addresses and IP Addresses in a Packet
 * Building a simple LAN in Packet Tracer
+
+
+which of follow are reserved 
+
+run command to identity MAC address 
+
+match the following (layers,application, network, data link) 
+
+routers operate at layer 
+they make their design on a certain address (Ipv4 network address)\
+
+
+switches are layer 2 devices they connect to a star use tables of MAC addresses configuration - physical ports on the switch 
+
+what is the broadcast address for layer two 
+
+the most common of the 4 standard toplogies 
+
+if it is a switch it will make a direct point point
+
+153.104.21.10/23 what is the network address 153.104.20.0 
+
+which later of OSI deals with the physical network interface 
+
+what is a subnet mask 
+
+mac address what layer and are how many bits/bytes/ identified OUI 
+
+
+ 
+
