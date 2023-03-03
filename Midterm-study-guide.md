@@ -20,6 +20,13 @@ It is closed notes and will cover the following topics:
 * Identifying the Broadcast Address (all 1's in the Host ID)
 * Identifying useable host ranges in a subnet
 * Reserved "private" IP addresses
+
+192.168.0. 0 
+
+172.16-31.0.0
+ 
+10.0.0.0
+ 
 * Using ping to test connectivity
 * Parsing a Wireshark Capture to find the MAC Addresses and IP Addresses in a Packet
 * Building a simple LAN in Packet Tracer
