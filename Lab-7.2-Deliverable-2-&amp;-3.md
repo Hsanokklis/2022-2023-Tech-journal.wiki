@@ -87,11 +87,30 @@ Manufacturing Switch(FastEthernet0/2) ---> ManLast(FastEthernet0)
 
 **Manufacturing**
 
-* ManFirst 
+* ManFirst
 
+![image](https://user-images.githubusercontent.com/113212665/222875038-aa03cbcc-93d3-42c3-b7f4-708568ea46db.png)
+ 
 * ManLast 
 
+![image](https://user-images.githubusercontent.com/113212665/222875065-13d88050-4db5-4970-bb73-201c41d9be22.png)
 
+
+### Connect North America(Switches to Routers) 
+
+_TROUBLESHOOTING: When I was trying to connect my 3 switches to the router, there were only 2 ports available for Gigabit connection, when I needed 3. To solve this I shut of the router and added a GLC-T module to the upper left corner of the device and it added another port._ 
+
+* Sales ---> GB02
+
+![image](https://user-images.githubusercontent.com/113212665/222875648-fd446b25-a131-4c42-b9c7-1725688b7a17.png)
+
+* Accounting ---> GB01
+
+![image](https://user-images.githubusercontent.com/113212665/222875630-06b13e0d-a8c7-4ef2-a332-b7f293c7b413.png)
+
+* HR ---> GB0
+
+![image](https://user-images.githubusercontent.com/113212665/222875594-18ff9744-7876-4634-ac9a-ea0255bb826e.png)
 
 
 
