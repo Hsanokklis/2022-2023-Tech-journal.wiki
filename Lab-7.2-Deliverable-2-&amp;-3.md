@@ -1,0 +1,76 @@
+### Deploy and name devices
+
+![image](https://user-images.githubusercontent.com/113212665/222872140-53230043-b7f6-4d0c-a4e7-556e2358dc1a.png)
+
+### Connect devices to their respective switches**
+
+**Sales**
+
+Sales Switch(FastEthernet0/2) ---> SalesFirst(FastEthernet0) 
+Sales Switch(FastEthernet0/1) ---> SalesLast(FastEthernet0) 
+
+**Accounting**
+
+Accounting Switch(FastEthernet0/2) ---> AccFirst(FastEtherent0) 
+Accounting Switch(FastEthernet0/1) ---> AccLast(FastEthernet0)
+
+**HR** 
+
+HR Switch(FastEthernet0/1) ---> HR First(FastEthernet0) 
+HR Switch(FastEthernet0/2) ---> HR Last(FastEthernet0) 
+
+**Engineering**
+
+Engineering Switch(FastEthernet0/1) ---> EngFirst(FastEthernet0) 
+Engineering Switch(FastEthernet0/2) ---> EngLast(FastEthernet0) 
+
+**Manufacturing**
+
+Manufacturing Switch(FastEthernet0/1) ---> ManFirst(FastEthernet0) 
+Manufacturing Switch(FastEthernet0/2) ---> ManLast(FastEthernet0) 
+
+![image](https://user-images.githubusercontent.com/113212665/222872700-32f00f3d-6624-4177-b7af-da206883a44e.png)
+
+### Connect Routers together 
+
+![image](https://user-images.githubusercontent.com/113212665/222874311-4e46b43f-224d-4794-b973-3244e7b93a18.png)
+
+### Default Gateways/IP Addresses/Sub Net Masks
+
+**Sales**
+
+* SalesFirst
+
+![image](https://user-images.githubusercontent.com/113212665/222874476-a6ab8c6c-4bef-4581-bf36-5e785daa8bb4.png)
+
+* SalesLast
+
+![image](https://user-images.githubusercontent.com/113212665/222874529-af924d9a-1cd9-4571-8d21-0f5123e6b8f8.png)
+
+**Accounting**
+
+* AccFirst 
+
+![image](https://user-images.githubusercontent.com/113212665/222874588-5da7916a-695e-41c7-8794-a2407d766344.png)
+
+* AccLast
+
+![image](https://user-images.githubusercontent.com/113212665/222874642-d1b66b27-d2e3-49b7-b3c0-1550fa68ec62.png)
+
+
+**HR** 
+
+
+**Engineering**
+
+
+**Manufacturing**
+
+
+
+
+
+Router Version commands: 
+
+![image](https://user-images.githubusercontent.com/113212665/222873240-50ccfbb3-59f2-44ac-a9f1-4f636fcbd953.png)
+
