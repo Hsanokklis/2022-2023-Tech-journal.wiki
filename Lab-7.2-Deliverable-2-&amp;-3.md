@@ -44,7 +44,7 @@ _TROUBLESHOOTING: I initially didn't configure the router IP addresses so when I
 
 ![image](https://user-images.githubusercontent.com/113212665/222876566-088828c4-ae09-4f28-a640-ca1f6ba739a3.png)
 
-*Mumbai router
+* Mumbai router
 
 ![image](https://user-images.githubusercontent.com/113212665/222876596-3e688ff3-7a40-499a-a668-cc85fecf2518.png)
 
