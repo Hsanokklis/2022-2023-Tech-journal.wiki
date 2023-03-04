@@ -65,11 +65,31 @@ Manufacturing Switch(FastEthernet0/2) ---> ManLast(FastEthernet0)
 
 **HR** 
 
+* HR First 
+
+![image](https://user-images.githubusercontent.com/113212665/222874698-27c20ac1-d1f2-4a7d-9d5f-59acfaf4462d.png)
+
+* HR Last 
+
+![image](https://user-images.githubusercontent.com/113212665/222874733-4ec136c6-ed94-43c6-a3d0-336d13b5ca16.png)
 
 **Engineering**
 
+* EngFirst 
+
+![image](https://user-images.githubusercontent.com/113212665/222874789-2e25cf9a-7ca8-474c-b138-0eb7145ad909.png)
+
+![image](https://user-images.githubusercontent.com/113212665/222874786-6fb72548-f848-4228-a545-0eb125428b5f.png)
+
+* EngLast
+
+![image](https://user-images.githubusercontent.com/113212665/222874985-bf747a1e-09ac-414c-bce2-231da97f7b60.png)
 
 **Manufacturing**
+
+* ManFirst 
+
+* ManLast 
 
 
 
