@@ -27,8 +27,7 @@ _💡In the Peter Packet Video, Peter and Pixie used Classful Subnetting without
 
 * order your subnets from largest to smallest(this will keep track of boundaries) 
 
-![image](https://user-images.githubusercontent.com/113212665/222769178-709338d2-7060-41e0-9340-484d71e1073f.png)
-
+![image](https://user-images.githubusercontent.com/113212665/222877228-4960640c-252f-42c2-9c91-97f43b462abc.png)
 
 _last number is groups of 256,how many times does 256 go into 2048_
 
