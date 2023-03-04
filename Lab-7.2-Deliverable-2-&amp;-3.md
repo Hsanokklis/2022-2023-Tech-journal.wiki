@@ -38,9 +38,21 @@ Manufacturing Switch(FastEthernet0/2) ---> ManLast(FastEthernet0)
 
 ### Connect Routers together 
 
+_TROUBLESHOOTING: I initially didn't configure the router IP addresses so when I went to test pings from north America to Mumbai it didn't work, but that because the routers didn't have IP's or subnet masks_ 
+
+* North America Router: 
+
+![image](https://user-images.githubusercontent.com/113212665/222876566-088828c4-ae09-4f28-a640-ca1f6ba739a3.png)
+
+*Mumbai router
+
+![image](https://user-images.githubusercontent.com/113212665/222876596-3e688ff3-7a40-499a-a668-cc85fecf2518.png)
+
 ![image](https://user-images.githubusercontent.com/113212665/222874311-4e46b43f-224d-4794-b973-3244e7b93a18.png)
 
 ### Default Gateways/IP Addresses/Sub Net Masks
+
+_The default gateway will be the first available IP address_
 
 **Sales**
 
@@ -100,6 +112,8 @@ Manufacturing Switch(FastEthernet0/2) ---> ManLast(FastEthernet0)
 
 _TROUBLESHOOTING: When I was trying to connect my 3 switches to the router, there were only 2 ports available for Gigabit connection, when I needed 3. To solve this I shut of the router and added a GLC-T module to the upper left corner of the device and it added another port._ 
 
+_The IPv4 will be the default gateway of each of the routers_
+
 * Sales ---> GB02
 
 ![image](https://user-images.githubusercontent.com/113212665/222875648-fd446b25-a131-4c42-b9c7-1725688b7a17.png)
@@ -127,11 +141,12 @@ North America Connected
 ![image](https://user-images.githubusercontent.com/113212665/222875849-e423fa7f-c496-48b1-9dcc-37afe498964d.png)
 
 
+### Configure RIP
 
-
-
-
-Router Version commands: 
+**Router Version commands:**
 
 ![image](https://user-images.githubusercontent.com/113212665/222873240-50ccfbb3-59f2-44ac-a9f1-4f636fcbd953.png)
+
+![image](https://user-images.githubusercontent.com/113212665/222876078-2cb6f088-fd3f-4e91-86f7-95d2f4f22b8c.png)
+
 
