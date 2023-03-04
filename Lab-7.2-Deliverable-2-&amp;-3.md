@@ -112,6 +112,23 @@ _TROUBLESHOOTING: When I was trying to connect my 3 switches to the router, ther
 
 ![image](https://user-images.githubusercontent.com/113212665/222875594-18ff9744-7876-4634-ac9a-ea0255bb826e.png)
 
+North America Connected
+
+![image](https://user-images.githubusercontent.com/113212665/222875755-ac8b16ff-cb08-4c3d-ad62-a2ca579b51e7.png)
+
+### Connect Mumbai(Switches to Routers)
+
+* Manufacturing ---> GB0
+
+![image](https://user-images.githubusercontent.com/113212665/222875831-588d01d3-1543-4260-b771-87285469f114.png)
+
+* Engineering ---> GB1
+
+![image](https://user-images.githubusercontent.com/113212665/222875849-e423fa7f-c496-48b1-9dcc-37afe498964d.png)
+
+
+
+
 
 
 Router Version commands: 
