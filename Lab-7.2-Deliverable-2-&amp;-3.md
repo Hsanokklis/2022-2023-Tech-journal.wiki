@@ -7,26 +7,31 @@
 **Sales**
 
 Sales Switch(FastEthernet0/2) ---> SalesFirst(FastEthernet0) 
+
 Sales Switch(FastEthernet0/1) ---> SalesLast(FastEthernet0) 
 
 **Accounting**
 
 Accounting Switch(FastEthernet0/2) ---> AccFirst(FastEtherent0) 
+
 Accounting Switch(FastEthernet0/1) ---> AccLast(FastEthernet0)
 
 **HR** 
 
 HR Switch(FastEthernet0/1) ---> HR First(FastEthernet0) 
+
 HR Switch(FastEthernet0/2) ---> HR Last(FastEthernet0) 
 
 **Engineering**
 
-Engineering Switch(FastEthernet0/1) ---> EngFirst(FastEthernet0) 
+Engineering Switch(FastEthernet0/1) ---> EngFirst(FastEthernet0)
+ 
 Engineering Switch(FastEthernet0/2) ---> EngLast(FastEthernet0) 
 
 **Manufacturing**
 
 Manufacturing Switch(FastEthernet0/1) ---> ManFirst(FastEthernet0) 
+
 Manufacturing Switch(FastEthernet0/2) ---> ManLast(FastEthernet0) 
 
 ![image](https://user-images.githubusercontent.com/113212665/222872700-32f00f3d-6624-4177-b7af-da206883a44e.png)
