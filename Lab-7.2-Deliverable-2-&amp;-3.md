@@ -153,4 +153,34 @@ Mumbai Connected
 
 ![image](https://user-images.githubusercontent.com/113212665/222876078-2cb6f088-fd3f-4e91-86f7-95d2f4f22b8c.png)
 
+### Test Connectivity with Ping! 
+
+* Accounting First to Sales First
+
+![image](https://user-images.githubusercontent.com/113212665/222876988-6c709e83-30ee-453a-bcca-15f249773e12.png)
+
+* Sales Last to Manufacturing Last
+
+![image](https://user-images.githubusercontent.com/113212665/222877014-a86236ec-5904-462f-bf97-5f64b408adce.png)
+
+* HR First to Engineering First
+
+![image](https://user-images.githubusercontent.com/113212665/222877023-d194a4be-7a4c-4407-b6c4-8e75b4d9d8b4.png)
+
+* Engineering Last to Sales Last 
+
+![image](https://user-images.githubusercontent.com/113212665/222877039-43cc2423-7163-42c6-b6ee-24a66facacc0.png)
+
+* HR Last to Accounting Last
+
+![image](https://user-images.githubusercontent.com/113212665/222877052-1bfec429-74d4-42fa-93b8-7579cfb32321.png)
+
+### The Final Product! 
+
+![image](https://user-images.githubusercontent.com/113212665/222877067-efc564c3-0c71-41a6-aa7c-03d43abe487f.png)
+
+![image](https://user-images.githubusercontent.com/113212665/222877151-481fb868-0f41-4c8e-b0f5-33867f558483.png)
+
+
+
 
