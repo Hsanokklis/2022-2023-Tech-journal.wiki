@@ -1,3 +1,8 @@
+_Reflect on the Packet Tracer portion of your lab:_
+
+_The setup of this lab was somewhat tedious. I had to be very careful I was inputting the correct values for all my device configuration. The general setup of device was the easier part, and once I had all my addresses it just took me a little bit of time to put them all in the correct devices. I ended up forgetting to configure the router addresses so it took me a while to figure out why my North America and Mumbai couldn't ping each other, and that was the reason. With labs like these I just need to go slow and pay close attention to device configuration and connections. Besides some small troubleshooting, the packet tracer portion of this lab was not to bad. _
+
+
 ### Deploy and name devices
 
 ![image](https://user-images.githubusercontent.com/113212665/222872140-53230043-b7f6-4d0c-a4e7-556e2358dc1a.png)
