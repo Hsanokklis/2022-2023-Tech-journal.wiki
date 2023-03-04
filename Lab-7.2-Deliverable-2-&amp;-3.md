@@ -140,6 +140,10 @@ North America Connected
 
 ![image](https://user-images.githubusercontent.com/113212665/222875849-e423fa7f-c496-48b1-9dcc-37afe498964d.png)
 
+Mumbai Connected
+
+![image](https://user-images.githubusercontent.com/113212665/222876646-68c3d78f-5fbe-436d-b436-401d6409e30b.png)
+
 
 ### Configure RIP
 
