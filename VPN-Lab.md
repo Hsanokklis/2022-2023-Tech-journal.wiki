@@ -14,5 +14,10 @@
 
 ![image](https://user-images.githubusercontent.com/113212665/223520418-9e2bd8e3-57c9-4d95-a794-8427e5ddd6d7.png)
 
+2. Generate a key (run with admin) 
+
+![image](https://user-images.githubusercontent.com/113212665/223525141-f0dbe989-2ffc-40fd-9509-4c0fb4fc3837.png)
+
+
 
 
