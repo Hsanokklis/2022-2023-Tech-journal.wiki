@@ -12,3 +12,5 @@
 ## [[Week 6: Cryptography]]
 
 ## [[Week 7: Recap/Midterm]]
+
+## [[Week 8: VPNs]]
