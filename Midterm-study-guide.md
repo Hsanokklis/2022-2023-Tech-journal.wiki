@@ -59,5 +59,32 @@ what is a subnet mask
 mac address what layer and are how many bits/bytes/ identified OUI 
 
 
+### Mid Review:
+* Match topology
+* Pick out private IP addresses 192.168, 10, 172.16-31
+* Command to locate the physical address of a workstation 
+* Match the following OSI Layers 
+* Routers operate at what layer of the OSI model and use what address
+* What device layer is a switch on, and what addressing tables do they use?
+* Broadcast addresses for layer 2 
+* Questions about switches 
+* A picture with a switch or hub and computers asking about the photo and who will be notified by a broadcast
+* What is the Network Address for the IP address 153.104.21.10 /23 (even .20.0)
+* ___ is a protocol used by systems to determine the MAC address of another system on the same network (ARP)
+* Match subnet mask to the proper CIDR notation (convert subnet to binary, then binary to CIDR) 
+* Which layer of the OSI model works with the network interface? 
+* Local distant question: Source and destination MAC and IP
+* Which of the following is a valid MAC address
+* Subnet Mask (True or False Q) (probs false because subnets are 32bit, not 48)
+* MAC addresses fill in the blank questions (block ID?)
+* IPv4 fill in the blank questions 
+* LAN networks with two subnets fill in the blank questions (broadcast address highest address available, default gateway, assume arp cache is empty)
+* Given 156.104.16.0/22, answer fill in the blanks (pay attention to subnet)
+* Testing connectivity, two possible answers (ping or traceroute) 
+* Ping (look at the correct packets
+* Using Packet Tracer to make a LAN, cover 2 areas North and South, 4 subnets for Sales and Finance (In North), and Marketing and Engineering (In South) 
+
+
+
  
 
