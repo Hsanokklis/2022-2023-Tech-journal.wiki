@@ -34,6 +34,8 @@
 
 **[Hack The Box](https://www.hackthebox.com/)**
 
+**[Cyber Chef](https://gchq.github.io/CyberChef/)**
+
 ## General: 
 
 **[Crash Course Computer Science Website](https://thecrashcourse.com/topic/computerscience/)**
