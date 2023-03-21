@@ -1,0 +1,3 @@
+
+***
+Link used: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html
