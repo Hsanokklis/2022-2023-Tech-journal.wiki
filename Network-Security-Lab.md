@@ -51,6 +51,26 @@ Packet 4
 
 ![image](https://user-images.githubusercontent.com/113212665/226698707-a3ba4cdf-18b4-4602-8500-0dd009aa8b2b.png)
 
+_This is the start of the http conversation_
+
+* Packet 38 is the end of the http conversation (HTTP 200 OK)
+
+![image](https://user-images.githubusercontent.com/113212665/226699016-f68cdbc1-3e64-4a21-8c86-7b274bc67a3f.png)
+
+* Packets 40-43 are the TCP FIN sequence to end the connection
+
+![image](https://user-images.githubusercontent.com/113212665/226699125-e80099c2-6030-4ec1-aa44-3b6149382eab.png)
+
+* What Web Server application is in use here?
+
+Apache 
+
+![image](https://user-images.githubusercontent.com/113212665/226700492-96b3a66b-8a4b-4760-b16c-7422dfff575e.png)
+
+
+
+
+
 
 
 
