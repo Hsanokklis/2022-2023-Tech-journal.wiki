@@ -86,6 +86,8 @@
 
 [[Raspberry pi]]
 
+[[Routing Information Protocol (RIP)]]
+
 [[Rouge DHCP Server]]
 
 [[Scalpers]]
