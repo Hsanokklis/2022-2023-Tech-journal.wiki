@@ -12,6 +12,8 @@
 
 [[BIOS]]
 
+[[Cable Types/Connections]]
+
 [[Chipset]]
 
 [[Compressed File]]
