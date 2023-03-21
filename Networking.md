@@ -111,3 +111,5 @@
 [[WAN]]
 
 [[Wi-Fi]]
+
+[[YUM file]]
