@@ -14,3 +14,5 @@
 ## [[Week 7: Recap/Midterm]]
 
 ## [[Week 8: VPNs]]
+
+## [[Week 9: Network Security]] 
