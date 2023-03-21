@@ -92,6 +92,8 @@
 
 [[Scalpers]]
 
+[[Static Routing]]
+
 [[SSH]]
 
 [[Subnet Mask]]
