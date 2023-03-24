@@ -16,7 +16,8 @@ Doc link:
 ![image](https://user-images.githubusercontent.com/113212665/227562559-07dfb99e-210b-4497-8d42-0b3cc23dac4a.png)
 
 4. Label router ports with IP addresses 
-_The gateways_ 
+
+_The default gateway is the first available IP address_
 
 5. add static routes to all routers 
 
