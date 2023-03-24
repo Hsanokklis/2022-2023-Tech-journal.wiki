@@ -97,7 +97,41 @@ Host: 192.162.7.103
 
 ![image](https://user-images.githubusercontent.com/113212665/227596533-a824e63f-ecba-4ef6-bceb-fd7d2e29eb6c.png)
 
+## Spoof
 
+**1. Go to the Nmap directory**
+
+![image](https://user-images.githubusercontent.com/113212665/227597486-cbbc0725-585d-4a27-a269-ae5294106766.png)
+
+_if you want to get to CMD from a folder you can click on the nav bar and type in CMD_ 
+
+![image](https://user-images.githubusercontent.com/113212665/227598483-e5bca9a5-1465-4fac-9d34-025834f10b9e.png)
+
+![image](https://user-images.githubusercontent.com/113212665/227598503-8de82a5a-2683-4ccb-9750-36244613e7c9.png)
+
+2. Run nping -h 
+
+![image](https://user-images.githubusercontent.com/113212665/227598585-cdabdc5c-69e4-4639-b971-cbb95c9092b4.png)
+
+3. Wireshark capture of nping of host machine
+
+![image](https://user-images.githubusercontent.com/113212665/227599178-9493001a-fd74-4aad-b364-8ed0efb4109b.png)
+
+4. Professor used my VM Ip address to initiate and I saw the icmp traffic of my professors IP(192.168.7.100) to my IP(192.168.7.82) 
+
+![image](https://user-images.githubusercontent.com/113212665/227599602-e296a01d-24b9-45ea-b5d3-b8a4adff2c7e.png)
+
+
+## SYN SCAN/Flood 
+
+1. Open Zenmap 
+
+(can get you in a lot of trouble legally) 
+
+
+![image](https://user-images.githubusercontent.com/113212665/227600238-7f46232c-6515-4f81-aadd-44f58dc5365e.png)
+
+2. Type in the custom Zenmap command 
 
 
 
