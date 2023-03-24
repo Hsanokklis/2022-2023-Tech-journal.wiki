@@ -91,6 +91,8 @@ Host: 192.162.7.103
 
 * Ping Host with VM 
 
+![image](https://user-images.githubusercontent.com/113212665/227602518-55f680c4-2d02-4c66-bbdf-080702bf1598.png)
+
 ![image](https://user-images.githubusercontent.com/113212665/227596405-6571524e-6252-4a38-9465-98beaad29994.png)
 
 * Capture ping of VM to Host in Wireshark 
@@ -113,14 +115,27 @@ _if you want to get to CMD from a folder you can click on the nav bar and type i
 
 ![image](https://user-images.githubusercontent.com/113212665/227598585-cdabdc5c-69e4-4639-b971-cbb95c9092b4.png)
 
-3. Wireshark capture of nping of host machine
+3. Wireshark capture of nping of Mikes Ip Address (192.168.7.75)
 
-![image](https://user-images.githubusercontent.com/113212665/227599178-9493001a-fd74-4aad-b364-8ed0efb4109b.png)
+![image](https://user-images.githubusercontent.com/113212665/227603048-18bead01-e873-4fe2-8c3b-243e117d5202.png)
 
 4. Professor used my VM Ip address to initiate and I saw the icmp traffic of my professors IP(192.168.7.100) to my IP(192.168.7.82) 
 
 ![image](https://user-images.githubusercontent.com/113212665/227599602-e296a01d-24b9-45ea-b5d3-b8a4adff2c7e.png)
 
+5. Impersonating James(192.168.7.131) and sending it to Mike (192.168.7.75) 
+
+![image](https://user-images.githubusercontent.com/113212665/227604179-d0412142-6e5f-483d-8c0d-074a1c989fc2.png)
+
+**the pings on Mikes Machine:**
+
+
+
+
+James spoofing Mikes IP, and using me as a target:
+
+![image](https://user-images.githubusercontent.com/113212665/227604686-8338ae37-28e2-4264-a0f1-441360ac8f21.png)
+nping
 
 ## SYN SCAN/Flood 
 
@@ -128,13 +143,11 @@ _if you want to get to CMD from a folder you can click on the nav bar and type i
 
 (can get you in a lot of trouble legally) 
 
-
 ![image](https://user-images.githubusercontent.com/113212665/227600238-7f46232c-6515-4f81-aadd-44f58dc5365e.png)
 
 2. Type in the custom Zenmap command 
 
 _Mikes VM_ 
 
-![image](https://user-images.githubusercontent.com/113212665/227601793-041633da-9c46-40a3-b53a-c17f9e5ee4ed.png)
 
 
