@@ -68,6 +68,41 @@ Apache
 ![image](https://user-images.githubusercontent.com/113212665/226700492-96b3a66b-8a4b-4760-b16c-7422dfff575e.png)
 
 
+* In the first packet, click on the Ethernet II header
+* What is the source MAC address? 
+
+00:00:01:00:00:00
+
+* What is the destination Mac address? 
+
+fe:ff:20:00:01:00
+
+![image](https://user-images.githubusercontent.com/113212665/227593974-63f73598-1df6-49dd-a9ce-159ea7a10d82.png)
+
+
+## IP address spoof:  
+
+* Use Wireshark to capture a ping communication between your VM and your host 
+
+VM: 192.168.7.82 
+Host: 192.162.7.103
+
+* Open up Wireshark with Ethernet0
+
+* Ping Host with VM 
+
+![image](https://user-images.githubusercontent.com/113212665/227596405-6571524e-6252-4a38-9465-98beaad29994.png)
+
+* Capture ping of VM to Host in Wireshark 
+
+![image](https://user-images.githubusercontent.com/113212665/227596533-a824e63f-ecba-4ef6-bceb-fd7d2e29eb6c.png)
+
+
+
+
+
+
+
 
 
 
