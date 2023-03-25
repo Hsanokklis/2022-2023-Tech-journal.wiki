@@ -59,11 +59,24 @@ _Router1 and Router3 will need to have 3 Static addresses because there are 3 ot
 
 ## Test Machine needs to be able to ping all PCs in each network 
 
+**Network 3 to Network 2**
+
+![image](https://user-images.githubusercontent.com/113212665/227689979-4b4891a4-20a8-4efa-9ebb-269febc44a09.png)
+
+**Network 3 to Network 1** 
+
+![image](https://user-images.githubusercontent.com/113212665/227690036-b2bfd539-acc2-44ab-adc4-501a4e6f645a.png)
+
+**Network 3 to Network 0** 
+
+![image](https://user-images.githubusercontent.com/113212665/227690060-3d9fc757-49c5-4bd5-93dc-c338da1e0ffa.png)
+
+
 ## Complete the below IP Table
 
-**Final Network setup:**
+![image](https://user-images.githubusercontent.com/113212665/227550284-664804d0-f2b1-4602-8432-6b5a671320e0.png)
+
+## Final Network setup
 
 <img width="900" height="600" src="https://user-images.githubusercontent.com/113212665/227689755-f26edc0a-c4f9-4013-8fb4-f2eacf9196c3.png">
-
-![image](https://user-images.githubusercontent.com/113212665/227550284-664804d0-f2b1-4602-8432-6b5a671320e0.png)
 
