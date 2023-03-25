@@ -21,6 +21,22 @@ _The default gateway is the first available IP address_
 
 5. add static routes to all routers 
 
+_You essentially need to manually input the RIP for each router. If a router is connected to a network it can communicate with it, but if it is not, then you need to tell it how to access the other networks through the other routers. 
+
+![image](https://user-images.githubusercontent.com/113212665/227681820-03398e4e-ec2b-4d09-afc0-a0f0b6359fdd.png)
+
+* Network 
+
+This is the network ID of the network 
+
+* Mask
+
+This is the subnet mask of the networks  
+
+* Next Hop
+
+This is the IP address of the device you need to get to to get to another network, so in this case it would be the IP address of the router that would let you access another network
+
 6. All PCs need correct IP addresses 
 
 7. Test Machine needs to be able to ping all PCs in each network 
