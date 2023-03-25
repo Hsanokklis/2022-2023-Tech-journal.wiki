@@ -80,5 +80,7 @@ _Router1 and Router3 will need to have 3 Static addresses because there are 3 ot
 
 ## Final Network setup
 
-<img width="900" height="600" src="https://user-images.githubusercontent.com/113212665/227689755-f26edc0a-c4f9-4013-8fb4-f2eacf9196c3.png">
+<img width="900" height="600" src="https://user-images.githubusercontent.com/113212665/227690320-9b8baee8-b864-41f8-b53d-113d0fce74ec.png">
+
+
 
