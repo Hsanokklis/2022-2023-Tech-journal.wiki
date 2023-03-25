@@ -61,5 +61,9 @@ _Router1 and Router3 will need to have 3 Static addresses because there are 3 ot
 
 ## Complete the below IP Table
 
+**Final Network setup:**
+
+![image](https://user-images.githubusercontent.com/113212665/227689755-f26edc0a-c4f9-4013-8fb4-f2eacf9196c3.png)
+
 ![image](https://user-images.githubusercontent.com/113212665/227550284-664804d0-f2b1-4602-8432-6b5a671320e0.png)
 
