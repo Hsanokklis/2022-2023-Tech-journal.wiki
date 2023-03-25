@@ -37,17 +37,25 @@ This is the subnet mask of the networks
 
 This is the IP address of the device you need to get to to get to another network, so in this case it would be the IP address of the router that would let you access another network
 
-![image](https://user-images.githubusercontent.com/113212665/227689517-a4a31bea-7605-4fc8-b919-dfe547d9658d.png)
+_Router1 and Router3 will need to have 3 Static addresses because there are 3 other networks they are trying to reach_
 
-![image](https://user-images.githubusercontent.com/113212665/227689546-3e3ef8e0-d97d-4643-a834-d35710c9f06e.png)
+![image](https://user-images.githubusercontent.com/113212665/227689517-a4a31bea-7605-4fc8-b919-dfe547d9658d.png)
 
 ![image](https://user-images.githubusercontent.com/113212665/227689524-11d11a23-0baf-4e97-8087-4f1b53d13bf1.png)
 
+![image](https://user-images.githubusercontent.com/113212665/227689546-3e3ef8e0-d97d-4643-a834-d35710c9f06e.png)
+
 ![image](https://user-images.githubusercontent.com/113212665/227689554-2e9f3bc7-4f3d-4f5b-84b1-afb9668cff3e.png)
 
-
-
 6. All PCs need correct IP addresses 
+
+![image](https://user-images.githubusercontent.com/113212665/227689603-e01f6a73-af75-4063-8014-173c5d5cda9e.png)
+
+![image](https://user-images.githubusercontent.com/113212665/227689610-8b1dacf6-6c96-457a-97c2-c6d2587a006f.png)
+
+![image](https://user-images.githubusercontent.com/113212665/227689617-8dd823e3-c4e5-4813-b266-ae891eb72668.png)
+
+![image](https://user-images.githubusercontent.com/113212665/227689627-325510e9-c32a-43ea-8b30-0d3ca2df3460.png)
 
 7. Test Machine needs to be able to ping all PCs in each network 
 
