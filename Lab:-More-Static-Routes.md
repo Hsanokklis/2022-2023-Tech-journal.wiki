@@ -1,6 +1,6 @@
 ### Summary: Creating a network with Static routing to understand how it works
 
-Doc link: 
+[Doc Link](https://docs.google.com/document/d/1S3HhZeuMFrlE5IRpIK-F7Imyc-SMOa7oYJeucaK8VQM/edit?usp=sharing)
 
 *** 
 ## Set up the network
