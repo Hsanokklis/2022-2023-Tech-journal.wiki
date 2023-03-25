@@ -7,6 +7,8 @@ Doc link:
 
 ![image](https://user-images.githubusercontent.com/113212665/227560846-43dd6e1d-42e6-4edf-bec9-0cdb3763f916.png)
 
+_Make sure you put in all the default gateways within each router in each network so that the PCs on the network can communicate with the router_
+
 * Put the HWIC-2T serial port into the routers (this gives you serial ports to connect the routers)
 
 ![image](https://user-images.githubusercontent.com/113212665/227559963-80eb8e03-d88a-41db-9e6b-b4ff4fc89bdb.png)
