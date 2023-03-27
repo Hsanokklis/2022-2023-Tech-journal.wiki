@@ -80,6 +80,17 @@ fe:ff:20:00:01:00
 ![image](https://user-images.githubusercontent.com/113212665/227593974-63f73598-1df6-49dd-a9ce-159ea7a10d82.png)
 
 
+![image](https://user-images.githubusercontent.com/113212665/227816677-6c296866-8dc8-4908-9db7-190d173433db.png)
+
+## 1d. Statistics:  Now let’s explore some statistics of the conversation.
+
+![image](https://user-images.githubusercontent.com/113212665/227816709-ef2e664c-e92b-41fb-ac1e-45dc7fa7dd58.png)
+
+## 1e. Get a baseline of normal traffic.
+
+![image](https://user-images.githubusercontent.com/113212665/227817212-a63a91ce-6dc1-49c1-bb53-2846bc3ea825.png)
+
+
 ## IP address spoof:  
 
 * Use Wireshark to capture a ping communication between your VM and your host 
