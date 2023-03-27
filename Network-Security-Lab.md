@@ -126,13 +126,15 @@ _if you want to get to CMD from a folder you can click on the nav bar and type i
 
 ![image](https://user-images.githubusercontent.com/113212665/227598585-cdabdc5c-69e4-4639-b971-cbb95c9092b4.png)
 
-3. Wireshark capture of nping of Mikes Ip Address (192.168.7.75)
+3. Wireshark capture of nping of WinClone23 (192.168.7.70) 
 
-![image](https://user-images.githubusercontent.com/113212665/227603048-18bead01-e873-4fe2-8c3b-243e117d5202.png)
+![image](https://user-images.githubusercontent.com/113212665/227818939-3d76e792-daa0-4680-a4a9-b5615ca8cac2.png)
 
 4. Professor used my VM Ip address to initiate and I saw the icmp traffic of my professors IP(192.168.7.100) to my IP(192.168.7.82) 
 
 ![image](https://user-images.githubusercontent.com/113212665/227599602-e296a01d-24b9-45ea-b5d3-b8a4adff2c7e.png)
+
+_Now, you are going to use another live “spoofed” station’s IP address as the source IP in a ping to your neighbor.  Your neighbor will be running Wireshark to capture the ping requests and responses._
 
 5. Impersonating James(192.168.7.131) and sending it to Mike (192.168.7.75) 
 
