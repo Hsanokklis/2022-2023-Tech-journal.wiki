@@ -138,11 +138,9 @@ _Now, you are going to use another live “spoofed” station’s IP address as 
 
 5. Impersonating James(192.168.7.131) and sending it to Mike (192.168.7.75) 
 
-![image](https://user-images.githubusercontent.com/113212665/227604179-d0412142-6e5f-483d-8c0d-074a1c989fc2.png)
+![image](https://user-images.githubusercontent.com/113212665/227819677-0c4318d5-0c98-4bd4-a880-ff623c837fa8.png)
 
-**the pings on Mikes Machine:**
-
-
+_(there are 5 packets lost because the attacker never receives the ping replies)_
 
 
 James spoofing Mikes IP, and using me as a target:
