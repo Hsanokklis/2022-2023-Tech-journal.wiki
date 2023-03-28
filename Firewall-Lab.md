@@ -24,6 +24,18 @@ Doc Link
 
 ![image](https://user-images.githubusercontent.com/113212665/228320386-856e7080-db4f-4b86-a25e-a1f83050133a.png)
 
+* Make sure your Windows IIS web server is running, and can be reached by your Kali VM.
+
+![image](https://user-images.githubusercontent.com/113212665/228322096-2e94b1ef-63ff-48fd-a227-fdbecc6db20b.png)
+
+![image](https://user-images.githubusercontent.com/113212665/228322250-53bb7d14-8aec-4059-b5b8-c1743ec6729a.png)
+
+![image](https://user-images.githubusercontent.com/113212665/228323226-ded46a9c-9def-4f27-981a-8c10e5517f1f.png)
+
+_Kali Access to webpage_ 
+
+
+
 
 
 
