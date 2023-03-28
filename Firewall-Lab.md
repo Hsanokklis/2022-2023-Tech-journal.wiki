@@ -6,6 +6,8 @@ Doc Link
 
 **1. All of the following are done on your Win 10 VM (not the host machine) & Kali VM. Make sure both VMs are on the same custom VMnets with DHCP enabled.**
 
+_This is optional, if you do this you can't connect to the internet, so you are able to keep it on bridged as long as you don't scan the whole network_ 
+
 * Edit/Virtual Network Editor to check which VMnet# is host-only with DHCP enabled
 
 ![image](https://user-images.githubusercontent.com/113212665/228318052-16e3d029-5bf0-4adb-ab1d-cccc2901e0c2.png)
@@ -34,6 +36,9 @@ Doc Link
 
 _Kali Access to webpage_ 
 
+**3. Download & install nmap on the Win10 VM, then open a ncat listener.**
+
+_https://nmap.org/download.html_
 
 
 
