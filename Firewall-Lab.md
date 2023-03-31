@@ -99,6 +99,39 @@ _With the rule_
 
 ![image](https://user-images.githubusercontent.com/113212665/229194587-5c0a1424-580e-4f61-b170-94d93ea6420b.png)
 
+![image](https://user-images.githubusercontent.com/113212665/229195653-1fe7b2d9-9fb6-41da-a175-4ebcea7dd4aa.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229195682-f5475cbd-e3e3-4f01-8861-50b880e5ffbd.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229195724-cba5ccf0-456c-46cf-a158-7ab1f584a81f.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229195781-15bdc258-df23-4a5b-a404-c8f46ff04ace.png)
+
+_Change to port 8888_ 
+
+![image](https://user-images.githubusercontent.com/113212665/229197066-4ab856a8-0a2b-45a5-92f7-25642d24e3d1.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229197215-aba05a61-1406-40cd-a7a4-455beb17c8ba.png)
+
+
+![image](https://user-images.githubusercontent.com/113212665/229198150-a677208c-928a-4e6a-9277-883fe239210d.png)
+
+_IIS working on port 8888_ 
+
+![image](https://user-images.githubusercontent.com/113212665/229198223-3cc4dae2-6a5d-489e-96d8-9d332ea5271a.png)
+
+_IIS not working on port 80_ 
+
+
+**8. Snip the successful packet’s details via Wireshark with the IP & port displaying.**
+
+![image](https://user-images.githubusercontent.com/113212665/229198825-288060ca-2e75-4ebd-86e6-784f4de87629.png)
+
+
+
+
+
+
 
 
 
