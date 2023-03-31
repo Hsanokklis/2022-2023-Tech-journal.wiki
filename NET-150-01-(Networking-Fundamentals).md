@@ -15,3 +15,5 @@
 ## [[Week 8: TraceRoute and Midterm]]
 
 ## [[Week 9: Static Routing]]
+
+## [[Week 10: Dynamic Routing]] 
