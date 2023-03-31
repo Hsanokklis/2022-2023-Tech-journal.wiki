@@ -60,6 +60,36 @@ _I blocked the rule that allows for ping_
 
 _When I tried to ping my windows machine from my kali, all my packets were lost_ 
 
+**6. Scan your Windows VM from your Kali VM using nmap to see what services are running.**
+
+* nmap -p 1-8085 –T5 –A  Target_IP
+
+_The –p option allows you to specify ports, -A enables OS/version detection, and –T5 is set for a speed of “insane”_
+
+
+**On the Win10 VM, create a new firewall rule to block web traffic to your Win10 VM.**
+* Currently, your Win10VM allows incoming regular web requests via HTTP.
+* Now we’re going to test to see if a new Block rule overrules an existing Allow rule.
+* In Windows Firewall’s Advanced Settings, create a new rule which blocks all HTTP inbound traffic across all profiles (domain, public & private) named “Blocky” with a description including your first initial and last name.
+
+![image](https://user-images.githubusercontent.com/113212665/229000100-60ef59fb-5e4a-47df-8ea0-7f6a7d27033d.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229000117-a9fd64fb-952c-491a-9c8a-0395bc23351d.png)
+
+* Now on Kali, test it via its browser with the Win10 VM’s IP. It should not work, and should prove that a Block rule overrides an Allow rule.
+
+![image](https://user-images.githubusercontent.com/113212665/228999922-517f1487-90c5-43b9-a147-06dc3d958bd0.png)
+
+_without the rule_
+
+
+_With the rule_ 
+  
+
+** change the default HTTP port, & create a new inbound rule for incoming HTTP request** 
+
+
+
 
 
 
