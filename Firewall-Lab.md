@@ -66,6 +66,13 @@ _When I tried to ping my windows machine from my kali, all my packets were lost_
 
 _The –p option allows you to specify ports, -A enables OS/version detection, and –T5 is set for a speed of “insane”_
 
+![image](https://user-images.githubusercontent.com/113212665/229191553-875bb228-259f-45ee-8d76-410325516414.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229191720-4a45d8a6-706b-487f-84ca-7e07de27ea6b.png)
+
+_This is ncat listening to the nmap 
+
+_TROUBLESHOOTING: I initially could not get port 8082 to work. I didn't have ncat running on my windows machine, which is hosted by port 8082 which is why it was not working._
 
 **On the Win10 VM, create a new firewall rule to block web traffic to your Win10 VM.**
 * Currently, your Win10VM allows incoming regular web requests via HTTP.
@@ -78,15 +85,20 @@ _The –p option allows you to specify ports, -A enables OS/version detection, a
 
 * Now on Kali, test it via its browser with the Win10 VM’s IP. It should not work, and should prove that a Block rule overrides an Allow rule.
 
-![image](https://user-images.githubusercontent.com/113212665/228999922-517f1487-90c5-43b9-a147-06dc3d958bd0.png)
+![image](https://user-images.githubusercontent.com/113212665/229193855-9a8ef11e-785b-4fe1-9a2d-270405836278.png)
 
 _without the rule_
 
+![image](https://user-images.githubusercontent.com/113212665/229193973-0d3de70f-cfec-494e-91be-f3250d1d459e.png)
 
 _With the rule_ 
-  
 
-** change the default HTTP port, & create a new inbound rule for incoming HTTP request** 
+**7. change the default HTTP port, & create a new inbound rule for incoming HTTP request.**
+
+* On the Win10 VM, open the IIS Manager. In the Default Web Site Connection, Edit the Site Bindings from port 80 to 8888.
+
+![image](https://user-images.githubusercontent.com/113212665/229194587-5c0a1424-580e-4f61-b170-94d93ea6420b.png)
+
 
 
 
