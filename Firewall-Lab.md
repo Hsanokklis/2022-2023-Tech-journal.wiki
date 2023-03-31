@@ -40,6 +40,27 @@ _Kali Access to webpage_
 
 _https://nmap.org/download.html_
 
+**4. Start ncat running on port 8082 via command line**
+
+* ncat  -l 8082   -k -v
+
+_The   -k option is the keep it running even after a scan hits it_
+
+* You should see 2 new ncat inbound rules under Firewall/Advanced Settings
+
+![image](https://user-images.githubusercontent.com/113212665/228995227-3d8b48d6-def2-4ad4-bd2a-4ecbcc88541f.png)
+
+**5. Block/allow some rules and then ping your windows machine from your kali machine**
+
+![image](https://user-images.githubusercontent.com/113212665/228996866-10cc1476-420b-489e-af61-8388d65218cc.png)
+
+_I blocked the rule that allows for ping_ 
+
+![image](https://user-images.githubusercontent.com/113212665/228997116-2b400cca-964a-459e-9836-df1bca6a1555.png)
+
+_When I tried to ping my windows machine from my kali, all my packets were lost_ 
+
+
 
 
 
