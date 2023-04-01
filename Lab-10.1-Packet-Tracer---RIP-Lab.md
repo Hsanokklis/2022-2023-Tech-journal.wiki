@@ -73,7 +73,7 @@ _Your Devices should all be able to ping each other now!_
 
 **Router1** 
 
-*exit 
+* exit 
 
 ![image](https://user-images.githubusercontent.com/113212665/229303533-5d416609-5934-4c36-ba62-f64facbd64ac.png)
 
@@ -90,6 +90,48 @@ _Your Devices should all be able to ping each other now!_
 * show ip route 
 
 ![image](https://user-images.githubusercontent.com/113212665/229303575-73945d03-f7b8-49a3-823c-c1eeb726195f.png)
+
+## Inspect RIP Activity
+
+**1. In Packet Tracer - switch to "Simulation Mode"**
+
+![image](https://user-images.githubusercontent.com/113212665/229303707-ed0ddeeb-e807-4579-b4e2-32adec35b650.png)
+
+**2. Under Event List Filters - Visible Event - Click Show All/None**
+
+**3. Then click Edit Filters - and Select RIP**
+
+![image](https://user-images.githubusercontent.com/113212665/229303746-d0b6f35e-5052-4b9e-b722-52d70e596ee5.png)
+
+**In the upper right Event List - find a packet for RIPv2 from R1 to R2**
+
+![image](https://user-images.githubusercontent.com/113212665/229303993-4e5194cd-a824-4975-888d-bdf700e946a6.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229303830-ea86de6e-166e-42bb-8f36-2fef2e1390e2.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229304243-f622b969-d029-4567-82f1-f74944f46b56.png)
+
+**4. Scroll down to RIP v2 section**
+
+![image](https://user-images.githubusercontent.com/113212665/229304024-845244d5-8357-43b0-8fe0-4079f08ea1e8.png)
+
+* Describe what is included in the packet details for the RIP v2 protocol section
+
+The packet includes the network address, subnet mask, next hop and metric(hop count), Address family(which address is being broadcasted, 2 is IP) 
+
+5. Find a pack from R3 to R1
+
+![image](https://user-images.githubusercontent.com/113212665/229304427-e9844541-dd72-426a-9049-b3e2f67b19f7.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229304440-a612d634-2fbf-41fa-b559-82c87f1f8cc4.png)
+
+* Describe what is included in the packet details for the RIP v2 protocol section
+
+The packet includes the network address, subnet mask, next hop and metric(hop count), Address family(which address is being broadcasted, 2 is IP) 
+
+
+
+
 
 
 
