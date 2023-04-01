@@ -4,7 +4,7 @@
 
 [Routing Protocols Doc](https://docs.google.com/document/d/1xdlJhFSJuveebHFrVSGlEITmJq7gV3iwB4bugRQQ1SQ/edit?usp=sharing)
 
-[[Video: Intro to Dynamic Routing]]
+[[Video/Notes: Intro to Dynamic Routing]]
 
 [[Video/notes: Distance Vector Routing]]
 
