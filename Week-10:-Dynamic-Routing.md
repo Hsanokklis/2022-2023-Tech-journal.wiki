@@ -12,7 +12,7 @@
 
 [[Lab 10.1 Packet Tracer - RIP Lab]]
 
-[[Lab 10.2]]
+[[Lab 10.2 VLANs]]
 
 [[Dynamic Routing Review]] 
 
