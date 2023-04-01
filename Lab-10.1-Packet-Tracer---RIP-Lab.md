@@ -10,8 +10,7 @@ The Routing Information Protocol (RIP) is one of the oldest distance-vector rout
 * Cisco routers don't enable RIPv2 by default. To use RIPv2, you must use the ver 2 command in RIP Router Configuration Mode.
 * RIP uses hop count as it’s metric.
 
-Doc Link
-
+[Doc Link](https://docs.google.com/document/d/1sE0yjEcfqOJfpRyHO4Pa0eBf6X0wFYqTKI0-rlS_EqQ/edit?usp=sharing)
 *** 
 
 1. Using the same starter [Packet Tracer File](https://champlain.instructure.com/courses/2027978/files/255253317/download?wrap=1)[ Download Packet Tracer File](https://champlain.instructure.com/courses/2027978/files/255253317/download?download_frd=1)from the "Static Route" lab, we will now configure the network using RIP.  This means that the routers will learn about neighboring routers and network through RIP Broadcasts
