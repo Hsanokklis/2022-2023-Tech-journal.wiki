@@ -109,8 +109,6 @@ _Your Devices should all be able to ping each other now!_
 
 ![image](https://user-images.githubusercontent.com/113212665/229303830-ea86de6e-166e-42bb-8f36-2fef2e1390e2.png)
 
-![image](https://user-images.githubusercontent.com/113212665/229304243-f622b969-d029-4567-82f1-f74944f46b56.png)
-
 **4. Scroll down to RIP v2 section**
 
 ![image](https://user-images.githubusercontent.com/113212665/229304024-845244d5-8357-43b0-8fe0-4079f08ea1e8.png)
