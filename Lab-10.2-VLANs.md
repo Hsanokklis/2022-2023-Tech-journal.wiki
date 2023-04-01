@@ -26,7 +26,7 @@ Doc Link
 
 ![image](https://user-images.githubusercontent.com/113212665/229306626-c491e677-515b-4cf8-a36c-043372ec482d.png)
 
-**Laptop0*
+**Laptop0**
 
 ![image](https://user-images.githubusercontent.com/113212665/229306641-a454f1ac-2939-468e-b685-a8d83a62b4c8.png)
 
