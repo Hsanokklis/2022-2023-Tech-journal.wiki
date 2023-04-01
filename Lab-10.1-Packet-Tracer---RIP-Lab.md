@@ -59,5 +59,39 @@ _you might need to type in these commands to configure the routers_
 
 ![image](https://user-images.githubusercontent.com/113212665/229303148-551574a5-366c-453e-8f76-bdf3636ea697.png)
 
+_Your Devices should all be able to ping each other now!_ 
+
+**3. Go to R2, exit "config" mode, and type "show ip route".**
+
+**exit gets you out of config mode**
+
+![image](https://user-images.githubusercontent.com/113212665/229303380-01eb0191-0e5d-46a9-9239-f467c936d789.png)
+
+* show ip route 
+
+![image](https://user-images.githubusercontent.com/113212665/229303461-5ada43a8-2b32-477a-b0b9-a5f18b60c798.png)
+
+**Router1** 
+
+*exit 
+
+![image](https://user-images.githubusercontent.com/113212665/229303533-5d416609-5934-4c36-ba62-f64facbd64ac.png)
+
+*show IP route 
+
+![image](https://user-images.githubusercontent.com/113212665/229303543-7f857ac9-40b9-4c04-a890-9140773765d4.png)
+
+**Router3** 
+
+* exit
+
+![image](https://user-images.githubusercontent.com/113212665/229303561-ee81dff4-1f04-483b-9424-ab3771a93053.png)
+
+* show ip route 
+
+![image](https://user-images.githubusercontent.com/113212665/229303575-73945d03-f7b8-49a3-823c-c1eeb726195f.png)
+
+
+
 
 
