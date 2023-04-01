@@ -16,7 +16,15 @@ Doc Link
 
 1. Using the same starter [Packet Tracer File](https://champlain.instructure.com/courses/2027978/files/255253317/download?wrap=1)[ Download Packet Tracer File](https://champlain.instructure.com/courses/2027978/files/255253317/download?download_frd=1)from the "Static Route" lab, we will now configure the network using RIP.  This means that the routers will learn about neighboring routers and network through RIP Broadcasts
 
+![image](https://user-images.githubusercontent.com/113212665/229302860-1addd894-51cd-4624-a8e4-8a01fff90245.png)
+
 **2. Configuring RIP on routers**
+
+**ena is enable** 
+
+**config t is configure terminal** 
+
+_you might need to type in these commands to configure the routers_ 
 
 **Router2**
 
@@ -24,7 +32,9 @@ Doc Link
 * The type in **version 2**
 * specify network connected to the router (**network 192.168.30.0** and network **10.10.20.0**)
 
-![image](https://user-images.githubusercontent.com/113212665/229156668-60ec0bdb-056a-4eec-b3f0-923e105f41e8.png)
+![image](https://user-images.githubusercontent.com/113212665/229303007-d95a7034-aa92-416b-b3a0-edff753e007e.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229303172-221fa1e4-400f-4119-835d-443b1398f660.png)
 
 **Router1**
 
@@ -34,5 +44,20 @@ Doc Link
 * network 10.10.10.0
 * network 10.10.20.0
 
-*ena is enable 
-* config t is configure terminal 
+![image](https://user-images.githubusercontent.com/113212665/229303059-3d3d031b-66bd-4f13-b9d9-652e832a1505.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229303157-790c0ca5-04b1-464c-9891-8818acd16cb7.png)
+
+**Router3** 
+
+* router rip 
+* version 2 
+* network 192.168.10.0
+* network 10.10.10.0
+
+![image](https://user-images.githubusercontent.com/113212665/229303142-8f4c0b43-a41f-4362-a6ae-cab8e5b6964f.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229303148-551574a5-366c-453e-8f76-bdf3636ea697.png)
+
+
+
