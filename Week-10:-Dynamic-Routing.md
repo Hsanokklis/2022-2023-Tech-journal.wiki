@@ -6,7 +6,7 @@
 
 [[Video: Intro to Dynamic Routing]]
 
-[Video: Distance Vector Routing](https://youtu.be/j65FxGtYPvY)
+[[Video/notes: Distance Vector Routing]]
 
 [Video: Link State Routing ](https://youtu.be/E1rrL2Qnn6g)
 
