@@ -57,11 +57,39 @@ Doc Link
 
 ![image](https://user-images.githubusercontent.com/113212665/229307278-d41218d3-8455-4f39-9741-14b4fb0be63c.png)
 
+**Router0** 
+
+**Router1**
 
 
 **Step 3: Configure Static Routes on routers 0, and 1, and RIP Routes to routers 2 and 3.**
 
+**Router2** 
+
+![image](https://user-images.githubusercontent.com/113212665/229307646-3658b407-544d-4a4b-8b12-9895c33675af.png)
+
+**Router3** 
+
+![image](https://user-images.githubusercontent.com/113212665/229307713-76adbccb-ee5e-4070-a929-faa845fed3b2.png)
+
+
 **Step 4: Create to VLANS on Switch0, name them "Your First Name" and "Your Last Name". Assign port Fa0/1 to "Your First Name" and port Fa1/1 to "Your Last Name"**
+
+![image](https://user-images.githubusercontent.com/113212665/229308034-ba2c96b8-1d09-4b0f-97f8-99863d2536ae.png)
+
+* Fa0/1 - Hannelore(2) 
+
+![image](https://user-images.githubusercontent.com/113212665/229308060-8a658c62-f660-4874-9cc4-35040ea24a9c.png)
+
+* Fa1/1 - Sanokklis(3)
+
+![image](https://user-images.githubusercontent.com/113212665/229308092-fc06d2ed-3dca-40e3-b4af-e1f24d83002c.png)
+
+
+
+
+
+
 
 **Step 5: At the end "Test Machine" should be able to ping PCs 1, 2 and 3. Screen capture command line ping (not PDUs) of "Test Machine" pinging PCs 1, 2, and 3.**
 
