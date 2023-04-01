@@ -77,7 +77,7 @@ _Your Devices should all be able to ping each other now!_
 
 ![image](https://user-images.githubusercontent.com/113212665/229303533-5d416609-5934-4c36-ba62-f64facbd64ac.png)
 
-*show IP route 
+* show IP route 
 
 ![image](https://user-images.githubusercontent.com/113212665/229303543-7f857ac9-40b9-4c04-a890-9140773765d4.png)
 
