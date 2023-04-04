@@ -11,3 +11,28 @@ Doc Link
 **2. Create 2 disks for your windows machine**
 
 ![image](https://user-images.githubusercontent.com/113212665/229868297-cdc1956e-bd95-4ef6-a760-d2e544a90524.png)
+
+**3. Boot up your windows and Initialize your disks with GPT**
+
+![image](https://user-images.githubusercontent.com/113212665/229868910-be51aab7-59c5-427c-8dda-4df8c3c4ed47.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229869094-48a80bee-80b8-49b2-97e2-698d15980ec0.png)
+
+**4.Configure RAID** 
+
+![image](https://user-images.githubusercontent.com/113212665/229869625-5cf07607-3d6b-4434-a8a9-0e63b88e4a09.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229869968-93eadf1f-b14f-45a5-b22c-0facf0e3a6a0.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229870119-c40d8a65-1b81-46f8-bbb0-731853923792.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229870301-f5b9296b-4152-4ca8-949d-1e275db5df53.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229870716-149d5c7a-14dc-4a34-84cb-a8f6002d65fb.png)
+
+![image](https://user-images.githubusercontent.com/113212665/229870913-efe62f54-00e3-4ccb-b57e-025f4a0f6b48.png)
+
+
+
+
+
