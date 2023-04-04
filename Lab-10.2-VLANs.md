@@ -85,12 +85,12 @@ Doc Link
 
 ![image](https://user-images.githubusercontent.com/113212665/229308092-fc06d2ed-3dca-40e3-b4af-e1f24d83002c.png)
 
-
-
-
-
-
-
 **Step 5: At the end "Test Machine" should be able to ping PCs 1, 2 and 3. Screen capture command line ping (not PDUs) of "Test Machine" pinging PCs 1, 2, and 3.**
 
+_does not work_
+
 **Step 6: Screen Capture the VLAN database from Switch0**
+
+
+![image](https://user-images.githubusercontent.com/113212665/229826026-ec8298d2-55c4-4bb6-b760-0d8a3d6e5344.png)
+
