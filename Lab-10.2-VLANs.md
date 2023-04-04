@@ -85,19 +85,44 @@ _to get this lab to work Ginter told up we could do all RIP on the device or all
 
 ![image](https://user-images.githubusercontent.com/113212665/229308034-ba2c96b8-1d09-4b0f-97f8-99863d2536ae.png)
 
-* Fa0/1 - Hannelore(2) 
+* Fa0/1 - Hannelore(10) 
 
-![image](https://user-images.githubusercontent.com/113212665/229308060-8a658c62-f660-4874-9cc4-35040ea24a9c.png)
+![image](https://user-images.githubusercontent.com/113212665/229831671-5fec904a-72fe-4b1c-8fc4-40855aa259dc.png)
+* Fa1/1 - Sanokklis(20)
 
-* Fa1/1 - Sanokklis(3)
+![image](https://user-images.githubusercontent.com/113212665/229831617-f7a35486-66dc-4b47-82ae-8f1fb06678aa.png)
 
-![image](https://user-images.githubusercontent.com/113212665/229308092-fc06d2ed-3dca-40e3-b4af-e1f24d83002c.png)
+_IOS commands_ 
+
+![image](https://user-images.githubusercontent.com/113212665/229831455-d9673aa6-3eac-4da6-ba8b-17f9c000f2e4.png)
 
 ### **Step 5: At the end "Test Machine" should be able to ping PCs 1, 2 and 3. Screen capture command line ping (not PDUs) of "Test Machine" pinging PCs 1, 2, and 3.**
 
-_does not work_
+**Static network** 
+
+_Test Machine can ping PC1 and vice versa_ 
+
+![image](https://user-images.githubusercontent.com/113212665/229830474-92ad234c-b6bc-417f-914e-fb7e7262eeed.png)
+
+**RIP network** 
+
+_PC2 can ping PC3 and vice versa_ 
+
+![image](https://user-images.githubusercontent.com/113212665/229830778-417ed857-9a17-42cd-8728-47975ee1ded8.png)
+
 
 ### **Step 6: Screen Capture the VLAN database from Switch0**
+
+_VLAN database_
+
+![image](https://user-images.githubusercontent.com/113212665/229831904-ded2b3d3-1caf-4d72-94d4-d48fad8cde25.png)
+
+_IOS command_ 
+
+![image](https://user-images.githubusercontent.com/113212665/229832113-264326e3-f5fa-438a-8cb0-44ab1d394aa5.png)
+
+_no vlan deletes the vlan_
+
 
 _All devices connected_ 
 ![image](https://user-images.githubusercontent.com/113212665/229826026-ec8298d2-55c4-4bb6-b760-0d8a3d6e5344.png)
