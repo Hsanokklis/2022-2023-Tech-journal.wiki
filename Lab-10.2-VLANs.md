@@ -8,7 +8,7 @@ Doc Link
 
 ***
 
-**Step 1: Assigned IP addresses and gateway addresses on Each PC.**
+### **Step 1: Assigned IP addresses and gateway addresses on Each PC.**
 
 **Test Machine:**
 
@@ -35,7 +35,7 @@ Doc Link
 ![image](https://user-images.githubusercontent.com/113212665/229306648-ddc7ae89-b24f-4cbd-a1c9-f760f9fd93f1.png)
 
 
-**Step 2: Assign IP Addresses on each Router port**
+### **Step 2: Assign IP Addresses on each Router port**
 
 **Router0** 
 
@@ -57,12 +57,21 @@ Doc Link
 
 ![image](https://user-images.githubusercontent.com/113212665/229307278-d41218d3-8455-4f39-9741-14b4fb0be63c.png)
 
-**Router0** 
 
-**Router1**
+### **Step 3: Configure Static Routes on routers 0, and 1, and RIP Routes to routers 2 and 3.**
 
+_The static devices cannot ping the rip devices, so we are only configuring the static and rip to ping the other routers that are rip and static. 
 
-**Step 3: Configure Static Routes on routers 0, and 1, and RIP Routes to routers 2 and 3.**
+_to get this lab to work Ginter told up we could do all RIP on the device or all static_ 
+
+**Static Router0**
+
+![image](https://user-images.githubusercontent.com/113212665/229829178-8ac615ff-d45c-42ba-9729-34a99c6e92d7.png)
+
+**Static Router1**
+
+![image](https://user-images.githubusercontent.com/113212665/229829093-3061bee9-7afc-412b-9971-578bd433840b.png)
+
 
 **RIP v2 Router2**
 
@@ -82,7 +91,7 @@ Doc Link
 ![image](https://user-images.githubusercontent.com/113212665/229307713-76adbccb-ee5e-4070-a929-faa845fed3b2.png)
 
 
-**Step 4: Create to VLANS on Switch0, name them "Your First Name" and "Your Last Name". Assign port Fa0/1 to "Your First Name" and port Fa1/1 to "Your Last Name"**
+### **Step 4: Create to VLANS on Switch0, name them "Your First Name" and "Your Last Name". Assign port Fa0/1 to "Your First Name" and port Fa1/1 to "Your Last Name"**
 
 ![image](https://user-images.githubusercontent.com/113212665/229308034-ba2c96b8-1d09-4b0f-97f8-99863d2536ae.png)
 
@@ -94,12 +103,12 @@ Doc Link
 
 ![image](https://user-images.githubusercontent.com/113212665/229308092-fc06d2ed-3dca-40e3-b4af-e1f24d83002c.png)
 
-**Step 5: At the end "Test Machine" should be able to ping PCs 1, 2 and 3. Screen capture command line ping (not PDUs) of "Test Machine" pinging PCs 1, 2, and 3.**
+### **Step 5: At the end "Test Machine" should be able to ping PCs 1, 2 and 3. Screen capture command line ping (not PDUs) of "Test Machine" pinging PCs 1, 2, and 3.**
 
 _does not work_
 
-**Step 6: Screen Capture the VLAN database from Switch0**
+### **Step 6: Screen Capture the VLAN database from Switch0**
 
-
+_All devices connected_ 
 ![image](https://user-images.githubusercontent.com/113212665/229826026-ec8298d2-55c4-4bb6-b760-0d8a3d6e5344.png)
 
