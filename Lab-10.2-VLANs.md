@@ -64,6 +64,15 @@ Doc Link
 
 **Step 3: Configure Static Routes on routers 0, and 1, and RIP Routes to routers 2 and 3.**
 
+**RIP v2 Router2**
+
+![image](https://user-images.githubusercontent.com/113212665/229827756-4b3868b5-0be1-4e3f-b480-e025d1d16fc2.png)
+
+**RIP v2 Router3**
+
+![image](https://user-images.githubusercontent.com/113212665/229827852-15de2e1c-b7af-4186-adc0-94c8a6c3d2c5.png)
+
+
 **Router2** 
 
 ![image](https://user-images.githubusercontent.com/113212665/229307646-3658b407-544d-4a4b-8b12-9895c33675af.png)
