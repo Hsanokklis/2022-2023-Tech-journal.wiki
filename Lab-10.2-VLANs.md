@@ -81,16 +81,6 @@ _to get this lab to work Ginter told up we could do all RIP on the device or all
 
 ![image](https://user-images.githubusercontent.com/113212665/229827852-15de2e1c-b7af-4186-adc0-94c8a6c3d2c5.png)
 
-
-**Router2** 
-
-![image](https://user-images.githubusercontent.com/113212665/229307646-3658b407-544d-4a4b-8b12-9895c33675af.png)
-
-**Router3** 
-
-![image](https://user-images.githubusercontent.com/113212665/229307713-76adbccb-ee5e-4070-a929-faa845fed3b2.png)
-
-
 ### **Step 4: Create to VLANS on Switch0, name them "Your First Name" and "Your Last Name". Assign port Fa0/1 to "Your First Name" and port Fa1/1 to "Your Last Name"**
 
 ![image](https://user-images.githubusercontent.com/113212665/229308034-ba2c96b8-1d09-4b0f-97f8-99863d2536ae.png)
