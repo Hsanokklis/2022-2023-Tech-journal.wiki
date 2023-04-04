@@ -60,7 +60,7 @@ Doc Link
 
 ### **Step 3: Configure Static Routes on routers 0, and 1, and RIP Routes to routers 2 and 3.**
 
-_The static devices cannot ping the rip devices, so we are only configuring the static and rip to ping the other routers that are rip and static. 
+_The static devices cannot ping the rip devices, so we are only configuring the static and rip to ping the other routers that are rip and static._
 
 _to get this lab to work Ginter told up we could do all RIP on the device or all static_ 
 
