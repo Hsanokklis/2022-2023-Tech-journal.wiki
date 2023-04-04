@@ -46,6 +46,3 @@ _here is the new drive!_
 ![image](https://user-images.githubusercontent.com/113212665/229872601-235b3150-6be4-41b9-b56a-7abba492fba1.png)
 
 
-
-
-
