@@ -32,6 +32,19 @@ Doc Link
 
 ![image](https://user-images.githubusercontent.com/113212665/229870913-efe62f54-00e3-4ccb-b57e-025f4a0f6b48.png)
 
+![image](https://user-images.githubusercontent.com/113212665/229871726-ec568cb0-88c3-4b28-b77b-039dd6706ad4.png)
+
+_here is the new drive!_ 
+
+
+**3. In File Explorer, go to your new drive and create a new file called “Striped File”.**
+
+![image](https://user-images.githubusercontent.com/113212665/229872048-aef4fc5a-4275-4ee8-9471-4e6c9dc2a3ff.png)
+
+**4. Select Disk 2 & make it Offline.**
+
+![image](https://user-images.githubusercontent.com/113212665/229872601-235b3150-6be4-41b9-b56a-7abba492fba1.png)
+
 
 
 
