@@ -31,7 +31,7 @@ Doc Link
 
 ![image](https://user-images.githubusercontent.com/113212665/230630149-d97af175-99e7-4b69-8ed6-78fa49f21981.png)
 
-_IOS command to add a VLAN to the VLAN config is "vlan 30" and then "name ACT"
+_IOS command to add a VLAN to the VLAN config is "vlan 30" and then "name ACT"_
 
 ![image](https://user-images.githubusercontent.com/113212665/230631813-e8661b2b-6a47-499a-a256-60d685b6e82b.png) 
 
