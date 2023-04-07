@@ -13,6 +13,8 @@ Doc Link
 
 *** 
 
+## Configure Switchports for VLANs
+
 **1. On 1st Floor Switch, Go to Config/VLAN Database and add the VLANs to the switch**
 
 ![image](https://user-images.githubusercontent.com/113212665/230629531-346492f8-93d6-4f66-902f-ae1bb1ba890e.png)
@@ -64,6 +66,8 @@ _FastEthernet0/1, FastEthernet0/2, and FastEthernet0/3 have been configured with
 * GigabitEthernet0/1 and GigabitEthernet0/2 both configured with Trunk 
 
 ![image](https://user-images.githubusercontent.com/113212665/230632908-76ff2987-3646-4d79-832d-549f492ab74a.png)
+
+##  Connect Devices
 
 
 
