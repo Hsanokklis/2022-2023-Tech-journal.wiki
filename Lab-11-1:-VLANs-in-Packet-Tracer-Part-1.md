@@ -21,7 +21,7 @@ Doc Link
 
 * FastEthernet 0/1 is VLAN 10 (ENG)
 
-![image](https://user-images.githubusercontent.com/113212665/230629895-7358bd22-994c-4620-800f-1c263233d84f.png)
+![image](https://user-images.githubusercontent.com/113212665/230630227-79dfbaa5-5b07-4d22-9cc1-390d46f6ab9d.png)
 
 * FastEthernet 0/2 is VLAN 20 (MKT)
 
@@ -31,4 +31,23 @@ Doc Link
 
 ![image](https://user-images.githubusercontent.com/113212665/230630149-d97af175-99e7-4b69-8ed6-78fa49f21981.png)
 
+_IOS command to add a VLAN to the VLAN config is "vlan 30" and then "name ACT"
+
+![image](https://user-images.githubusercontent.com/113212665/230631813-e8661b2b-6a47-499a-a256-60d685b6e82b.png) 
+
+_IOS command to switch to a certian ethernet is "interface FastEthernet0/3"_ 
+
+![image](https://user-images.githubusercontent.com/113212665/230631853-a08b23e0-dafc-4951-a59b-e9675c006a14.png)
+
+_IOS command is "switchport access vlan 30" to configure the access port_
+
+![image](https://user-images.githubusercontent.com/113212665/230631904-8627c787-6807-4d27-aabc-9c886362e511.png)
+
+**3. configure the Trunk port that will be used to connect the switch to the 2nd Floor Switch**
+
+_GigabitEthernet 0/1 change to Trunk and add VLANs 10, 20, and 30 (leaving the other default VLANs checked is fine)_
+
+![image](https://user-images.githubusercontent.com/113212665/230630810-4922ba6a-0596-40bb-91c7-a096b93f3c83.png)
+
+**4. Repeat 1-3 on 2nd Floor and 3rd Floor switches**
 
