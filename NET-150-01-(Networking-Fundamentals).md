@@ -17,3 +17,5 @@
 ## [[Week 9: Static Routing]]
 
 ## [[Week 10: Dynamic Routing]] 
+
+## [[Week 11: VLANs]]
