@@ -45,4 +45,10 @@ _here is the new drive!_
 
 ![image](https://user-images.githubusercontent.com/113212665/229872601-235b3150-6be4-41b9-b56a-7abba492fba1.png)
 
+**5. Delete Volumes**
+
+![image](https://user-images.githubusercontent.com/113212665/230650109-51e5c3eb-be40-44f9-bbfa-8bbcdc166cf8.png)
+
+_volumes have been deleted_ 
+
 
