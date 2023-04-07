@@ -49,5 +49,24 @@ _GigabitEthernet 0/1 change to Trunk and add VLANs 10, 20, and 30 (leaving the o
 
 ![image](https://user-images.githubusercontent.com/113212665/230630810-4922ba6a-0596-40bb-91c7-a096b93f3c83.png)
 
+_IOS command to put it into trunk mode_ 
+
+![image](https://user-images.githubusercontent.com/113212665/230632435-9ea1f00f-535a-472c-9d73-010ffc152b71.png)
+
 **4. Repeat 1-3 on 2nd Floor and 3rd Floor switches**
+
+* VLAN configuration for 2nd floor switch: 
+
+![image](https://user-images.githubusercontent.com/113212665/230632604-84fab9d2-dc3f-4e45-a68f-8f89926268ce.png)
+
+_FastEthernet0/1, FastEthernet0/2, and FastEthernet0/3 have been configured with access VLAN ports and VLAN numbers 10,20, and 30_
+
+* GigabitEthernet0/1 and GigabitEthernet0/2 both configured with Trunk 
+
+![image](https://user-images.githubusercontent.com/113212665/230632908-76ff2987-3646-4d79-832d-549f492ab74a.png)
+
+
+
+
+
 
