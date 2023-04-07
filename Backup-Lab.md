@@ -1,6 +1,6 @@
 ### Summary: 
 
-Doc Link
+[Doc Link](https://docs.google.com/document/d/16GQ12pi1pvOzLRf9BzAB364UTTJovYAZ/edit?usp=sharing&ouid=103915834794071318516&rtpof=true&sd=true)
 
 *** 
  
