@@ -51,4 +51,17 @@ _here is the new drive!_
 
 _volumes have been deleted_ 
 
+**6. find a meme and save it pictures directory**
+
+![image](https://user-images.githubusercontent.com/113212665/230653491-f9ed7502-c87e-4e90-bfcd-b792f195b33d.png)
+
+
+**7. Enable Windows search to allow file history to work 
+
+![image](https://user-images.githubusercontent.com/113212665/230653430-eeb6073f-4e7c-4758-934a-2356155015f8.png)
+
+
+![image](https://user-images.githubusercontent.com/113212665/230653169-56759aca-71a1-4e6b-9be7-a7aa530c5ec4.png)
+
+
 
