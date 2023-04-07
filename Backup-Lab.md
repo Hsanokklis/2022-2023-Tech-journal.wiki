@@ -63,5 +63,16 @@ _volumes have been deleted_
 
 ![image](https://user-images.githubusercontent.com/113212665/230653169-56759aca-71a1-4e6b-9be7-a7aa530c5ec4.png)
 
+**8. File history working**
+
+![image](https://user-images.githubusercontent.com/113212665/230653745-0ebe859d-7382-46a5-b959-80db65ecea2b.png)
+
+
+**9. delete your meme and then go to "restore personal file" to find the picture you deleted**
+
+![image](https://user-images.githubusercontent.com/113212665/230654152-ecc86d43-d096-4943-a4a4-8e3438492a81.png)
+
+
+
 
 
