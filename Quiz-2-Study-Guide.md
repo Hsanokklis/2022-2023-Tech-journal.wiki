@@ -1,6 +1,6 @@
 Topics to Study:
 
-Routing
+**Routing**
 
 Broadcast Domains and the Need for Routing
 
@@ -24,7 +24,7 @@ RIPv2 general description of how it works
 
 RIPv2 general description of how to configure
 
-VLANs
+**VLANs**
 
 Definition of VLAN
 
