@@ -77,6 +77,85 @@ _FastEthernet0/1, FastEthernet0/2, and FastEthernet0/3 have been configured with
 
 ##  Connect Devices
 
+**1. Assign Appropriate IP configurations to the PC's**
+
+**ENG-PC3**
+
+![image](https://user-images.githubusercontent.com/113212665/230807422-648778cf-677f-47c2-b01d-b58ae1bf38aa.png)
+
+**ENG-PC2** 
+
+![image](https://user-images.githubusercontent.com/113212665/230807538-30598f4f-27a8-49c5-8505-b2c5c6e0b617.png)
+
+**ENG-PC1**
+
+![image](https://user-images.githubusercontent.com/113212665/230807618-03ae976e-7bda-446b-ba40-4635fe2c3edf.png)
+
+*** 
+
+**MKT-PC3**
+
+![image](https://user-images.githubusercontent.com/113212665/230807859-3ab9af75-93a2-421a-8c84-6818ca086253.png)
+
+**MKT-PC2** 
+
+![image](https://user-images.githubusercontent.com/113212665/230807927-0ba9bcb3-4d93-4958-a0e7-f54fac5202fe.png)
+
+**MKT-PC1** 
+
+![image](https://user-images.githubusercontent.com/113212665/230808041-29098185-df02-4115-8a19-54e0f92510f4.png)
+
+*** 
+
+**ACT-PC3** 
+
+![image](https://user-images.githubusercontent.com/113212665/230808165-ea69024f-9bcf-4665-b08f-1171a89c4e63.png)
+
+**ACT-PC2** 
+
+![image](https://user-images.githubusercontent.com/113212665/230808260-55bd4ff6-0c65-4ced-88f4-7a4e871a844b.png)
+
+**ACT-PC1** 
+
+![image](https://user-images.githubusercontent.com/113212665/230808368-51842232-5a7a-442e-a8e2-d2d9c6433989.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+**2. Connect PC's to the switch on their floor.**
+
+**3. Connect switches to each other using Crossover Cables  and the configured Trunk ports**
+
+**4. If everything is connected and addressed correctly**
+
+* All PC's on the same VLAN should be able to ping each other
+* But, PC's on different VLANs (even on the same switch) should not be able to ping
+
+
+
+
+
+
 
 
 
