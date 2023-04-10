@@ -119,30 +119,9 @@ _FastEthernet0/1, FastEthernet0/2, and FastEthernet0/3 have been configured with
 
 ![image](https://user-images.githubusercontent.com/113212665/230808368-51842232-5a7a-442e-a8e2-d2d9c6433989.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
-
 **2. Connect PC's to the switch on their floor.**
+
+![image](https://user-images.githubusercontent.com/113212665/230808826-134b47b7-9c9e-49c6-8c59-780fdeba28a5.png)
 
 **3. Connect switches to each other using Crossover Cables  and the configured Trunk ports**
 
