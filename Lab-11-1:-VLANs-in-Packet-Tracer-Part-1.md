@@ -85,7 +85,7 @@ _FastEthernet0/1, FastEthernet0/2, and FastEthernet0/3 have been configured with
 
 **ENG-PC2** 
 
-![image](https://user-images.githubusercontent.com/113212665/230807538-30598f4f-27a8-49c5-8505-b2c5c6e0b617.png)
+![image](https://user-images.githubusercontent.com/113212665/230808525-02a72887-af73-4137-b13d-3f953b23a5af.png)
 
 **ENG-PC1**
 
