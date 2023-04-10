@@ -69,6 +69,12 @@ _FastEthernet0/1, FastEthernet0/2, and FastEthernet0/3 have been configured with
 
 * VLAN configuration for 3rd floor switch 
 
+_FastEthernet0/1, FastEthernet0/2, and FastEthernet0/3 have been configured with access VLAN ports 
+
+* GigabitEthernet0/1 configured with Trunk 
+
+![image](https://user-images.githubusercontent.com/113212665/230806457-daae3224-a849-4c0e-a9c6-333650a7bd90.png)
+
 ##  Connect Devices
 
 
