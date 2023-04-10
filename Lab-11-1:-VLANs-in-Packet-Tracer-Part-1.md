@@ -132,6 +132,8 @@ _FastEthernet0/1, FastEthernet0/2, and FastEthernet0/3 have been configured with
 * All PC's on the same VLAN should be able to ping each other
 * But, PC's on different VLANs (even on the same switch) should not be able to ping
 
+_TROUBLESHOOT my PCs could not ping each other on the VLANs and I could not figure out why, but I realized I didn't connect my switches with gigabit ports, I connected them with ethernet ports. I also didn't connect the correct ethernet ports to the correct switch ports, so I had to just reconnect them._ 
+
 ### Machine Pinging
 
 ENG-PC1 pinging ENG-PC2 
