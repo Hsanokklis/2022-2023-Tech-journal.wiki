@@ -67,6 +67,8 @@ _FastEthernet0/1, FastEthernet0/2, and FastEthernet0/3 have been configured with
 
 ![image](https://user-images.githubusercontent.com/113212665/230632908-76ff2987-3646-4d79-832d-549f492ab74a.png)
 
+* VLAN configuration for 3rd floor switch 
+
 ##  Connect Devices
 
 
