@@ -12,4 +12,31 @@ To fix that, you will need to configure the router. This concept is router on a 
 
 ***
 
+**1. On 3rd Floor Switch Only:**
+
+* Go to Config Tab GigabitEthernet0/1 and change to Trunk
+
+![image](https://user-images.githubusercontent.com/113212665/230821788-5644d4d3-fada-43ab-9c6d-ea2b5c6af990.png)
+
+**2. Connect Router interface FastEthernet0/0 to GigabitEthernet0/2 on 3rd Floor Switch using a straight-through cable**
+
+![image](https://user-images.githubusercontent.com/113212665/230821810-acdba1d6-bae1-42dd-9bb3-ab5b43001839.png)
+
+**3. Define the VLANs on the Router as you did on the switches**
+
+![image](https://user-images.githubusercontent.com/113212665/230821871-64c34a33-fedf-4a4d-8601-579d7b47a012.png)
+
+**4. configure the sub-interfaces on the router**
+
+![image](https://user-images.githubusercontent.com/113212665/230823519-04c1b394-d602-4845-b827-78f0583490b0.png)
+
+_I used the code from this link to configure the router https://www.packettracerlab.com/router-on-a-stick-configuration/_
+
+**5. There is an error in the router configuration for the vlan 10 sub which is as follows. There should NOT be a native at the end of the encapsulation.**
+
+![image](https://user-images.githubusercontent.com/113212665/230824075-09abf398-c0ac-4ac8-9c62-e604ba0da45b.png)
+
+
+
+
 
