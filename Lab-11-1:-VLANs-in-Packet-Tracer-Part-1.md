@@ -125,11 +125,35 @@ _FastEthernet0/1, FastEthernet0/2, and FastEthernet0/3 have been configured with
 
 **3. Connect switches to each other using Crossover Cables  and the configured Trunk ports**
 
+![image](https://user-images.githubusercontent.com/113212665/230812848-0c17ce81-f953-455c-9fb2-e9be4341e9d3.png)
+
 **4. If everything is connected and addressed correctly**
 
 * All PC's on the same VLAN should be able to ping each other
 * But, PC's on different VLANs (even on the same switch) should not be able to ping
 
+### Machine Pinging
+
+ENG-PC1 pinging ENG-PC2 
+
+![image](https://user-images.githubusercontent.com/113212665/230813240-6dce9f42-5909-44ab-9231-a94d261701ec.png)
+
+MKT-PC2 pinging MKT-PC3 
+
+![image](https://user-images.githubusercontent.com/113212665/230813295-f235ac99-afab-4956-aa00-ac20c4c25193.png)
+
+ACT-PC1 pinging ACT-PC3
+
+![image](https://user-images.githubusercontent.com/113212665/230813350-75f56ba7-f118-4bd6-8414-58580d369440.png)
+
+Why can't PC's on different VLANs ping one another?
+
+VLANs are designed to isolate and fragment devices on a network so devices on different VLANS cannot ping each other without being connected to a router. 
+
+
+Full network: 
+
+![image](https://user-images.githubusercontent.com/113212665/230814301-2e407002-7cf0-494c-9c8d-8ce2e80b9972.png)
 
 
 
