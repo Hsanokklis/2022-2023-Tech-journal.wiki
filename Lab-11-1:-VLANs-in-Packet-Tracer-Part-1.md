@@ -152,6 +152,29 @@ Why can't PC's on different VLANs ping one another?
 
 VLANs are designed to isolate and fragment devices on a network so devices on different VLANS cannot ping each other without being connected to a router. 
 
+What is Router on a Stick and how do you implement it?
+
+Router on a Stick: A router on a stick is a router that has one physical connection to the network, which in the case of VLANs, can be used to allow VLANs to communicate with other VLANs 
+
+https://www.packettracerlab.com/router-on-a-stick-configuration/
+
+***
+
+Creating VLANs on a Switch:
+
+* Go into the configuration section of the switch. Go to the VLAN database.
+* Add the name and number of the VLAN you want to create.
+
+Configuring an Interface as an Access Port:
+
+* On each switch, assign the access port on a FastEthernet to a given VLAN
+* That FastEthernet should be wired to the corresponding PC that is on the same VLAN.
+
+Configuring an Interface as a Trunk Port:
+
+* When configuring the switch or routers, there is one cable and the device will need to know about multiple VLANs.
+* On a switch, configure the gigabit ethernet to be a trunk port with all of the VLANs selected.
+* Do the same to all needed switches and routers.
 
 Full network: 
 
