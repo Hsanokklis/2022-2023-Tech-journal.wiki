@@ -36,6 +36,10 @@ _I used the code from this link to configure the router https://www.packettracer
 
 ![image](https://user-images.githubusercontent.com/113212665/230824075-09abf398-c0ac-4ac8-9c62-e604ba0da45b.png)
 
+**Successful pings across VLANs!**
+
+![image](https://user-images.githubusercontent.com/113212665/230824279-5c39f9dc-c9d5-4fa9-9e29-7d5babc0354f.png)
+
 
 
 
