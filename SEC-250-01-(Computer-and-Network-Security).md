@@ -20,3 +20,5 @@
 ## [[Week 10: Firewalls + IDS/IPS]] 
 
 ## [[Week 11: Backups and Cloud Computing]]
+
+## [[Week 12: Physical Engineering]]
