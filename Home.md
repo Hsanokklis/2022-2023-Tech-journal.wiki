@@ -1,4 +1,4 @@
-# Hannelore's Tech Journal FA2022 - FA2023
+# Hannelore's Tech Journal FA2022 - SP23
 ## [[Glossary]] 
 ## [[Application Guides]]
 ## [[Helpful Links]]
