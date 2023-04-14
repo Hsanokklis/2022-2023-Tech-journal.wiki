@@ -153,6 +153,16 @@ _TROUBLESHOOTING! I did not set the maximum amount of users on the wireless rout
 ![image](https://user-images.githubusercontent.com/113212665/232085778-8d78b0eb-bcb8-405c-a71d-cca59f99c66d.png)
 
 
+* Configure internet on Laptop3 and connect to network 
+
+![image](https://user-images.githubusercontent.com/113212665/232086747-451b5bf3-4767-4f03-a65b-c41864cdf583.png)
+
+![image](https://user-images.githubusercontent.com/113212665/232086832-00de3188-4686-4acd-b386-44febc11cb27.png)
+
+
+
+
+
 
 
 
