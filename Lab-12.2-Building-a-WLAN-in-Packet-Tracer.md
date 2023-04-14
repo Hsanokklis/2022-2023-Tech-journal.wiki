@@ -124,16 +124,17 @@ _TROUBLESHOOTING! Once I finsihed all the steps I was not able to reach the Web 
 
 ![image](https://user-images.githubusercontent.com/113212665/232079423-d781f3f1-3445-447f-b0b2-72b412bb121f.png)
 
-The I tried pinging the Router with Laptop1 and the request timed out, so I ho
-
-
-
+_The I did the command ipconfig /renew and was able to see my newly configured IP address_ 
 
 ![image](https://user-images.githubusercontent.com/113212665/232079393-b477adb0-5691-469a-b1be-a5db49a88180.png)
 
+_I tried pinging both the addresses on the Router0 and they didn't work, this was because they were connected on the wrong ports, so once I was switched the ports to be the correct IP addresses, the pings were successful._ 
+
+_The I then pinged both the address on Router0 and I got successful ping from both, which meant that the issue was most likely with the webserver itself._
 
 ![image](https://user-images.githubusercontent.com/113212665/232080609-f0e3550b-c56e-47db-a932-717e9a0dd83a.png)
 
+_After fixing all this I was able to access my webserver from the web browser on laptop1!_ 
 
 
 
