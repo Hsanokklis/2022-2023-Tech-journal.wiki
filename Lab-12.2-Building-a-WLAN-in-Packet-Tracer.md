@@ -71,6 +71,73 @@ Because SSID broadcast is disabled, you must manually configure Laptop1 with the
 
 ![image](https://user-images.githubusercontent.com/113212665/232074982-eb27f7fb-2179-4b03-a07f-6e89933e4ce1.png)
 
+* Enter your passphrase
+
+![image](https://user-images.githubusercontent.com/113212665/232075313-9f3c8715-b73a-4427-a7b5-7f495baf3412.png)
+
+* New Settings 
+
+![image](https://user-images.githubusercontent.com/113212665/232075371-2624719e-11aa-4a5c-8e30-4846717960e8.png)
+
+![image](https://user-images.githubusercontent.com/113212665/232075444-e328878e-a538-4916-ab91-6bde60c29886.png)
+
+**Step 2: Verify Laptop1 wireless connectivity and IP addressing configuration.**
+
+![image](https://user-images.githubusercontent.com/113212665/232075727-b0d271ab-f9c6-49d3-894c-2dda7db0bc59.png)
+
+* click more information 
+
+![image](https://user-images.githubusercontent.com/113212665/232075813-996573f7-05df-46bb-8ba8-afbd7785f4c5.png)
+
+* connected laptop1! 
+
+![image](https://user-images.githubusercontent.com/113212665/232076168-5f21804b-eb13-4fcc-bfe7-d219d5382e73.png)
+
+### Part 3: Connect to Wired Router and Web Server
+
+**Step 1: Configure the Wired Router with the correct IP addresses per the Table**
+
+* WirelessRouter0(Internet) ---> Router0(FastEthernet0/0)
+
+![image](https://user-images.githubusercontent.com/113212665/232076857-d89481b5-e6b1-4881-9aff-80a4389ddb42.png)
+
+* Router0(FastEthernet0/1) ---> WebServer(FastEthernet0)
+
+![image](https://user-images.githubusercontent.com/113212665/232077102-dd07210a-8229-4922-8df7-e34400b6e834.png)
+
+* FastEthernet0/0 
+
+![image](https://user-images.githubusercontent.com/113212665/232077711-f8c8a65e-354c-45fa-b3a7-4b81494f0023.png)
+
+* FastEthernet0/1
+
+![image](https://user-images.githubusercontent.com/113212665/232077748-7201c2c2-e7bd-4941-b056-1dbe2e51a7d2.png)
+
+* WebServer(FastEthernet0)
+
+![image](https://user-images.githubusercontent.com/113212665/232077973-bf4c955f-5bf7-48b6-8d4e-351b3e128f03.png)
+
+**Step 2: Access Web server from the Laptops**
+
+
+
+
+
+![image](https://user-images.githubusercontent.com/113212665/232079360-be292b97-e1ef-4531-8f71-6930af7c32a9.png)
+
+
+![image](https://user-images.githubusercontent.com/113212665/232079393-b477adb0-5691-469a-b1be-a5db49a88180.png)
+
+![image](https://user-images.githubusercontent.com/113212665/232079423-d781f3f1-3445-447f-b0b2-72b412bb121f.png)
+
+![image](https://user-images.githubusercontent.com/113212665/232080609-f0e3550b-c56e-47db-a932-717e9a0dd83a.png)
+
+
+
+
+
+
+
 
 
 
