@@ -145,6 +145,9 @@ _After fixing all this I was able to access my webserver from the web browser on
 
 ![image](https://user-images.githubusercontent.com/113212665/232084567-546e53ef-6ad3-4c88-8019-a3ba56f7f625.png)
 
+![image](https://user-images.githubusercontent.com/113212665/232086205-c969bf6e-1cb4-4bf7-b055-40b8499e12b7.png)
+
+
 _TROUBLESHOOTING! I did not set the maximum amount of users on the wireless router to be more then 1 so it was only allowing one connection_ 
 
 ![image](https://user-images.githubusercontent.com/113212665/232085778-8d78b0eb-bcb8-405c-a71d-cca59f99c66d.png)
