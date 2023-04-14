@@ -59,6 +59,21 @@ Because SSID broadcast is disabled, you must manually configure Laptop1 with the
 
 ![image](https://user-images.githubusercontent.com/113212665/232074295-0182aff7-80ed-42f4-8ed5-38e03dc121eb.png)
 
+* Leave on Infrastructure Mode, and enter the name of your SSID 
+
+![image](https://user-images.githubusercontent.com/113212665/232074623-800af8d7-fd85-42c7-9ada-74429531ccee.png)
+
+* choose obtain network settings automatically 
+
+![image](https://user-images.githubusercontent.com/113212665/232074896-94546910-218c-4150-8b4d-e13c2610451c.png)
+
+* change the security to WPA2-Personal  
+
+![image](https://user-images.githubusercontent.com/113212665/232074982-eb27f7fb-2179-4b03-a07f-6e89933e4ce1.png)
+
+
+
+
 
 
 
