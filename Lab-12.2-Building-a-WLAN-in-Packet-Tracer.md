@@ -27,7 +27,7 @@ In this lab we will be using the Dynamic Host Configuration Protocol (DHCP) to u
 
 * Set router IP as the LAN address for the router
  
-![image](https://user-images.githubusercontent.com/113212665/232070695-258bd3dc-4072-498b-8e7c-d3b25ea3efef.png)
+![image](https://user-images.githubusercontent.com/113212665/232079360-be292b97-e1ef-4531-8f71-6930af7c32a9.png)
 
 * Enable DHCP 
 
@@ -123,7 +123,6 @@ Because SSID broadcast is disabled, you must manually configure Laptop1 with the
 
 
 
-![image](https://user-images.githubusercontent.com/113212665/232079360-be292b97-e1ef-4531-8f71-6930af7c32a9.png)
 
 
 ![image](https://user-images.githubusercontent.com/113212665/232079393-b477adb0-5691-469a-b1be-a5db49a88180.png)
