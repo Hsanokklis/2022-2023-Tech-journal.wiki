@@ -136,6 +136,20 @@ _The I then pinged both the address on Router0 and I got successful ping from bo
 
 _After fixing all this I was able to access my webserver from the web browser on laptop1!_ 
 
+* Connect to webserver on laptop1 
+
+![image](https://user-images.githubusercontent.com/113212665/232084942-4f5d6baa-ebfe-44d5-83a7-a16e540eb5d2.png)
+
+
+* Configure internet on Laptop2 and connect to network 
+
+![image](https://user-images.githubusercontent.com/113212665/232084567-546e53ef-6ad3-4c88-8019-a3ba56f7f625.png)
+
+_TROUBLESHOOTING! I did not set the maximum amount of users on the wireless router to be more then 1 so it was only allowing one connection_ 
+
+![image](https://user-images.githubusercontent.com/113212665/232085778-8d78b0eb-bcb8-405c-a71d-cca59f99c66d.png)
+
+
 
 
 
