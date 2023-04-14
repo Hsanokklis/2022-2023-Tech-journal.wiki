@@ -120,7 +120,7 @@ Because SSID broadcast is disabled, you must manually configure Laptop1 with the
 **Step 2: Access Web server from the Laptops**
 
 
-
+_TROUBLESHOOTING! Once I finsihed all the steps I was not able to reach the Web server on my Laptop1 web browser. There were a few things I did wrong. First I put the wrong IP address in the network setup of the wireless router. I put 192.168.0.1 instead of 192.168.0.100. Then I forgot to put the default gateway in the web server. I also connected the wireless router to router0 on the wrong port and then the router0 to webserver on the wrong port, I mixed them up. To find out these issues, I went into the command prompt in laptop1 did an IP config. 
 
 
 
