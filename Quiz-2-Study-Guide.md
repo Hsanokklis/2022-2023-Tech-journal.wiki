@@ -1,49 +1,49 @@
 Topics to Study:
 
-**Routing**
+### Routing
 
-Broadcast Domains and the Need for Routing
+**Broadcast Domains and the Need for Routing**
 
-Difference between switching and routing tables
+**Difference between switching and routing tables**
 
-Contents of a routing table
+**Contents of a routing table**
 
-Static vs Dynamic Routing
+**Static vs Dynamic Routing**
 
-General config steps for static routing (do not need to memorize commands)
+**General config steps for static routing (do not need to memorize commands)**
 
-Benefits of Dynamic Routing
+**Benefits of Dynamic Routing**
 
-Routing Protocols as a Protocol
+**Routing Protocols as a Protocol**
 
-IGP vs EGP
+**IGP vs EGP**
 
-Distance Vector vs. Link State
+**Distance Vector vs. Link State**
 
-RIPv2 general description of how it works
+**RIPv2 general description of how it works**
 
-RIPv2 general description of how to configure
+**RIPv2 general description of how to configure**
 
-**VLANs**
+### VLANs
 
-Definition of VLAN
+**Definition of VLAN**
 
-Benefits of VLANs
+**Benefits of VLANs**
 
-VLANs and layer 3
+**VLANs and layer 3**
 
-Access vs Trunk Ports
+**Access vs Trunk Ports**
 
-Wireless Networking
+**Wireless Networking**
 
-Benefits of Wireless Networks
+**Benefits of Wireless Networks**
 
-802.11 Wireless Standards
+**802.11 Wireless Standards**
 
-Access Point
+**Access Point**
 
-SSID
+**SSID**
 
-WI-FI Channels
+**WI-FI Channels**
 
-WI-FI Security (WPA2)
+**WI-FI Security (WPA2)**
