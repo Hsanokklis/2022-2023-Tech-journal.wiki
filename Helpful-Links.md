@@ -50,6 +50,8 @@
 
 **[Crowdstrike Cybersecurity 101](https://www.crowdstrike.com/cybersecurity-101/)**
 
+[How to tell if someone has remote access to your computer (WikiHow)](https://www.wikihow.com/Detect-a-Remote-Access-to-My-Computer)
+
 ## Fun: 
 
 **[How Secure is my Password?](https://www.security.org/how-secure-is-my-password/)**
