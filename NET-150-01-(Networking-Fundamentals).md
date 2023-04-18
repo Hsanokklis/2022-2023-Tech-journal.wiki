@@ -22,4 +22,4 @@
 
 ## [[Week 12: WLANs]]
 
-## [[Week 13:Network Security]]
+## [[Week 13: Network Security]]
