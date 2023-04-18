@@ -36,6 +36,9 @@ _opened saved SSH, this is a good message to get since it means its exchanging a
 
 ![image](https://user-images.githubusercontent.com/113212665/232862154-a8ef4661-7efc-4468-a3e1-c0681099fb70.png)
 
+![image](https://user-images.githubusercontent.com/113212665/232863869-e81d00a9-6bd6-4332-93d6-a6a817b3013f.png)
+
+
 
 
 
