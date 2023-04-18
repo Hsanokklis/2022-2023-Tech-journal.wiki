@@ -25,5 +25,13 @@ comparing configurations software versions, hardware, or other device properties
 Try physically swapping components and observe if the problem is still there or if new problems arise 
 
 
+**169.264 is an automatic IP address given to your device when it can't connect to the DHCP server**
+
+**ping is a good tool **
+
+**Tracert **
+
+**ns lookup**
+
 
 
