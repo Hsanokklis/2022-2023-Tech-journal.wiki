@@ -27,9 +27,9 @@ Try physically swapping components and observe if the problem is still there or 
 
 **169.264 is an automatic IP address given to your device when it can't connect to the DHCP server**
 
-**ping is a good tool **
+**ping is a good tool**
 
-**Tracert **
+**Tracert**
 
 **ns lookup**
 
