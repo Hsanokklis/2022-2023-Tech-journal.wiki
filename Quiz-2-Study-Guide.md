@@ -1,8 +1,13 @@
-Topics to Study:
 
 ### Routing
 
 **Broadcast Domains and the Need for Routing**
+
+* A broadcast means that we send something that everyone receives weather they want it or not
+* Switches will forward broadcast traffic on all their interfaces, except the one they received the broadcast on   
+
+![image](https://user-images.githubusercontent.com/113212665/232807960-dc32c3a8-3904-48b4-8e7c-5b819b06b103.png)
+
 
 **Difference between switching and routing tables**
 
