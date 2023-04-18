@@ -32,6 +32,12 @@ _opened saved SSH, this is a good message to get since it means its exchanging a
 
 ![image](https://user-images.githubusercontent.com/113212665/232861158-caed356b-8bff-4ca6-8c97-797ab61f4d6b.png)
 
+**Wireshark snip of default port that SSH is using**
+
+![image](https://user-images.githubusercontent.com/113212665/232862154-a8ef4661-7efc-4468-a3e1-c0681099fb70.png)
+
+
+
 
 
 
