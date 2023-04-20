@@ -36,6 +36,36 @@ Solve common network issues following an organized approach that incorporates so
 
 **PC0, PC1, PC2, PC3 should all be able to ping PC4**
 
+![image](https://user-images.githubusercontent.com/113212665/233236766-2c77dc41-5659-4dde-addb-e73958ed3b17.png)
+
+Problem: The configurations for the interfaces on the router were switches and written wrong in the note someone wrote. 
+
+Method: 
+
+* I first checked the router and all the PCs to make sure they had the correct gateway 
+* then I tested connectivity, I tried pinging the router with the 4 PCs attached and they couldn't ping it so I knew there was something wrong with the router. 
+
+![image](https://user-images.githubusercontent.com/113212665/233236906-6f77c813-962f-460c-98ce-7ef4cd423a5b.png)
+
+### Challenge 4: 
+
+**PC0, PC1 should be able to ping PC2**
+
+![image](https://user-images.githubusercontent.com/113212665/233238095-a80634d0-bdf9-4cfe-93b0-140481121e2c.png)
+
+Problem: There was a missing static route on router3 
+
+Method: 
+
+* I checked the default gateways and IPv4s for all the devices 
+* I watched the ping from PC0 to PC2 and saw that the ping could reach PC2 but it could not reply back and it failed at Router3, so the problem was at router 3
+
+
+
+
+
+
+
 
 
 
