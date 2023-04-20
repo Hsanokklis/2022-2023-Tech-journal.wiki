@@ -67,9 +67,17 @@ Method:
 
 ![image](https://user-images.githubusercontent.com/113212665/233242481-309d41e8-42ed-4637-9181-9f147305e17f.png)
 
-Problem: 
+Problem: The VLAN numbers were not configured correctly for the 2 switches
 
-Method: 
+Method:
+
+* I tried to ping PC's on their own VLANs and notices that I could not do that 
+* I went through the all the VLAN databases to see if they all had the correct VLAN numbers 
+* 
+
+
+
+
 
 
 
