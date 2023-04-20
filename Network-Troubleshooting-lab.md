@@ -61,6 +61,22 @@ Method:
 * I watched the ping from PC0 to PC2 and saw that the ping could reach PC2 but it could not reply back and it failed at Router3, so the problem was at router 3
 
 
+### Challenge 5: 
+
+* All PC's should be able to ping each other
+
+![image](https://user-images.githubusercontent.com/113212665/233242481-309d41e8-42ed-4637-9181-9f147305e17f.png)
+
+Problem: 
+
+Method: 
+
+
+
+
+
+
+
 
 
 
