@@ -43,7 +43,7 @@ _opened saved SSH, this is a good message to get since it means its exchanging a
 
 ![image](https://user-images.githubusercontent.com/113212665/232865325-bdd02994-8fb2-42b3-b721-ea31f93daa12.png)
 
-** Run Remmina and then type in windows IP address** 
+**Run Remmina and then type in windows IP address** 
 
 ![image](https://user-images.githubusercontent.com/113212665/232865928-02f1a62f-0e1e-4ea6-b3a1-1c674db7bb14.png)
 
