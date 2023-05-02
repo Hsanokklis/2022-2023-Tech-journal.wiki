@@ -14,4 +14,5 @@
 
 [[Quiz: Cryptography]] 
 
+[[Midterm]]
 
