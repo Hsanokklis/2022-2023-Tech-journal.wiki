@@ -14,5 +14,5 @@
 
 [[Quiz: Cryptography]] 
 
-[[Midterm]]
+[[SEC-250 Midterm]]
 
