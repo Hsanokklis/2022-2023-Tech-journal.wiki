@@ -1,4 +1,7 @@
 # Hannelore's Tech Journal FA2022 - SP23
+
+_**Disclaimer:** Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues._
+
 ## [[Glossary]] 
 ## [[Application Guides]]
 ## [[Helpful Links]]
